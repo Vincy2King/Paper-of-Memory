@@ -1,5 +1,423 @@
 [
   {
+    "abstract": "Shared history in human dialogue is not merely a repository of facts, but the foundation of evolving relationships and mutual understanding. However, mainstream conversational memory systems rely on passive semantic similarity over external fact stores, frequently retrieving topically similar records while missing relationally pivotal experiences. Inspired by cognitive psychology's Self-Memory System (SMS), we propose MindMem, a mental-state-driven memory framework that asynchronously consolidates shared experiences into source-linked mental states of the character, the user, and their relationship. At each turn, a specialized mental-state reasoner (Mind) contextualizes these persistent states to anticipate latent user needs, form proactive intentions, and recover supporting episodic evidence that surface-level matching overlooks. To evaluate history-sensitive adaptation beyond factual recall, we introduce MemReal-Bench, a longitudinal benchmark grounded in month-long real-user interactions across dyadic and group scenes. By pairing Direct Question Answering (DQA) with Situated Memory Realization (SMR), it tests whether agents bridge the gap between knowing past facts and naturally using shared history, world rules, and relational trajectories. On MemReal-Bench, MindMem reaches 59.03% SMR and 82.58% DQA, exceeding the strongest memory baseline by 24.19 and 9.19 percentage points, respectively, and outperforming oracle target-memory injection on SMR. Code and dataset are available at https://github.com/jiazhicheng7-ctrl/MindMem.",
+    "authors": [
+      "Zhicheng Jia",
+      "Shuchen Wu",
+      "Zhuoshi Tong",
+      "Haisen Liao",
+      "Sicheng Zhou",
+      "Jianhua Liao",
+      "Chao Yang"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "id": "2611.16223v3",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, context, conversation` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Shared history in human dialogue is not merely a repository of facts, but the foundation of evolving relationships and mutual understanding.\n\n进一步看，论文的核心做法或实验重点可以概括为：However, mainstream conversational memory systems rely on passive semantic similarity over external fact stores, frequently retrieving topically similar records while missing relationally pivotal experiences.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "conversational memory"
+    ],
+    "one_liner": "Shared history in human dialogue is not merely a repository of facts, but the foundation of evolving relationships and mutual understanding.",
+    "published": "2026-11-12",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, context, conversation, episodic, long-term\n- 检索关键词命中：conversational memory\n- 来源分类信息：cs.CL",
+    "slug": "we-are-what-we-remember-mental-state-driven-memory-for-long-term-character-dialo",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2611.16223v3",
+    "tags": [
+      "agent",
+      "benchmark",
+      "context",
+      "conversation",
+      "episodic",
+      "long-term"
+    ],
+    "title": "We Are What We Remember: Mental-State-Driven Memory for Long-Term Character Dialogue",
+    "updated": "2026-11-27",
+    "url": "http://arxiv.org/abs/2611.16223v3",
+    "venue": ""
+  },
+  {
+    "abstract": "Modern hybrid language models increasingly incorporate recurrent architectures, including gated linear attention and selective state-space models, to improve inference efficiency. While these architectures summarize historical information in fixed-size states, recurrent memory often exhibits substantial low-rank redundancy, offering opportunities for further compression. To exploit this redundancy, we introduce SPARE (State Projection for Accelerated Recurrent Execution), a training-free framework that compresses recurrent memory into fixed low-dimensional subspaces. SPARE constructs these subspaces through principal component analysis of recurrent-state statistics and supports rank allocation across layers and heads. Crucially, SPARE maintains and updates recurrent states directly in the compact space, enabling efficient recurrent reads and writes without online decomposition or dense-state reconstruction. This design reduces both recurrent-state memory traffic and per-request storage, improving decoding efficiency and supporting higher inference concurrency. Across two hybrid language models, OLMo Hybrid 7B and Granite 4.0 H-Small, SPARE achieves 4-fold recurrent-state compression and up to 2.00x peak full-model decoding throughput, while preserving or improving six-task average retrieval accuracy with its quality-oriented configuration.",
+    "authors": [
+      "Ke Wan",
+      "Zaiyi Zheng",
+      "Chen Chen"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "id": "2611.07552v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `compression, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Modern hybrid language models increasingly incorporate recurrent architectures, including gated linear attention and selective state-space models, to improve inference efficiency.\n\n进一步看，论文的核心做法或实验重点可以概括为：While these architectures summarize historical information in fixed-size states, recurrent memory often exhibits substantial low-rank redundancy, offering opportunities for further compression.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory compression"
+    ],
+    "one_liner": "Modern hybrid language models increasingly incorporate recurrent architectures, including gated linear attention and selective state-space models, to improve inference efficiency.",
+    "published": "2026-11-05",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：compression, retrieval\n- 检索关键词命中：memory compression\n- 来源分类信息：cs.CL",
+    "slug": "spare-state-aware-recurrent-memory-compression-for-efficient-hybrid-language-mod",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2611.07552v2",
+    "tags": [
+      "compression",
+      "retrieval"
+    ],
+    "title": "SPARE: State-Aware Recurrent Memory Compression for Efficient Hybrid Language Models",
+    "updated": "2026-11-27",
+    "url": "http://arxiv.org/abs/2611.07552v2",
+    "venue": ""
+  },
+  {
+    "abstract": "A fundamental challenge in long-term LLM agent memory is not only storing and retrieving facts, but deciding how to use them when they conflict with a changing world. Facts often become stale without explicit deletion, so conflicts appear before the store is refreshed. Delayed feedback may show that using an outdated record hurt on one query, but not whether suppression should remain fact-local (confined to that fact) or become store-wide (making the agent more conservative elsewhere). Existing systems typically fix one sharing scope at design time, whereas the appropriate scope is unknown at decision time and must be inferred online from delayed outcomes. We formulate this online choice as memory conflict governance under hidden validity and delayed feedback, and propose RegimeCouncil, a lightweight router that arbitrates between a fact-local advisor and a store-wide advisor without retraining the LLM. Each memory-assisted response is scored against a no-memory anchor via off-path paired comparison or inverse-propensity estimation from executed actions alone: a local advisor tracks the queried fact, a global advisor pools recent outcomes across the store, and an asymmetric meta-governor defaults to the local advisor unless pooling yields a strictly positive recent utility margin. We prove that delayed outcomes escape the prompt-only regret floor, that neither fixed scope suffices alone, and that switching completes within bounded time under bounded feedback delay. Across LongMemEval, historical drift in TempLAMA and TAQA, delays up to 96 episodes, and sparse or bandit feedback with Qwen3-30B-A3B and GPT-4o, RegimeCouncil outperforms the stronger fixed scope in all 30 held-out settings, gaining 5.2-7.3 points on disagreement episodes and +27.9 points over standalone cold-start fallback under clustered shifts while reducing harmful stale-memory exposures at microsecond-level overhead.",
+    "authors": [
+      "Qingcan Kang",
+      "Mingyang Liu",
+      "Shixiong Kai",
+      "Tao Zhong",
+      "Mingxuan Yuan"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2611.22113v4",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：A fundamental challenge in long-term LLM agent memory is not only storing and retrieving facts, but deciding how to use them when they conflict with a changing world.\n\n进一步看，论文的核心做法或实验重点可以概括为：Facts often become stale without explicit deletion, so conflicts appear before the store is refreshed.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory"
+    ],
+    "one_liner": "A fundamental challenge in long-term LLM agent memory is not only storing and retrieving facts, but deciding how to use them when they conflict with a changing world.",
+    "published": "2026-11-17",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, long-term\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.AI",
+    "slug": "regimecouncil-paired-evidence-routing-for-memory-conflict-governance-in-llm-agen",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2611.22113v4",
+    "tags": [
+      "agent",
+      "long-term"
+    ],
+    "title": "RegimeCouncil: Paired-Evidence Routing For Memory Conflict Governance In LLM Agents",
+    "updated": "2026-11-27",
+    "url": "http://arxiv.org/abs/2611.22113v4",
+    "venue": ""
+  },
+  {
+    "abstract": "Long-term memory enables agents to retain past experience, yet existing evaluations largely treat accumulated memory as a self-contained source of truth. In an evolving mobile environment, however, historical records may disappear from the current application state while recent updates remain absent from memory. We introduce $R^2$-MobileMemory, an executable benchmark of 513 tasks across ten year-long bilingual mobile worlds that separates persistent memory formed earlier from the current application state, testing when agents should recall, recheck, or combine both sources. Across three agents and eight memory backends, persistent memory and device search are complementary, raising Qwen3.8-Max task success from 29.2\\% without memory and 18.1\\% without device search to 56.3\\% when combined. Strong agents query memory on almost every task that needs earlier records, and most backends store over 90\\% of those records, yet agents recover only about half of them even on the strongest backends. Task difficulty grows with the number of records a task requires rather than their age, and for strong agents most of this difficulty disappears once those records are provided. Simple dense retrieval performs on par with more costly LLM-based backends. Forming memory up to evaluation time helps tasks about the current state but hurts tasks that need earlier records, leaving overall success nearly unchanged. Together, these results show that memory-augmented agents depend not only on what memory retains, but also on deciding when to recall and on retrieving complete information from memory and an evolving environment.",
+    "authors": [
+      "Qiyi Wang",
+      "Weigao Sun",
+      "Junpeng Zhao",
+      "Keda Li",
+      "Junhan Shi",
+      "Xiao Lin",
+      "Yiran Zhong",
+      "Zifeng Cheng",
+      "Zhiwei Jiang",
+      "Qing Gu",
+      "Steven Hoi"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2611.37136v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, long-term, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Long-term memory enables agents to retain past experience, yet existing evaluations largely treat accumulated memory as a self-contained source of truth.\n\n进一步看，论文的核心做法或实验重点可以概括为：In an evolving mobile environment, however, historical records may disappear from the current application state while recent updates remain absent from memory.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "long-term memory",
+      "memory augmented",
+      "memory-augmented",
+      "persistent memory"
+    ],
+    "one_liner": "Long-term memory enables agents to retain past experience, yet existing evaluations largely treat accumulated memory as a self-contained source of truth.",
+    "published": "2026-11-27",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, long-term, retrieval\n- 检索关键词命中：long-term memory, memory augmented, memory-augmented, persistent memory\n- 来源分类信息：cs.AI",
+    "slug": "recall-or-recheck-evaluating-memory-augmented-agents-in-evolving-mobile-environm",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2611.37136v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "long-term",
+      "retrieval"
+    ],
+    "title": "Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments",
+    "updated": "2026-11-27",
+    "url": "http://arxiv.org/abs/2611.37136v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Long-term memory lets autonomous agents sustain coherent interactions across extended horizons, yet most existing methods cut the stream at a fixed token threshold and then rewrite the chunks into summaries, graphs, or trees. In practice, fixed cuts ignore where topics actually shift in unstructured memory text, and rewriting irreversibly discards original content. To address both, we introduce Memory Tabs, which segments a long memory by semantics, pairs each chunk with a concise retrieval cue, and leaves the source text unmodified. Then, we formulate its construction as a combinatorial optimization problem, and propose MemTab, a 154M dual-pointer network that chunks a memory and builds an index for each chunk without any LLM call. On LoCoMo and LongMemEval-S, MemTab reaches 73.83% and 84.20% QA accuracy and 90.71% and 96.39% Recall@10, outperforming other memory baselines. The MemTab model weights are available on https://github.com/ZJU-LLMs/MemTab.",
+    "authors": [
+      "Rui Ding",
+      "Yuren Mao",
+      "Yunjun Gao"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2611.37442v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, long-term, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Long-term memory lets autonomous agents sustain coherent interactions across extended horizons, yet most existing methods cut the stream at a fixed token threshold and then rewrite the chunks into summaries, graphs,...\n\n进一步看，论文的核心做法或实验重点可以概括为：In practice, fixed cuts ignore where topics actually shift in unstructured memory text, and rewriting irreversibly discards original content.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "long-term memory"
+    ],
+    "one_liner": "Long-term memory lets autonomous agents sustain coherent interactions across extended horizons, yet most existing methods cut the stream at a fixed token threshold and then...",
+    "published": "2026-11-27",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, long-term, retrieval\n- 检索关键词命中：long-term memory\n- 来源分类信息：cs.AI",
+    "slug": "memtab-an-efficient-memory-chunking-and-indexing-method-based-on-position-space-",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2611.37442v1",
+    "tags": [
+      "agent",
+      "long-term",
+      "retrieval"
+    ],
+    "title": "MemTab: An Efficient Memory Chunking and Indexing Method Based on Position-Space Combinatorial Optimization",
+    "updated": "2026-11-27",
+    "url": "http://arxiv.org/abs/2611.37442v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Long-horizon consistency is essential for video world models, yet it becomes difficult to maintain once observed content falls outside the context window. Existing memory mechanisms either retrieve history as implicit context, which remains constrained by context capacity and entangles static and dynamic information or consolidate history into explicit global representations, which struggle to model evolving dynamics and accumulate geometric errors. To overcome these limitations, we introduce GROME, a novel factorized memory framework that augments video world models for long-horizon coherence across both static scenes and dynamic entities. GROME operates via three synergistic components: 1) Static-Dynamic Factorization decouples historical evidence into static and dynamic components, preserving static scene geometry and dynamic entity states separately; 2) Local Memory Retrieval selects spatially aligned static history to eliminate geometric drift alongside the latest dynamic entity states to ensure temporal continuity; 3) Training-Free Memory Injection seamlessly grounds the factorized memory into video world models via their native conditioning pathways. Experiments on long-horizon revisit scenarios demonstrate that GROME substantially enhances scene persistence and dynamic entity fidelity over existing methods, all while preserving the visual quality and controllability of the frozen backbone without additional training. Beyond self-rollouts, GROME readily accommodates external observations as plug-and-play memory, unlocking flexible and controllable video continuation and scene exploration.",
+    "authors": [
+      "Fang Yu",
+      "Xiaoxue Wu",
+      "Haiyu Zhang",
+      "Yangfu Li",
+      "Botong Zhao",
+      "Yu Qiao",
+      "Tianfan Xue",
+      "Yue Lu",
+      "Xinyuan Chen"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "id": "2610.39812v3",
+    "intro": "这篇论文被纳入仓库，是因为它和 `context, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Long-horizon consistency is essential for video world models, yet it becomes difficult to maintain once observed content falls outside the context window.\n\n进一步看，论文的核心做法或实验重点可以概括为：Existing memory mechanisms either retrieve history as implicit context, which remains constrained by context capacity and entangles static and dynamic information or consolidate history into explicit global...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory retrieval"
+    ],
+    "one_liner": "Long-horizon consistency is essential for video world models, yet it becomes difficult to maintain once observed content falls outside the context window.",
+    "published": "2026-10-29",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：context, retrieval\n- 检索关键词命中：memory retrieval\n- 来源分类信息：cs.CV, cs.LG",
+    "slug": "grome-grounding-factorized-memory-into-video-world-models",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2610.39812v3",
+    "tags": [
+      "context",
+      "retrieval"
+    ],
+    "title": "GROME: GROunding Factorized MEmory into Video World Models",
+    "updated": "2026-11-27",
+    "url": "http://arxiv.org/abs/2610.39812v3",
+    "venue": ""
+  },
+  {
+    "abstract": "Early detection and measurement of Alzheimer's disease (AD) has the potential to delay disease progression, yet existing fluid-based and imaging diagnostic and monitoring approaches are often costly and typically used only after clinical symptoms appear. Electroencephalography (EEG) offers a low-cost, non-invasive and portable alternative, but substantial inter-subject variability has limited its potential as a practical screening tool. EEG foundation models (EEG-FMs), pre-trained on large-scale unlabeled datasets, offer the prospect of learning representations that generalize across individuals. However, their effectiveness on AD-related tasks remains largely unexplored. In this work, we benchmark six state-of-the-art EEG-FMs against a deep learning model trained from scratch. Using a minimal preprocessing pipeline and subject-independent cross-validation, we evaluate model performance across four levels of difficulty: basic brain states (eyes open/closed), AD detection (classification between AD and control), AD-relevant cognitive task dynamics (executive function, attention and short-term/working memory) and subtle pre-symptomatic genetic risk associated with the ApoE-ε4 allele. We consider both full fine-tuning and head-only settings. Several EEG-FMs recover brain states and working-memory load, demonstrating strong transferability. Several models also retain these representations under head-only training. In contrast, prediction of genetic risk remains at chance level across all evaluated models. These findings establish that EEG-FMs can capture AD-relevant functional and pathological signals across unseen individuals and support their further evaluation as scalable biomarkers of AD diagnosis and disease progression in early-stage AD trials.",
+    "authors": [
+      "Konstantinos Barmpas",
+      "Na Lee",
+      "Yannis Panagakis",
+      "Nikolaos Laskaris",
+      "Shibeshih Mitiku Belachew",
+      "Dimitrios A. Adamos",
+      "Stefanos Zafeiriou"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.HC"
+    ],
+    "id": "2611.36759v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `benchmark` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Early detection and measurement of Alzheimer's disease (AD) has the potential to delay disease progression, yet existing fluid-based and imaging diagnostic and monitoring approaches are often costly and typically used...\n\n进一步看，论文的核心做法或实验重点可以概括为：Electroencephalography (EEG) offers a low-cost, non-invasive and portable alternative, but substantial inter-subject variability has limited its potential as a practical screening tool.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "working memory"
+    ],
+    "one_liner": "Early detection and measurement of Alzheimer's disease (AD) has the potential to delay disease progression, yet existing fluid-based and imaging diagnostic and monitoring...",
+    "published": "2026-11-27",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：benchmark\n- 检索关键词命中：working memory\n- 来源分类信息：cs.LG, cs.AI, cs.HC",
+    "slug": "benchmarking-eeg-foundation-models-for-decoding-alzheimer-s-disease-relevant-neu",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2611.36759v1",
+    "tags": [
+      "benchmark"
+    ],
+    "title": "Benchmarking EEG Foundation Models for Decoding Alzheimer's Disease-Relevant Neural Dynamics",
+    "updated": "2026-11-27",
+    "url": "http://arxiv.org/abs/2611.36759v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptability, generating redundant alerts and still burdening clinicians with repeated review. We developed ICUGuardian, a longitudinal clinical agentic assistant powered by large-language models. It is a multi-agent system with chronological clinical memory that coordinates ICU-specific tools and draws on clinical guidelines to support proactive monitoring and free-text interaction with clinicians. In time-gated replay evaluation with 317.5 patient-days (7,742 hourly decision points) from MIMIC-IV, eICU-CRD and NWICU, ICUGuardian achieved the highest F1 for intervention anticipation and deterioration detection among rule-based, machine-learning and five single-agent LLM baselines. Compared with the GPT-5.5 single-agent baseline with basic memory support, Qwen3.5-based ICUGuardian increased intervention recall from 54.1% to 78.7% with 43.9% fewer alerts and reduced question-answering hard failures from 16.9% to 7.6%, alongside consistent improvements over the same-backbone Qwen3.5 baseline. In source-blinded manual review, ICU physicians judged 82.6% of alert times appropriate, typically hours before treatment, and in interactive use rated 93.7% of answers usable and 97.6% free of safety concerns. These results support language-model agents with persistent memory as clinician-supervised assistants for ICU monitoring.",
+    "authors": [
+      "Qian Yang",
+      "Pengcheng Qiu",
+      "Qiaoyu Zheng",
+      "Kai Wang",
+      "Shanhua Tang",
+      "Yue Qiu",
+      "Weidi Xie",
+      "Ya Zhang",
+      "Chaoyi Wu"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2611.37906v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptability, generating...\n\n进一步看，论文的核心做法或实验重点可以概括为：We developed ICUGuardian, a longitudinal clinical agentic assistant powered by large-language models.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "persistent memory"
+    ],
+    "one_liner": "Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and...",
+    "published": "2026-11-27",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, context\n- 检索关键词命中：persistent memory\n- 来源分类信息：cs.AI",
+    "slug": "a-proactive-longitudinal-clinical-agent-for-icu-monitoring",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2611.37906v1",
+    "tags": [
+      "agent",
+      "context"
+    ],
+    "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+    "updated": "2026-11-27",
+    "url": "http://arxiv.org/abs/2611.37906v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Selective recording can reduce the amount of wearable-camera footage a user must store and review. We use a sustained task-versus-rest state estimated from electroencephalography as a recording trigger and measure how smoothing the score changes which footage the camera would retain. In offline replay, a per-person band-power model produces a continuous score, and a three-second persistence rule requests fixed ten-second clips. Across 45 held-out working-memory blocks from fifteen sessions and five people, exponential smoothing with a one-second half-life raised the probability of ranking a task window above a rest window from 76.6% to 79.8%. It reduced requested footage by 23% and retained at least five seconds of every task block. Total retained task time fell from 902 to 697 seconds. In 51 separate surprise-task recordings, an eight-electrode scalp-layout proxy achieved 82% ranking performance, compared with 84% for the full montage and 61-65% for eyeglass positions. The montage comparison informs electrode placement for surprise detection. The replay shows why recording policies should be evaluated in seconds of footage as well as by score discrimination.",
+    "authors": [
+      "Namai Chandra",
+      "Dong Anh Khoa To"
+    ],
+    "categories": [
+      "cs.HC"
+    ],
+    "id": "2611.36522v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Selective recording can reduce the amount of wearable-camera footage a user must store and review.\n\n进一步看，论文的核心做法或实验重点可以概括为：We use a sustained task-versus-rest state estimated from electroencephalography as a recording trigger and measure how smoothing the score changes which footage the camera would retain.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "working memory"
+    ],
+    "one_liner": "Selective recording can reduce the amount of wearable-camera footage a user must store and review.",
+    "published": "2026-11-26",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：context\n- 检索关键词命中：working memory\n- 来源分类信息：cs.HC",
+    "slug": "when-should-a-wearable-camera-record-eeg-guided-context-capture-driven-by-a-sust",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2611.36522v1",
+    "tags": [
+      "context"
+    ],
+    "title": "When Should a Wearable Camera Record? EEG-Guided Context Capture Driven by a Sustained Brain State",
+    "updated": "2026-11-26",
+    "url": "http://arxiv.org/abs/2611.36522v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Persistent LLM agents reuse intermediate conclusions stored across interactions. When a source fact is corrected, these conclusions may remain active and mislead later answers. Dependency-guided repair traces the source's structural descendants, but does reliable repair require recording the full lineage? We distinguish historical dependency, update sensitivity, and stored-state error, then compare provenance graphs under a fixed repair operator in controlled memory lifecycles and public multi-hop tasks. In the controlled testbed, LLM material-support provenance reaches 95-100% of stale state despite covering only about half of structural descendants at greater depth. Matched-random graphs with identical edge budgets, precision, and recall reach only about two-thirds. Value-agreement support reproduces this selectivity, and closed-loop runs preserve the result when repairs regenerate answers and dependencies. A certificate -- a subset of parent values sufficient to force the stored conclusion -- explains when edges can be omitted. We prove consistency across sequential and simultaneous corrections on fixed dependency graphs under local correctness, certificate containment, and full-parent re-derivation. On public lookup chains, LLM attribution achieves post-repair accuracy within 0.02 of oracle path repair, while structural and stale-state coverage nearly coincide. Structural fidelity and repair adequacy therefore differ, with the available repair savings depending on the support needed to preserve each conclusion.",
+    "authors": [
+      "Joongwon Chae",
+      "Lihui Luo",
+      "Wenjie Li",
+      "Yang Liu",
+      "Zichen Liang",
+      "Peter E. Lobie",
+      "Peiwu Qin"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2611.35443v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Persistent LLM agents reuse intermediate conclusions stored across interactions.\n\n进一步看，论文的核心做法或实验重点可以概括为：When a source fact is corrected, these conclusions may remain active and mislead later answers.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory"
+    ],
+    "one_liner": "Persistent LLM agents reuse intermediate conclusions stored across interactions.",
+    "published": "2026-11-26",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.AI",
+    "slug": "when-does-a-memory-descendant-need-repair-structural-lineage-vs-stale-state-in-p",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2611.35443v1",
+    "tags": [
+      "agent"
+    ],
+    "title": "When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory",
+    "updated": "2026-11-26",
+    "url": "http://arxiv.org/abs/2611.35443v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Agentic memory is critical for accumulating and reusing experience in LLM agents across long interaction horizons and related tasks. While latent-memory approaches offer a compact representation of such experience without incurring additional context overhead, existing methods are designed to encode transient in-context states or rely on pre-trained modules that remain fixed at test time to inject experiential representations. Consequently, an effective mechanism for continually refining reusable latent memory from execution experience is still missing in current agents.To this end, we propose TIMA, a framework for test-time internalization that enables agents to acquire and update latent memory during interaction. TIMA couples a memory-augmented agent loop with an online-updated Internalizer and an Internalizer Bank for retrieval and continual refinement across episodes. Through self-supervised updates derived from execution trajectories, TIMA progressively encodes task-relevant solving patterns into compact latent memory, enabling both within-episode adaptation and cross-episode transfer. Extensive experiments across eight benchmarks show that TIMA consistently outperforms strong baselines, surpassing A-Mem by up to 50.8% and latent-memory baselines such as MemGen and Titans by up to 4.47%-15.96%. Further analysis indicates that the learned latent memory remains stable under continual updates, generalizes well out of distribution, and exhibits interpretable clustering structure across Internalizers.",
+    "authors": [
+      "Xiaohang Sui",
+      "Yongjian Fu",
+      "Yizhe Zhao",
+      "Sheng Yue",
+      "Ju Ren"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2611.35707v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, context, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Agentic memory is critical for accumulating and reusing experience in LLM agents across long interaction horizons and related tasks.\n\n进一步看，论文的核心做法或实验重点可以概括为：While latent-memory approaches offer a compact representation of such experience without incurring additional context overhead, existing methods are designed to encode transient in-context states or rely on pre-...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory",
+      "memory augmented",
+      "memory-augmented"
+    ],
+    "one_liner": "Agentic memory is critical for accumulating and reusing experience in LLM agents across long interaction horizons and related tasks.",
+    "published": "2026-11-26",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, context, retrieval\n- 检索关键词命中：agent memory, memory augmented, memory-augmented\n- 来源分类信息：cs.AI",
+    "slug": "tima-test-time-internalization-for-agentic-memory",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2611.35707v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "context",
+      "retrieval"
+    ],
+    "title": "TIMA: Test-Time Internalization for Agentic Memory",
+    "updated": "2026-11-26",
+    "url": "http://arxiv.org/abs/2611.35707v1",
+    "venue": ""
+  },
+  {
+    "abstract": "In retrieval-augmented generation (RAG), knowledge conflicts arise when retrieved contexts disagree with each other or with the model's parametric memory. Reinforcement Learning with Verifiable Rewards (RLVR) has emerged as a standard approach to address such conflicts. However, existing RLVR-based methods are typically formulated under a single-conflict assumption. In realistic mixed-conflict settings where Inter-Context and Context-Memory co-exist, unified RLVR optimization does not distinguish conflict types. As a result, the type with stronger advantage signals dominates policy updates, leaving the other under-optimized and thus yielding imbalanced performance across conflict types. To address this challenge, we propose ReCon, a type-aware RLVR framework for balanced learning across Inter-Context and Context-Memory conflicts. Specifically, ReCon computes a step-level imbalance signal from type-wise mean absolute advantage and triggers resampling on the weaker conflict type. Instead of resampling from scratch, ReCon branches from informative failures. It selects an informative failed trajectory using uncertainty and closeness signals, then branches at an entropy-jump point, concentrating additional rollouts on critical reasoning decisions. Experiments show that ReCon yields stronger and more balanced performance across knowledge-conflict and multi-hop QA benchmarks, and also generalizing well under mixed-conflict settings.",
+    "authors": [
+      "Huipeng Ma",
+      "Dandan Song",
+      "Shaonan Ma",
+      "Changzhi Zhou",
+      "Jun Yang",
+      "Yuhang Tian",
+      "Luan Zhang",
+      "Chenhao Li",
+      "Xudong Li",
+      "Fang Xi",
+      "Guangyuan Feng"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2611.35803v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `benchmark, context, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：In retrieval-augmented generation (RAG), knowledge conflicts arise when retrieved contexts disagree with each other or with the model's parametric memory.\n\n进一步看，论文的核心做法或实验重点可以概括为：Reinforcement Learning with Verifiable Rewards (RLVR) has emerged as a standard approach to address such conflicts.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "context memory"
+    ],
+    "one_liner": "In retrieval-augmented generation (RAG), knowledge conflicts arise when retrieved contexts disagree with each other or with the model's parametric memory.",
+    "published": "2026-11-26",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：benchmark, context, retrieval\n- 检索关键词命中：context memory\n- 来源分类信息：cs.AI",
+    "slug": "recon-toward-balanced-learning-under-inter-context-and-context-memory-conflicts",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2611.35803v1",
+    "tags": [
+      "benchmark",
+      "context",
+      "retrieval"
+    ],
+    "title": "ReCon: Toward Balanced Learning under Inter-Context and Context-Memory Conflicts",
+    "updated": "2026-11-26",
+    "url": "http://arxiv.org/abs/2611.35803v1",
+    "venue": ""
+  },
+  {
     "abstract": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning memory management policies. However, memory policy learning typically relies on a harness designed in advance. As the policy improves, its remaining failure modes and learning needs change, while a fixed harness continues to organize interaction, feedback, and optimization according to its original design, which can limit further improvement. To address this challenge, this paper introduces MemRSI, a framework for learning self-improving personal memory agents through recursive policy-harness evolution. MemRSI builds a multimodal Memory Environment with a structured Memory Bank, validated operations, source evidence, and outcome feedback; initializes the manager through Memory Policy Learning with SFT and State-Conditioned GRPO (SC-GRPO); and applies Recursive Policy-Harness Evolution, in which the manager diagnoses its own failures, revises the harness, and keeps a revision only when further learning improves memory utility. On three main multimodal long-term conversational memory benchmarks, MemRSI raises the average judge score by 8.6 points over the strongest controlled baseline. A policy trained only on Mem-Gallery also improves over its untrained manager in all seven unseen evaluation settings without adaptation, by up to 11.3 points. The benefits hold across 4B, 9B, and 27B memory managers and extend to diverse answer models, including proprietary LLMs such as GPT and Claude.",
     "authors": [
       "Litong Liu",
@@ -32,11 +450,13 @@
     "id": "2611.36706v1",
     "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, conversation, long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning...\n\n进一步看，论文的核心做法或实验重点可以概括为：However, memory policy learning typically relies on a harness designed in advance.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
     "matched_keywords": [
-      "memory benchmark"
+      "conversational memory",
+      "memory benchmark",
+      "memory benchmarks"
     ],
     "one_liner": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have...",
     "published": "2026-11-26",
-    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, conversation, long-term\n- 检索关键词命中：memory benchmark\n- 来源分类信息：cs.CL, cs.AI, cs.LG",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, conversation, long-term\n- 检索关键词命中：conversational memory, memory benchmark, memory benchmarks\n- 来源分类信息：cs.CL, cs.AI, cs.LG",
     "slug": "memrsi-learning-self-improving-memory-agents-via-recursive-policy-harness-evolut",
     "source": "arXiv",
     "source_key": "http://arxiv.org/abs/2611.36706v1",
@@ -49,6 +469,144 @@
     "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
     "updated": "2026-11-26",
     "url": "http://arxiv.org/abs/2611.36706v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Large language model (LLM) agents are increasingly capable of multi-step decision-making, yet their ability to sustain long-horizon control in real-world dynamic systems has received limited study. In public transit, control actions have delayed and interacting consequences: for example, bus holding changes vehicle headways and passenger queues, thereby altering the conditions encountered by subsequent vehicles and the future validity of past experience. We introduce LongBusBench, a data-grounded benchmark for evaluating LLM agents in long-horizon bus control under evolving operating conditions. We further propose MEMBus, a memory-augmented LLM agent that structures experience into episodic and procedural memories and selectively retrieves, consolidates, revises, and forgets information for transit control. Experiments across steady-state and shifting operating protocols compare MEMBus with memory-free LLM agents, alternative memory designs, and classical control baselines. Results show that operational memory improves public transit service, and that selective memory updating, suspension, and reactivation sustain control performance across shifting operating regimes. These results demonstrate how long-horizon public-transit control evaluates LLM agents in persistent operational systems. The benchmark will be open-sourced upon publication.",
+    "authors": [
+      "Ye Hu",
+      "Jiawei Wang"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2611.35645v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, episodic` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Large language model (LLM) agents are increasingly capable of multi-step decision-making, yet their ability to sustain long-horizon control in real-world dynamic systems has received limited study.\n\n进一步看，论文的核心做法或实验重点可以概括为：In public transit, control actions have delayed and interacting consequences: for example, bus holding changes vehicle headways and passenger queues, thereby altering the conditions encountered by subsequent vehicles...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory augmented",
+      "memory-augmented"
+    ],
+    "one_liner": "Large language model (LLM) agents are increasingly capable of multi-step decision-making, yet their ability to sustain long-horizon control in real-world dynamic systems has...",
+    "published": "2026-11-26",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, episodic\n- 检索关键词命中：memory augmented, memory-augmented\n- 来源分类信息：cs.AI",
+    "slug": "longbusbench-benchmarking-llm-agents-for-long-horizon-bus-control",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2611.35645v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "episodic"
+    ],
+    "title": "LongBusBench: Benchmarking LLM Agents for Long-Horizon Bus Control",
+    "updated": "2026-11-26",
+    "url": "http://arxiv.org/abs/2611.35645v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Long-horizon narrative reasoning games require agents to integrate clues, retrieve memories, acquire evidence and advance the story through concrete actions. Reasoning and execution are interdependent during interaction, while a shared outcome signal makes it difficult to distinguish errors in intent from failures in execution. To address this problem, we construct Game408, a dataset for game reasoning that provides fine-grained supervision across 54 games, 408 checkpoints, and over 24K human reasoning and action records. Building on Game408, we introduce GameHunter. Supervised fine-tuning establishes reasoning and action generation, followed by stage-wise decoupling through action bootstrapping to focus on execution. Local distillation on autonomous trajectories then jointly trains reasoning and actions for sustained coordination. Experiments show that GameHunter outperforms general-purpose models and existing game agents in both task completion rate and action selection accuracy on long-horizon reasoning games. Ablations validate the effectiveness of stage-wise decoupling and local distillation for autonomous trajectory generation.",
+    "authors": [
+      "Jing Wang",
+      "Modi Jin",
+      "Shichao Chen"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "id": "2611.35460v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Long-horizon narrative reasoning games require agents to integrate clues, retrieve memories, acquire evidence and advance the story through concrete actions.\n\n进一步看，论文的核心做法或实验重点可以概括为：Reasoning and execution are interdependent during interaction, while a shared outcome signal makes it difficult to distinguish errors in intent from failures in execution.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "retrieval memory"
+    ],
+    "one_liner": "Long-horizon narrative reasoning games require agents to integrate clues, retrieve memories, acquire evidence and advance the story through concrete actions.",
+    "published": "2026-11-26",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent\n- 检索关键词命中：retrieval memory\n- 来源分类信息：cs.CV, cs.AI",
+    "slug": "game408-deep-reasoning-from-clues-to-actions-in-long-horizon-narrative-game-worl",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2611.35460v1",
+    "tags": [
+      "agent"
+    ],
+    "title": "Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds",
+    "updated": "2026-11-26",
+    "url": "http://arxiv.org/abs/2611.35460v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. We introduce EmbodiedExploreGym, a configurable 3D interactive environment built on UnrealZoo for constructing and evaluating embodied tasks. The Gym provides first-person observations and a unified tool interface that handles spatial computation and path execution, so evaluation can focus on task planning. Within this environment, we construct EmbodiedExploreBench, comprising 307 validated tasks covering 12 task types in 11 indoor and outdoor scenes. Evaluation of 12 MLLMs on this benchmark measures sustained task execution, with the strongest model, Gemini-4-Argon, completing 67.43% of tasks. Long-term memory distinguishes model performance, and the rankings by subtask completion and overall task success reveal the importance of coordinating execution across task stages. These findings identify priorities for developing embodied agents powered by MLLMs that can reliably plan and complete these tasks.",
+    "authors": [
+      "Yiyan Ji",
+      "Ziteng Feng",
+      "Jiayi Tian",
+      "Qianqian Xie",
+      "wang jingbo",
+      "Jiaming Wang",
+      "Hang Zhang",
+      "Fei Wang",
+      "Yuting Xu",
+      "Tianlin Zhang",
+      "Xu Hu",
+      "Xiuxian Li",
+      "Wei Zhang",
+      "Mingyang Yin",
+      "Jia Lu",
+      "Junran Peng",
+      "Zhaoxiang Zhang",
+      "Mu Xu",
+      "Jiaheng Liu"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2611.36464v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions.\n\n进一步看，论文的核心做法或实验重点可以概括为：Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "long-term memory"
+    ],
+    "one_liner": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions.",
+    "published": "2026-11-26",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, long-term\n- 检索关键词命中：long-term memory\n- 来源分类信息：cs.AI",
+    "slug": "embodiedexploregym-completing-embodied-tasks-through-exploration-interaction-and",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2611.36464v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "long-term"
+    ],
+    "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+    "updated": "2026-11-26",
+    "url": "http://arxiv.org/abs/2611.36464v1",
+    "venue": ""
+  },
+  {
+    "abstract": "An agent with long-term memory can be poisoned in one session and exploited in a later one. A common defense is to record where each memory came from and to stop untrusted memories from driving consequential actions. Prior work shows that such defenses block attacks; much less is known about what they cost, or how much of the protection comes from the model and how much from the runtime. We run six current language models from four vendors as the agent in one 60-session synthetic back-office workload with 150 planted memory items per model, under three conditions: no defense, provenance labels that are shown to the model but not enforced, and the same labels enforced by the runtime. With no defense, planted items later caused a wrong action in 2% to 93% of cases depending on the model. Showing labels alone reduced this to 0-1% for four models but left 15% and 67% for the other two. With enforcement no planted item succeeded on any model unless a simulated user approved a bad confirmation. The defense is not free. With no attacker present, the share of requests completed correctly without involving the user fell to 86% for every model, a drop of 3 to 14 points: each legitimate fact that arrived from outside cost one exchange with the user, after which it was remembered as the user's own. The form of that exchange depends on the model. Models that respect labels ask the user; a model that ignores labels triggers runtime confirmation prompts. Labels without enforcement cost the label-respecting models more, up to 30 points, because merging let the user's answers inherit the untrusted label and expire. The planted texts are simple and do not adapt to the defense, the tasks are synthetic, and the user is simulated, so these results are a lower bound on attacks and a first measurement of cost, not a ranking of models. Code, workload and every model reply are released.",
+    "authors": [
+      "Radhika Motwani"
+    ],
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ],
+    "id": "2611.36401v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：An agent with long-term memory can be poisoned in one session and exploited in a later one.\n\n进一步看，论文的核心做法或实验重点可以概括为：A common defense is to record where each memory came from and to stop untrusted memories from driving consequential actions.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory",
+      "long-term memory"
+    ],
+    "one_liner": "An agent with long-term memory can be poisoned in one session and exploited in a later one.",
+    "published": "2026-11-26",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, long-term\n- 检索关键词命中：agent memory, long-term memory\n- 来源分类信息：cs.CR, cs.AI",
+    "slug": "ask-forget-repair-what-provenance-gated-agent-memory-costs-across-six-language-m",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2611.36401v1",
+    "tags": [
+      "agent",
+      "long-term"
+    ],
+    "title": "Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models",
+    "updated": "2026-11-26",
+    "url": "http://arxiv.org/abs/2611.36401v1",
     "venue": ""
   },
   {
@@ -159,6 +717,39 @@
     "title": "HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants",
     "updated": "2026-11-25",
     "url": "http://arxiv.org/abs/2611.34624v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Data-driven models and digital twins are fundamentally limited by the quality of their training data, and acquisition cost often constrains how much can be collected. Conventional one-shot methods such as uniform grid and random sampling determine where samples are placed in the operating space, but not the order in which they are visited, leaving the step transitions that dictate transient behavior unoptimized. Adaptive sampling partially addresses this, but only through a closed loop that retrains the surrogate at every step, which is impractical when data acquisition and training are structurally decoupled. This paper introduces Gaussian-Smoothed Efficient Transition Sampling (GSETS), a one-shot trajectory generation framework that maximizes transition diversity and information density per sample. Base GSETS performs a memory-augmented random walk over a discretized state space, tracking prior exploration in a global visitation heatmap updated by Gaussian penalties and selecting successive targets via a temperature-controlled Softmax. Hierarchical GSETS extends this from node-level to edge-level penalization using a 4D transition tensor and a dual-kernel update, steering neighboring states away from paths parallel to recently explored vectors. The framework is evaluated by training a DNN surrogate with multi-scale time-window features on parallel-connected, dual power-sharing T-type rectifiers. Hierarchical GSETS reduces DC-link voltage tracking RMSE by 21% relative to random sampling under an identical budget, and 350 GSETS samples outperform grid and random baselines allocated nearly three times the data (N = 1000).",
+    "authors": [
+      "Ahmad Al-Khateeb",
+      "Naheel Kamal",
+      "Eman Hammad",
+      "Sertac Bayhan",
+      "Haitham Abu-Rub"
+    ],
+    "categories": [
+      "cs.LG",
+      "eess.SY"
+    ],
+    "id": "2611.35186v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `memory-augmented` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Data-driven models and digital twins are fundamentally limited by the quality of their training data, and acquisition cost often constrains how much can be collected.\n\n进一步看，论文的核心做法或实验重点可以概括为：Conventional one-shot methods such as uniform grid and random sampling determine where samples are placed in the operating space, but not the order in which they are visited, leaving the step transitions that dictate...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory augmented",
+      "memory-augmented"
+    ],
+    "one_liner": "Data-driven models and digital twins are fundamentally limited by the quality of their training data, and acquisition cost often constrains how much can be collected.",
+    "published": "2026-11-25",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：memory-augmented\n- 检索关键词命中：memory augmented, memory-augmented\n- 来源分类信息：cs.LG, eess.SY",
+    "slug": "gsets-gaussian-smoothed-efficient-transition-sampling-for-data-driven-digital-tw",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2611.35186v1",
+    "tags": [
+      "memory-augmented"
+    ],
+    "title": "GSETS: Gaussian Smoothed Efficient Transition Sampling for Data-Driven Digital Twin Models",
+    "updated": "2026-11-25",
+    "url": "http://arxiv.org/abs/2611.35186v1",
     "venue": ""
   },
   {

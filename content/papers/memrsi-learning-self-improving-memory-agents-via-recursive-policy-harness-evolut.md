@@ -27,7 +27,7 @@ Effective memory management enables personalized agents to use historical intera
 ## Why It Was Included
 - 来源：arXiv
 - 高亮主题命中：agent, benchmark, conversation, long-term
-- 检索关键词命中：memory benchmark
+- 检索关键词命中：conversational memory, memory benchmark, memory benchmarks
 - 来源分类信息：cs.CL, cs.AI, cs.LG
 
 ## Abstract Snapshot
