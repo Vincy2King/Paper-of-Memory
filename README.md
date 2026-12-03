@@ -39,39 +39,39 @@ python3 scripts/update_papers.py --build-only
 
 ## Repository Snapshot
 
-- Total tracked papers: **1778**
-- Last generated: **2026-12-02**
+- Total tracked papers: **1820**
+- Last generated: **2026-12-03**
 
 ## Papers by Source
 
 - ACL Anthology: **24**
-- arXiv: **1608**
+- arXiv: **1650**
 - OpenReview: **146**
 
 ## Latest Papers
 
 | Date | Source | Paper | Tags |
 | --- | --- | --- | --- |
-| 2026-11-27 | arXiv | [We Are What We Remember: Mental-State-Driven Memory for Long-Term Character Dialogue](content/papers/we-are-what-we-remember-mental-state-driven-memory-for-long-term-character-dialo.md) | agent, benchmark, context |
-| 2026-11-27 | arXiv | [SPARE: State-Aware Recurrent Memory Compression for Efficient Hybrid Language Models](content/papers/spare-state-aware-recurrent-memory-compression-for-efficient-hybrid-language-mod.md) | compression, retrieval |
-| 2026-11-27 | arXiv | [RegimeCouncil: Paired-Evidence Routing For Memory Conflict Governance In LLM Agents](content/papers/regimecouncil-paired-evidence-routing-for-memory-conflict-governance-in-llm-agen.md) | agent, long-term |
-| 2026-11-27 | arXiv | [Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments](content/papers/recall-or-recheck-evaluating-memory-augmented-agents-in-evolving-mobile-environm.md) | agent, benchmark, long-term |
-| 2026-11-27 | arXiv | [MemTab: An Efficient Memory Chunking and Indexing Method Based on Position-Space Combinatorial Optimization](content/papers/memtab-an-efficient-memory-chunking-and-indexing-method-based-on-position-space-.md) | agent, long-term, retrieval |
-| 2026-11-27 | arXiv | [GROME: GROunding Factorized MEmory into Video World Models](content/papers/grome-grounding-factorized-memory-into-video-world-models.md) | context, retrieval |
-| 2026-11-27 | arXiv | [Benchmarking EEG Foundation Models for Decoding Alzheimer's Disease-Relevant Neural Dynamics](content/papers/benchmarking-eeg-foundation-models-for-decoding-alzheimer-s-disease-relevant-neu.md) | benchmark |
-| 2026-11-27 | arXiv | [A Proactive Longitudinal Clinical Agent for ICU Monitoring](content/papers/a-proactive-longitudinal-clinical-agent-for-icu-monitoring.md) | agent, context |
-| 2026-11-26 | arXiv | [When Should a Wearable Camera Record? EEG-Guided Context Capture Driven by a Sustained Brain State](content/papers/when-should-a-wearable-camera-record-eeg-guided-context-capture-driven-by-a-sust.md) | context |
-| 2026-11-26 | arXiv | [When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory](content/papers/when-does-a-memory-descendant-need-repair-structural-lineage-vs-stale-state-in-p.md) | agent |
-| 2026-11-26 | arXiv | [TIMA: Test-Time Internalization for Agentic Memory](content/papers/tima-test-time-internalization-for-agentic-memory.md) | agent, benchmark, context |
-| 2026-11-26 | arXiv | [ReCon: Toward Balanced Learning under Inter-Context and Context-Memory Conflicts](content/papers/recon-toward-balanced-learning-under-inter-context-and-context-memory-conflicts.md) | benchmark, context, retrieval |
-| 2026-11-26 | arXiv | [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](content/papers/memrsi-learning-self-improving-memory-agents-via-recursive-policy-harness-evolut.md) | agent, benchmark, conversation |
-| 2026-11-26 | arXiv | [LongBusBench: Benchmarking LLM Agents for Long-Horizon Bus Control](content/papers/longbusbench-benchmarking-llm-agents-for-long-horizon-bus-control.md) | agent, benchmark, episodic |
-| 2026-11-26 | arXiv | [Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds](content/papers/game408-deep-reasoning-from-clues-to-actions-in-long-horizon-narrative-game-worl.md) | agent |
-| 2026-11-26 | arXiv | [EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory](content/papers/embodiedexploregym-completing-embodied-tasks-through-exploration-interaction-and.md) | agent, benchmark, long-term |
-| 2026-11-26 | arXiv | [Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models](content/papers/ask-forget-repair-what-provenance-gated-agent-memory-costs-across-six-language-m.md) | agent, long-term |
-| 2026-11-25 | arXiv | [Procedure Inference as Memory: Learning Recruiter Decision Procedures from OKF-Structured Episodes in Multi-Session Hiring Assistants](content/papers/procedure-inference-as-memory-learning-recruiter-decision-procedures-from-okf-st.md) | context, conversation, episodic |
-| 2026-11-25 | arXiv | [JOVE ICE: Intent Guided Cloud Edge Device Collaboration for AI Glasses](content/papers/jove-ice-intent-guided-cloud-edge-device-collaboration-for-ai-glasses.md) | agent, benchmark, retrieval |
-| 2026-11-25 | arXiv | [HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants](content/papers/home-toward-practical-harness-optimization-of-memory-systems-for-ai-assistants.md) | agent, benchmark, retrieval |
+| 2026-12-02 | arXiv | [Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](content/papers/where-self-evolving-memory-systems-lose-their-gains-failure-modes-of-the-evoluti.md) | agent, benchmark, conversation |
+| 2026-12-02 | arXiv | [We Are What We Remember: Mental-State-Driven Memory for Long-Term Character Dialogue](content/papers/we-are-what-we-remember-mental-state-driven-memory-for-long-term-character-dialo.md) | agent, benchmark, context |
+| 2026-12-02 | arXiv | [Synchro: Learning a Unified Video World Model with View-Time Autoregression](content/papers/synchro-learning-a-unified-video-world-model-with-view-time-autoregression.md) | context, long-term, retrieval |
+| 2026-12-02 | arXiv | [SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models](content/papers/snapact-efficient-visual-action-memory-for-long-horizon-vision-language-action-m.md) | benchmark |
+| 2026-12-02 | arXiv | [Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge](content/papers/schema-mem-structured-and-evolving-memory-for-long-term-conversational-knowledge.md) | agent, conversation, long-term |
+| 2026-12-02 | arXiv | [STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory](content/papers/stem-active-abductive-reasoning-for-long-horizon-sparse-state-evolution-via-spat.md) | agent, benchmark, context |
+| 2026-12-02 | arXiv | [MotionCast: Motion Forecasting for Dynamic Memory in Real-Time World Models](content/papers/motioncast-motion-forecasting-for-dynamic-memory-in-real-time-world-models.md) | long-term, retrieval |
+| 2026-12-02 | arXiv | [Hierarchical Conditional Transition Memory for Generative Recommendation](content/papers/hierarchical-conditional-transition-memory-for-generative-recommendation.md) | benchmark, context, retrieval |
+| 2026-12-02 | arXiv | [GenViC: Learning to Generate, Verify, and Commit for Agentic Long Audio-Video Generation](content/papers/genvic-learning-to-generate-verify-and-commit-for-agentic-long-audio-video-gener.md) | agent, retrieval |
+| 2026-12-02 | arXiv | [DUNE: Keeping Derived Memories Consistent with Changing Facts](content/papers/dune-keeping-derived-memories-consistent-with-changing-facts.md) | agent, episodic, long-term |
+| 2026-12-02 | arXiv | [Coupled Activation Flow and Submodular Path Selection for Context-Bounded Knowledge Graph Question Answering](content/papers/coupled-activation-flow-and-submodular-path-selection-for-context-bounded-knowle.md) | agent, context, retrieval |
+| 2026-12-01 | arXiv | [PRISM: Persistent Recursive Implicit Stream Memory for Gaming VLA](content/papers/prism-persistent-recursive-implicit-stream-memory-for-gaming-vla.md) | agent, compression, long-term |
+| 2026-12-01 | arXiv | [Octopus: One Brain, Many Branches -- Learning Multi-Agent Collaboration through Shared KV Memory](content/papers/octopus-one-brain-many-branches-learning-multi-agent-collaboration-through-share.md) | agent, context |
+| 2026-12-01 | arXiv | [Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](content/papers/navigation-code-world-model-decoupling-semantic-path-planning-from-visual-render.md) | benchmark, episodic |
+| 2026-12-01 | arXiv | [MXI-MemICL: Towards In-Context Robot Manipulation through Self-Retrieved Interaction Memory](content/papers/mxi-memicl-towards-in-context-robot-manipulation-through-self-retrieved-interact.md) | context |
+| 2026-12-01 | arXiv | [Human-like recursion difficulty without human-like memory constraints](content/papers/human-like-recursion-difficulty-without-human-like-memory-constraints.md) | working memory |
+| 2026-12-01 | arXiv | [DC-Bench: Does Agent Memory Keep What Decisions Depend On?](content/papers/dc-bench-does-agent-memory-keep-what-decisions-depend-on.md) | agent, benchmark, context |
+| 2026-12-01 | arXiv | [D-ACR: Dialogue-Aware Context Retrieval for Long-Term Conversational Memory](content/papers/d-acr-dialogue-aware-context-retrieval-for-long-term-conversational-memory.md) | benchmark, context, conversation |
+| 2026-12-01 | arXiv | [Complexity as Change Cost: A Unified Software Complexity Model and the Solvability Boundary of AI Coding Agents](content/papers/complexity-as-change-cost-a-unified-software-complexity-model-and-the-solvabilit.md) | agent, benchmark |
+| 2026-12-01 | arXiv | [Cognitive Map as Reference Path Measure: The Hippocampus as a Schrödinger Bridge Sampler](content/papers/cognitive-map-as-reference-path-measure-the-hippocampus-as-a-schrodinger-bridge-.md) | retrieval |
 
 ## Suggested GitHub Setup
 
