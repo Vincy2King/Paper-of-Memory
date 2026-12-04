@@ -1,5 +1,381 @@
 [
   {
+    "abstract": "As frontier models become increasingly capable agents, how far can they adapt through interaction when task demands or world dynamics change? Existing benchmarks reveal both progress and limitations, but scores on familiar tasks alone do not distinguish strategy reuse from adaptation through interaction. To probe this distinction, we introduce CounterPlay, an interaction benchmark of 615 tasks across 108 video games. Its diagnostic subset pairs changes to mechanics, goals, and constraints within visually and operationally complex games. Here, matched comparisons connect performance changes to task conditions, available feedback, and response time, providing a basis for diagnosing failures. Among six frontier models, GPT-6 Astra leads overall, yet even the strongest models remain far below human performance in counterfactual adaptation, rapid reaction, and long-term memory. Yet these gaps conceal retained abilities: with prior context available, leading models follow early requirements despite intervening tasks. Moreover, slowdown, feedback-retaining retries, and exploration-refined code recover some initial failures. Together, these findings make capability boundaries testable under changing conditions, connecting failure diagnosis to concrete targets for improving interactive intelligence.",
+    "authors": [
+      "Mingyu Zhang",
+      "Yan Li",
+      "Yanjie Chen",
+      "Siyuan Chen",
+      "Tianxi Tan",
+      "Yuxiang Wu",
+      "Mohan Chen",
+      "Tianhao Cai",
+      "Bowen Ma",
+      "Youbin He",
+      "Kexuan Zhou",
+      "Jiaxin Li",
+      "Cewu Lu",
+      "Yong-Lu Li"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "id": "2612.05882v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, context, long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：As frontier models become increasingly capable agents, how far can they adapt through interaction when task demands or world dynamics change?\n\n进一步看，论文的核心做法或实验重点可以概括为：Existing benchmarks reveal both progress and limitations, but scores on familiar tasks alone do not distinguish strategy reuse from adaptation through interaction.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "long-term memory"
+    ],
+    "one_liner": "As frontier models become increasingly capable agents, how far can they adapt through interaction when task demands or world dynamics change?",
+    "published": "2026-12-03",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, context, long-term\n- 检索关键词命中：long-term memory\n- 来源分类信息：cs.AI, cs.CV, cs.LG",
+    "slug": "who-stole-my-gravity-probing-frontier-models-beyond-conventional-play",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.05882v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "context",
+      "long-term"
+    ],
+    "title": "Who Stole My Gravity? Probing Frontier Models Beyond Conventional Play",
+    "updated": "2026-12-03",
+    "url": "http://arxiv.org/abs/2612.05882v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Streaming video understanding faces a fundamental trade-off between memory efficiency and long-horizon retention. Existing streaming models discard or compress distant history, losing context from hours earlier, whereas long-video memory systems preserve it by captioning every clip with a generative model regardless of query demand. We introduce REMAIN, which pairs a local streaming window with a caption-free long-term memory. Instead of captions, REMAIN indexes past clips by two complementary keys, speech and frames, and reads the retrieved clips with the current window in one model call. By bypassing dense captioning during ingestion, REMAIN writes memory continuously at low cost while remaining ready to answer a query at any moment. On TeleEgo's multi-hour egocentric streams, REMAIN preserves accuracy on queries whose evidence lies within the window, and improves accuracy by 9.1 points once the evidence falls outside it. On EgoLifeQA's week-long stream, with every setting carried over from TeleEgo, it improves accuracy over the window alone by 7.2 points. With speech recognition as a front end shared by every method, writing the memory takes 84 to 94% less GPU time than captioning every clip. These findings demonstrate that, given transcribed speech, multi-hour egocentric streams can be indexed cheaply and interpreted strictly on demand. Code and the evaluation protocol will be released.",
+    "authors": [
+      "An-Kai Chen",
+      "Yi-Chun Chang",
+      "Cheng-Han Chiang",
+      "Chi-Wei Lee",
+      "Wingwa Fu",
+      "Po-Chih Kuo",
+      "Shang-Hong Lai"
+    ],
+    "categories": [
+      "eess.IV",
+      "cs.CV",
+      "cs.IR",
+      "cs.MM"
+    ],
+    "id": "2612.05562v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `context, long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Streaming video understanding faces a fundamental trade-off between memory efficiency and long-horizon retention.\n\n进一步看，论文的核心做法或实验重点可以概括为：Existing streaming models discard or compress distant history, losing context from hours earlier, whereas long-video memory systems preserve it by captioning every clip with a generative model regardless of query demand.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "long-term memory"
+    ],
+    "one_liner": "Streaming video understanding faces a fundamental trade-off between memory efficiency and long-horizon retention.",
+    "published": "2026-12-03",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：context, long-term\n- 检索关键词命中：long-term memory\n- 来源分类信息：eess.IV, cs.CV, cs.IR, cs.MM",
+    "slug": "remain-remembering-past-the-context-in-streaming-egocentric-video",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.05562v1",
+    "tags": [
+      "context",
+      "long-term"
+    ],
+    "title": "REMAIN: Remembering Past the Context in Streaming Egocentric Video",
+    "updated": "2026-12-03",
+    "url": "http://arxiv.org/abs/2612.05562v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Embodied navigation requires grounded spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning. Yet current video world models often couple spatial state with visual appearance in pixel or latent rollouts, where mode collapse and limited cross-domain generalization remain persistent challenges. We introduce Navigation Code World Model (NavCWM), a training-free framework that decouples semantic path planning from visual rendering through executable 3D scene code. Given causal egocentric observations and a language instruction, its front end synthesizes, visually refines, and verifies a metric scene program against observed views before planning a collision-free path toward the instructed target. This front end drives two interchangeable back ends: frozen video generators steered by untextured 3D proxies and 3D Gaussian Splatting (3DGS) for direct novel-view synthesis. On Target-Bench, NavCWM lifts frozen MiniMax-H3 from 0.277 to 0.503 in weighted overall (WO) score, leading all zero-shot baselines and surpassing the fine-tuned reference (0.478 WO). The same scene code and proxies transfer zero-shot to SolarRenderer (0.496 WO) and EdenLive (0.494 WO). Proxy ablations trace these gains to complete untextured 3D geometry rather than sparse landmarks, single-plane motion, or colored meshes. In real-world indoor and outdoor 3DGS scans, executable spatial memory outperforms episodic memory in long-horizon arrival and enables instruction-driven data generation. To our knowledge, NavCWM is the first code world model for navigation, pointing toward interpretable, verifiable, and renderer-agnostic world representations for mobile robots.",
+    "authors": [
+      "Hongjin Chen",
+      "Liangwei Qin",
+      "Weicheng Feng",
+      "Shaojie Ren",
+      "Jingwen Sun",
+      "Zezhi Liu",
+      "Liang Xu",
+      "Tonghua Su",
+      "Chen Gao",
+      "Yong Li",
+      "Zhibo Chen"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "id": "2611.41729v3",
+    "intro": "这篇论文被纳入仓库，是因为它和 `episodic` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Embodied navigation requires grounded spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning.\n\n进一步看，论文的核心做法或实验重点可以概括为：Yet current video world models often couple spatial state with visual appearance in pixel or latent rollouts, where mode collapse and limited cross-domain generalization remain persistent challenges.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "episodic memory"
+    ],
+    "one_liner": "Embodied navigation requires grounded spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning.",
+    "published": "2026-11-30",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：episodic\n- 检索关键词命中：episodic memory\n- 来源分类信息：cs.RO, cs.AI, cs.CV",
+    "slug": "navigation-code-world-model-decoupling-semantic-path-planning-from-visual-render",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2611.41729v3",
+    "tags": [
+      "episodic"
+    ],
+    "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+    "updated": "2026-12-03",
+    "url": "http://arxiv.org/abs/2611.41729v3",
+    "venue": ""
+  },
+  {
+    "abstract": "Long-term memory supports foundation-model agents across sessions and tasks. Existing memory harnesses entrust memory formation, revision, retention, and recall to elaborate, hand-designed external scaffolds. We explore a scalable, end-to-end alternative with Mem-$\\infty$, a family of memory embedding models (Mem-$\\infty$-1B and Mem-$\\infty$-4B) that perform these functions through an evolving episodic state. Mem-$\\infty$ realizes impressionistic generative memory: a learned parameter updater continually accumulates incoming experience into an associative state that reshapes the memory generator's parameters through low-rank coupling. For each question, the evolving generator produces a hazy memory embedding just in time for evidence retrieval. We train Mem-$\\infty$ with (i) contrastive evidence supervision and replay to learn accurate, persistent recall and (ii) embedding-space reinforcement learning to improve downstream utility. With naive RAG, Mem-$\\infty$-4B achieves 95.0% accuracy on LoCoMo; with simple multi-turn agentic RAG, it reaches 77.0% on BEAM-1M, exceeding Hindsight, Zep and Mem0. Mem-$\\infty$ can also empower existing memory harnesses: combining Mem-$\\infty$-1B with EverOS raises its HaluMem-Medium correctness to 87.8%. These results establish test-time evolving memory embedding models as a compact foundation for accurate and efficient agentic memory. Learning memory dynamics within the model offers a scalable path to fast recall with less reliance on elaborate external workflows.",
+    "authors": [
+      "Guibin Zhang",
+      "Chuanrui Hu",
+      "Yafeng Deng",
+      "Shuicheng Yan"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "id": "2612.05129v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, episodic, long-term, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Long-term memory supports foundation-model agents across sessions and tasks.\n\n进一步看，论文的核心做法或实验重点可以概括为：Existing memory harnesses entrust memory formation, revision, retention, and recall to elaborate, hand-designed external scaffolds.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory",
+      "long-term memory"
+    ],
+    "one_liner": "Long-term memory supports foundation-model agents across sessions and tasks.",
+    "published": "2026-12-03",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, episodic, long-term, retrieval\n- 检索关键词命中：agent memory, long-term memory\n- 来源分类信息：cs.LG, cs.CL",
+    "slug": "mem-infty-test-time-evolving-memory-embedding-models",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.05129v1",
+    "tags": [
+      "agent",
+      "episodic",
+      "long-term",
+      "retrieval"
+    ],
+    "title": "Mem-$\\infty$: Test-time Evolving Memory Embedding Models",
+    "updated": "2026-12-03",
+    "url": "http://arxiv.org/abs/2612.05129v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Long-horizon enterprise AI agents must preserve evolving facts, implicit preferences, and policy revisions across extended multi-session histories. Existing agent memory pipelines often invoke LLMs and dense embeddings at write time to extract facts or rewrite summaries, adding per-turn inference costs, endpoint coupling, and provenance loss. We present LongMemOS, a single-executable Rust deterministic memory operating system with a zero-LLM, zero-learned-embedding write path. Incoming turns are persisted offline in an encrypted, append-only local store split at 32 KiB UTF-8 boundaries, with server-assigned monotonic sequence numbers, SHA-256 verification, and an embedded lightweight graph index. Conflict tracking and multi-path retrieval are decoupled from writes via explicit supersedes chains and optional asynchronous consolidation. Using one frozen binary (SHA-256: 6fe5dc92...), we evaluate five public benchmarks across six sets (10,957 evaluations): 95.40% on LongMemEval-S (477/500), 92.40% on LongMemEval-M (462/500), 92.86% on LoCoMo Cat 1-4 (Cat 5: 65.02%), 71.22% pass on BEAM 1M/10M subsets (641/900; mean 65.24%), 75.92% mean (80.36% pass, 65.42% >= 0.9) on PersonaMem-v2 128k (5,000 items), and 75.92% micro-avg (66.96% four-cap pooled; 64.75% paper-grouped R@10; 63.64% R@5; 91.00% CR-SH; 10.00% CR-MH) on MemoryAgentBench (2,071 items). Frozen 6fe5dc92 reports 167 ms cold start, ~75 MB typical RSS, and ~195 MB peak on BEAM-10M (USD 0 write-time model fee); separate v2.1 tests measure 40.3 ms (Linux/WSL2) and 59.3 ms (Windows) cold starts. We release the 10,957-record sanitized audit kit, offline verifier, UAMP v0.2.0 spec, and failure diagnostics.",
+    "authors": [
+      "Yi Wang"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.04831v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, long-term, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Long-horizon enterprise AI agents must preserve evolving facts, implicit preferences, and policy revisions across extended multi-session histories.\n\n进一步看，论文的核心做法或实验重点可以概括为：Existing agent memory pipelines often invoke LLMs and dense embeddings at write time to extract facts or rewrite summaries, adding per-turn inference costs, endpoint coupling, and provenance loss.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory",
+      "long-term memory"
+    ],
+    "one_liner": "Long-horizon enterprise AI agents must preserve evolving facts, implicit preferences, and policy revisions across extended multi-session histories.",
+    "published": "2026-12-03",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, long-term, retrieval\n- 检索关键词命中：agent memory, long-term memory\n- 来源分类信息：cs.AI",
+    "slug": "longmemos-zero-llm-write-deterministic-long-term-memory-for-enterprise-ai-agents",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.04831v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "long-term",
+      "retrieval"
+    ],
+    "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
+    "updated": "2026-12-03",
+    "url": "http://arxiv.org/abs/2612.04831v1",
+    "venue": ""
+  },
+  {
+    "abstract": "When a network is split into modules, the link between them can cost more than the computation inside them. We study how a message between two recurrent modules should be sent under a fixed bit budget. In two-module networks trained on a working-memory task, one module, the sender, passes its output to the other, the receiver, on every frame. We compare three ways of spending one sixteenth of the full-precision payload: every frame at 2 bits; every other frame at 4 bits, at times fixed in advance; and 4-bit messages sent only when the quantized message has changed by more than a threshold. Predictions and decision rules were time-stamped before any of these conditions was run on the 530 evaluation models. With the best threshold per model, sending on change at 4 bits was more accurate than uniform 2 bits in 372 of the 375 models in which both reached the budget, and more accurate than fixed-time 4-bit sending in 368 of 375, so the gain is not explained by keeping 4 bits. The cost of a low-precision link depended on the division of labor: under uniform 2 bits, networks whose answer depends on the receiver lost far more accuracy than networks whose answer depends on the sender, in all three architectures. Three limits are reported. The scheme did not reach the budget in 155 models, mostly LSTMs, so 345 of the 375 comparable models are GRUs. In a post hoc analysis with one threshold per group fixed in advance, 203 of the 368 GRUs kept the budget and all 203 beat both comparators (medians 37.0 and 59.6 points); over all 530 models the scheme beat uniform 2 bits in 206, with no advantage in FBK-LSTMs and no comparable LSTM. And an earlier registered idea, that transmission times are set by task events and not by signal change, was not supported. Sending on change is not new; the contributions are the equal-bit comparisons, the link to the division of labor, and the registered tests.",
+    "authors": [
+      "Xuanyu Yang",
+      "Tong Guo"
+    ],
+    "categories": [
+      "cs.LG",
+      "eess.SP"
+    ],
+    "id": "2612.05825v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `memory research` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：When a network is split into modules, the link between them can cost more than the computation inside them.\n\n进一步看，论文的核心做法或实验重点可以概括为：We study how a message between two recurrent modules should be sent under a fixed bit budget.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "working memory"
+    ],
+    "one_liner": "When a network is split into modules, the link between them can cost more than the computation inside them.",
+    "published": "2026-12-03",
+    "relevance": "- 来源：arXiv\n- 检索关键词命中：working memory\n- 来源分类信息：cs.LG, eess.SP",
+    "slug": "fewer-messages-or-coarser-messages-an-equal-bit-comparison-between-recurrent-mod",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.05825v1",
+    "tags": [],
+    "title": "Fewer Messages or Coarser Messages? An Equal-Bit Comparison Between Recurrent Modules",
+    "updated": "2026-12-03",
+    "url": "http://arxiv.org/abs/2612.05825v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Memory-augmented LLM agents leverage historical experiences and contextual knowledge to support robust long-horizon reasoning and interactions. However, existing RL-based memory agents face critical bottlenecks: memory construction often operates on pre-defined structures and isolated sentences or fixed-length chunks, ignoring cross-turn semantic dependencies and leading to severe redundancy and fragmentation. To address these issues, we propose \\textbf{E2Mem}, an efficient evolution paradigm for agentic memory via \\textit{Reasoning within Semantic Boundaries}. E2Mem redefines the basic memory unit from isolated chunks to segments partitioned by semantic boundaries, ensuring semantic continuity and preserving information integrity during memory construction. Building upon these semantic boundaries, we introduce a reasoning-driven memory construction mechanism that empowers agents to autonomously explore optimal memory construction strategies, replacing rigid pre-defined constraints. Finally, reinforcement learning (RL) is integrated to enhance the agent's memory refinement capabilities. Experimental results on the LongMemEval benchmark demonstrate that E2Mem achieves a 2.7$\\times$ context compression ratio, substantially reducing memory cost while still outperforming strong baselines in accuracy (i.e., 4.1\\%$\\sim$47.0\\% gains).",
+    "authors": [
+      "Haoyue Zhang",
+      "Zeyu Liu",
+      "Jinghe Zhao",
+      "Hualei Zhang",
+      "Jie Zhang",
+      "Song Guo"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "id": "2612.05645v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, compression, context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Memory-augmented LLM agents leverage historical experiences and contextual knowledge to support robust long-horizon reasoning and interactions.\n\n进一步看，论文的核心做法或实验重点可以概括为：However, existing RL-based memory agents face critical bottlenecks: memory construction often operates on pre-defined structures and isolated sentences or fixed-length chunks, ignoring cross-turn semantic dependencies...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory"
+    ],
+    "one_liner": "Memory-augmented LLM agents leverage historical experiences and contextual knowledge to support robust long-horizon reasoning and interactions.",
+    "published": "2026-12-03",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, compression, context\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.CL",
+    "slug": "e2mem-learning-to-evolve-agentic-memory-efficiently-via-reasoning-within-semanti",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.05645v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "compression",
+      "context"
+    ],
+    "title": "E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries",
+    "updated": "2026-12-03",
+    "url": "http://arxiv.org/abs/2612.05645v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Personalization is crucial to the agentic commerce experience, and is in turn dependent on consumer memory. Most benchmarks for memory in this space evaluate an agent downstream of memory, confounding memory quality with agent behavior and harness. We present PantryBenchGen, a pipeline that generates consumer memory benchmarks at scale from order histories, and we run it on the public Delivery Hero Recommendation Dataset (DHRD). Each question is drafted by an LLM constrained by up to five semantic axes (memory type, lookup type, verb, noun, situation). LLM judges then evaluate the question-answer pair against evidence in the consumer's order history. Questions deemed unsupported then become abstention questions to test for hallucination. A deterministic parser check with Stanza, an open-source NLP tool, confirms that each question matches the intent of its fixed semantic axes. Our pipeline makes question diversity measurable as variety (Vendi count over embeddings), coverage (over category pairs within semantic axes), and complexity (lookup type, and number and selection of constrained semantic axes). We find that without constraints from semantic axes, we observe diversity collapse in question-drafting which replicates in both a private cohort and DHRD. On the Stockholm cohort, a Vendi count over sentence embeddings finds 7.6 distinct questions per 40 exported free draws, against 12.2 to 14.8 for constrained questions. Our variety and coverage findings replicate across three LLM families (Claude Opus 5, GPT-5.6, and Gemini 3.5 Flash) and all three cities in DHRD. We release PantryBenchGen for teams to generate benchmarks from their own data, with the DHRD run and its Mem0 and Letta artifacts as a reference.",
+    "authors": [
+      "Mario Michael Krell",
+      "Ellen Ma",
+      "Sebastian Zuba",
+      "Marcus Yearwood"
+    ],
+    "categories": [
+      "cs.LG"
+    ],
+    "id": "2612.04967v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Personalization is crucial to the agentic commerce experience, and is in turn dependent on consumer memory.\n\n进一步看，论文的核心做法或实验重点可以概括为：Most benchmarks for memory in this space evaluate an agent downstream of memory, confounding memory quality with agent behavior and harness.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory benchmark",
+      "memory benchmarks"
+    ],
+    "one_liner": "Personalization is crucial to the agentic commerce experience, and is in turn dependent on consumer memory.",
+    "published": "2026-12-03",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark\n- 检索关键词命中：memory benchmark, memory benchmarks\n- 来源分类信息：cs.LG",
+    "slug": "diversity-is-measured-not-assumed-generating-memory-evaluations-from-real-order-",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.04967v1",
+    "tags": [
+      "agent",
+      "benchmark"
+    ],
+    "title": "Diversity Is Measured, Not Assumed: Generating Memory Evaluations from Real Order Histories",
+    "updated": "2026-12-03",
+    "url": "http://arxiv.org/abs/2612.04967v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Coding agents, while powerful, exhibit the tendency to produce voluminous code artifacts that lead to a lack of trust and reliability. Formal verification methods mitigate this by enforcing that the agent's code satisfy a set of predetermined \"contracts\", where the code must pass a proof-of-correctness check to be admissible. In the limit, any language model with full support will produce a verified solution given unbounded time. Thus, time-to-solution is the principal metric that distinguishes the quality of agents in the verified setting. We study how this search cost, measured in output tokens, scales with the size of an in-context curriculum and depends on its composition. Our testbed is iterative Trainium kernel generation, using a formal verifier on Rust representations and fixed acceptance checks. Across held-out targets, task-relevant curricula exhibit an approximate power law between curriculum size and log-speedup over the measured range, and outperform generic verified code. According to the theory of stochastic dynamical systems, the power-law exponent provides an empirical estimate of the growth rate of algorithmic mutual information between curriculum and target task as the curriculum grows. Curated curricula reach about a 2.9x output-token speedup over no curriculum; the lowest measured solve cost is 52% lower, including curriculum prefill. To select examples before running the search, we evaluate a score based on how they change the likelihood of the unfinished target program, which strongly predicts downstream speedup. Curriculum also improves solve rates for weaker agents and yields faster executable kernels at a fixed search budget.",
+    "authors": [
+      "Simran Kaur",
+      "Evan Becker",
+      "Benjamin Bowman",
+      "Aditya Golatkar",
+      "Alessandro Achille",
+      "Wei Xia",
+      "Stefano Soatto"
+    ],
+    "categories": [
+      "cs.AI",
+      "stat.ML"
+    ],
+    "id": "2612.04978v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Coding agents, while powerful, exhibit the tendency to produce voluminous code artifacts that lead to a lack of trust and reliability.\n\n进一步看，论文的核心做法或实验重点可以概括为：Formal verification methods mitigate this by enforcing that the agent's code satisfy a set of predetermined \"contracts\", where the code must pass a proof-of-correctness check to be admissible.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory"
+    ],
+    "one_liner": "Coding agents, while powerful, exhibit the tendency to produce voluminous code artifacts that lead to a lack of trust and reliability.",
+    "published": "2026-12-03",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, context\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.AI, stat.ML",
+    "slug": "agent-memory-scaling-laws-for-verified-trainium-kernel-generation",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.04978v1",
+    "tags": [
+      "agent",
+      "context"
+    ],
+    "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
+    "updated": "2026-12-03",
+    "url": "http://arxiv.org/abs/2612.04978v1",
+    "venue": ""
+  },
+  {
+    "abstract": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video with Halo-30B for native audiovisual generation, to establish how physical intelligence scales with interaction data and model capacity. Scaling from 150K to 1.2M samples more than doubles physical reliability for both models, lifting previously near-failing dynamics such as gravity into consistent behavior. At 1.2M, data alone brings both models together on local contact, whereas multi-agent reactions and long-term memory plateau at 5B and are unlocked by Halo-30B, which also surpasses Iris-5B's 1.2M score with 37.5% less data. Sustaining this scaling requires a closed-loop stack across data, training, and live interaction: PhysTracer curates temporally annotated causal events, EventAlign binds local prompts to audiovisual latents across shared context, and physics-guided recursive self-improvement turns rollout failures into targeted training data. At inference, few-step causal distillation and FantasyDecoder stream Halo at 720p and 24 FPS with synchronized audio, while FantasyEvo refines offline prompt harnesses for single-pass live steering. Together, these advances chart a full-stack path toward Reliable Physical Intelligence in worlds where users can anticipate the effects of every action.",
+    "authors": [
+      "Fan Jiang",
+      "Zhaoxu Sun",
+      "Mengchao Wang",
+      "Ziyu Zhu",
+      "Chiyu Wang",
+      "Yunpeng Zhang",
+      "Xue Zheng",
+      "Wenlin Liu",
+      "Yun Wang",
+      "Junfeng Ni",
+      "Mingju Gao",
+      "Hongyu Pan",
+      "Yilun Chen",
+      "Zhongxu Sun",
+      "Yandan Yang",
+      "Fei Yu",
+      "Zengye Ge",
+      "Mingchao Sun",
+      "Yu Liu",
+      "Yongchang Zhang",
+      "Zhicheng Liu",
+      "Zhe Gao",
+      "Tingbing Xu",
+      "Jiacheng Sui",
+      "Junnan Lai",
+      "Nianfei Fan",
+      "Shufeng Liu",
+      "Yuan Liu",
+      "Fei Lu",
+      "Mu Xu",
+      "Ning Guo"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "id": "2612.05986v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, context, long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene...\n\n进一步看，论文的核心做法或实验重点可以概括为：We present ABot-World-0.5, pairing Iris-5B for action-conditioned video with Halo-30B for native audiovisual generation, to establish how physical intelligence scales with interaction data and model capacity.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "long-term memory"
+    ],
+    "one_liner": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation...",
+    "published": "2026-12-03",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, context, long-term\n- 检索关键词命中：long-term memory\n- 来源分类信息：cs.CV, cs.AI",
+    "slug": "abot-world-0-5-reliable-physical-intelligence-via-scaling",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.05986v1",
+    "tags": [
+      "agent",
+      "context",
+      "long-term"
+    ],
+    "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+    "updated": "2026-12-03",
+    "url": "http://arxiv.org/abs/2612.05986v1",
+    "venue": ""
+  },
+  {
     "abstract": "Self-evolving memory systems use large language model (LLM) agents to evaluate performance, diagnose failures, and revise shared memory components. These loops often improve early and then plateau. Their logic rests on three assumptions: evaluation identifies failures, edits repair them, and accepted repairs persist. Using question-level evidence independent of the agent, we test where each assumption fails in several self-evolution methods for memory systems on three conversational memory benchmarks and identify three failure modes. (1) Evaluation provides unstable feedback for repair. When an unchanged system is evaluated again, its set of failed questions changes, and at least half of the accepted single-step gains fall within this evaluation noise. (2) Edits break questions they do not target. Edits aimed at the stage with the most failures raise scores much more often than other edits, yet do not reduce regressions, largely because the components they change are shared across queries. (3) Across rounds, repairs do not accumulate reliably. Repairs decline toward the level of answer flips observed in an unchanged system, while regressions persist. To address these failure modes, we extend MemPro, one of the methods we study, with verified feedback, repair rounds, and paired acceptance. Each mechanism reduces the loss it targets and raises development accuracy. Held-out accuracy also improves by about 3-5 points with much lower run-to-run variation. Our results suggest that self-evolving loops should evaluate each revision more than once and track repairs and regressions at the question level.",
     "authors": [
       "Bowen Fang",
@@ -151,6 +527,37 @@
     "venue": ""
   },
   {
+    "abstract": "This position paper argues that: \"scholarly communication should transition from static PDFs to Scientific World Models (SWMs).\" Recent advances in foundation models have significantly improved the ability of machine learning (ML) systems to process and generate scientific text, enabling new paradigms in artificial intelligence (AI) for science, literature understanding, and retrieval-augmented reasoning. In parallel, knowledge graphs (KGs) and ontologies reflect a growing demand for structured and machine-interpretable representations of scientific knowledge. However, current approaches still treat scientific literature primarily as static PDFs or embeddings, thereby failing to represent its underlying epistemic structure-namely, scientific claims, causal dependencies, uncertainty, and provenance. We argue that this limitation is fundamental: scientific knowledge is not a collection of independent documents, but a dynamically evolving system of interacting claims and evidence that should be modeled as a world model (WM). To address this, we propose that scholarly communication should transition from static PDF artifacts to Scientific World Models (SWMs), structured as modular neuro-symbolic (NeSy) systems operating through three layers: a perception layer for knowledge extraction, a working memory layer that provides a transient reasoning space, and a long-term memory layer that organizes this information into a persistent, machine-readable, structured representation. We argue that SWMs provide a unified substrate for key scientific tasks, including automated literature reasoning, structured peer review, claim verification, hypothesis generation, and plagiarism detection. By bridging latent predictive modeling and explicit epistemic structures, SWMs offer a foundation for transforming scientific communication into a machine-interpretable, dynamically updatable knowledge system.",
+    "authors": [
+      "Azanzi Jiomekong",
+      "Sören Auer"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.DL"
+    ],
+    "id": "2612.04593v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `long-term, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：This position paper argues that: \"scholarly communication should transition from static PDFs to Scientific World Models (SWMs).\" Recent advances in foundation models have significantly improved the ability of machine...\n\n进一步看，论文的核心做法或实验重点可以概括为：In parallel, knowledge graphs (KGs) and ontologies reflect a growing demand for structured and machine-interpretable representations of scientific knowledge.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "long-term memory",
+      "working memory"
+    ],
+    "one_liner": "This position paper argues that: \"scholarly communication should transition from static PDFs to Scientific World Models (SWMs).\" Recent advances in foundation models have...",
+    "published": "2026-12-02",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：long-term, retrieval\n- 检索关键词命中：long-term memory, working memory\n- 来源分类信息：cs.AI, cs.DL",
+    "slug": "scholarly-communication-should-employ-world-models-to-make-implicit-knowledge-ex",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.04593v1",
+    "tags": [
+      "long-term",
+      "retrieval"
+    ],
+    "title": "Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit",
+    "updated": "2026-12-02",
+    "url": "http://arxiv.org/abs/2612.04593v1",
+    "venue": ""
+  },
+  {
     "abstract": "Long-term conversational agents require memory systems that continuously acquire and maintain user-specific knowledge from unstructured dialogue histories. Existing LLM memory solutions often rely on flat text storage or coarse summaries, which suffer from redundancy and weak factual grounding, making it difficult to reason over evolving information in long-term interactions. To address this issue, we propose \\textit{Schema-Mem}, a structured and evolving memory framework inspired by Schema Theory in cognitive psychology, which represents conversational knowledge as fact-level schema units. Schema-Mem incrementally builds a connected memory graph by extracting key facts from each dialogue turn, linking related historical units through hybrid lexical-semantic search, and refining memory via LLM-based verification to resolve conflicts and incorporate new details. For response generation, it performs multi-source retrieval to provide grounded evidence for reliable answers. Extensive experiments on LoCoMo and LongMemEval show the efficacy of Schema-Mem in maintaining long-term memory and producing reliable responses during extended interactions.",
     "authors": [
       "Jiajun Zhu",
@@ -255,6 +662,38 @@
     "title": "MotionCast: Motion Forecasting for Dynamic Memory in Real-Time World Models",
     "updated": "2026-12-02",
     "url": "http://arxiv.org/abs/2612.03795v1",
+    "venue": ""
+  },
+  {
+    "abstract": "This sentence which the unfortunate reader that we are tormenting is struggling to understand exemplifies a central puzzle in human language processing. Most, if not all, languages allow recursion, in the form of nested (center-embedded) clauses like those in the preceding sentence. Yet center-embedding quickly leads to severe processing difficulty. There are two competing explanations of this effect: a memory account (center-embeddings tax working memory resources) and a statistical account (center-embeddings are rare and unexpected). These accounts differ in their predictions about whether a larger working memory capacity would (memory account) or would not (statistical account) unlock deep recursion abilities. This prediction is hard to test in humans because working memory capacity is not very malleable. Here we reasoned that Transformer language models (LMs) offer a useful substitute that simulates human linguistic competence under qualitatively weaker constraints on working memory capacity. We therefore asked whether LMs show human-like recursion difficulty without human-like memory constraints. Across a range of comparative human-LM experiments, we found that the answer is ``yes'': LMs struggled to incrementally complete or parse deeply recursive sentences in ways that qualitatively mirrored human errors. By contrast, even small LMs such as GPT 2 (small) could be directly trained with limited data to show super-human center-embedding abilities. We conclude that human center-embedding difficulty is best explained by statistical exposure, not memory limits.",
+    "authors": [
+      "Yuhan Zhang",
+      "Advay Aravind",
+      "Andrew Lampinen",
+      "Cyn Fang",
+      "Edward Gibson",
+      "Cory Shain"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "id": "2612.01176v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `working memory` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：This sentence which the unfortunate reader that we are tormenting is struggling to understand exemplifies a central puzzle in human language processing.\n\n进一步看，论文的核心做法或实验重点可以概括为：Most, if not all, languages allow recursion, in the form of nested (center-embedded) clauses like those in the preceding sentence.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "working memory"
+    ],
+    "one_liner": "This sentence which the unfortunate reader that we are tormenting is struggling to understand exemplifies a central puzzle in human language processing.",
+    "published": "2026-12-01",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：working memory\n- 检索关键词命中：working memory\n- 来源分类信息：cs.CL",
+    "slug": "human-like-recursion-difficulty-without-human-like-memory-constraints",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.01176v2",
+    "tags": [
+      "working memory"
+    ],
+    "title": "Human-like recursion difficulty without human-like memory constraints",
+    "updated": "2026-12-02",
+    "url": "http://arxiv.org/abs/2612.01176v2",
     "venue": ""
   },
   {
@@ -397,6 +836,35 @@
     "title": "Coupled Activation Flow and Submodular Path Selection for Context-Bounded Knowledge Graph Question Answering",
     "updated": "2026-12-02",
     "url": "http://arxiv.org/abs/2612.03321v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Large language models (LLMs) consistently outperform humans on tasks that strain working memory, a gap commonly attributed to their far larger working memory capacity. To test this hypothesis, we apply interventions to components of the LLM architecture that target working memory: reducing the hidden dimension to limit storage, and pruning attention heads to limit processing. On classic working memory tasks, both interventions reduce performance significantly, compared to a control intervention. On sentence comprehension tasks, attention head pruning selectively impairs comprehension of sentences that strain working memory, relative to sentences that are difficult for reasons unrelated to working memory, and relative to reducing the hidden dimension and our control intervention. We collect new human comprehension data and show that head pruning brings model comprehension accuracy closer to humans, but none of our interventions significantly improves the ability to predict human reading times.",
+    "authors": [
+      "Samuel Joseph Amouyal",
+      "Aya Meltzer-Asscher",
+      "Jonathan Berant"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "id": "2612.04579v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `working memory` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Large language models (LLMs) consistently outperform humans on tasks that strain working memory, a gap commonly attributed to their far larger working memory capacity.\n\n进一步看，论文的核心做法或实验重点可以概括为：To test this hypothesis, we apply interventions to components of the LLM architecture that target working memory: reducing the hidden dimension to limit storage, and pruning attention heads to limit processing.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "working memory"
+    ],
+    "one_liner": "Large language models (LLMs) consistently outperform humans on tasks that strain working memory, a gap commonly attributed to their far larger working memory capacity.",
+    "published": "2026-12-02",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：working memory\n- 检索关键词命中：working memory\n- 来源分类信息：cs.CL",
+    "slug": "architectural-limits-on-working-memory-make-llms-more-human-like",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.04579v1",
+    "tags": [
+      "working memory"
+    ],
+    "title": "Architectural Limits on Working Memory Make LLMs More Human-Like",
+    "updated": "2026-12-02",
+    "url": "http://arxiv.org/abs/2612.04579v1",
     "venue": ""
   },
   {
