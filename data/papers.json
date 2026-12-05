@@ -45,6 +45,43 @@
     "venue": ""
   },
   {
+    "abstract": "Memory-augmented Vision-Language-Action (VLA) models hold strong promise for long-horizon robotic manipulation, yet their effectiveness remains limited by dual sparsity: (1) decisive visual cues are fleeting during execution, and (2) most demonstrated actions are predictable from the current view alone, causing standard action fine-tuning to erode historical readout and action reliance. To tackle this dual-sparsity challenge, we propose S$^2$Mem, a memory framework that enables VLA policies to retain, interpret, and actively act upon past visual evidence. Specifically, S$^2$Mem addresses this challenge through three key designs: (1) Multi-Scale Event Memory, which combines a recent visual window, discrete cosine transform (DCT)-encoded proprioceptive history, and a dynamic keyframe bank to retain critical frames at eviction using visual cues and retrospective motion; (2) Representation-Preserving Adaptation, which constrains Vision-Language Model (VLM) updates via Low-Rank Adaptation (LoRA) while fully adapting the action expert to preserve historical readout without auxiliary visual question answering (VQA) or subtask text supervision; and (3) Masked Past-Event Reconstruction, which trains memory queries to recover frozen DINOv2 features of masked historical events to compensate for sparse action supervision. Among the compared methods, S$^2$Mem achieves state-of-the-art performance, with success rates of 96.3% on RoboTwin-MeM, where it outperforms EventVLA by 21.1 percentage points (pp), as well as 85.3% on RMBench (+17.5 pp) and 80.9% across seven real-world settings on two bimanual platforms (+41.4 pp). Furthermore, counterfactual visual-history interventions yield 92.0% target-switch accuracy, confirming closed-loop reliance on past visual evidence.",
+    "authors": [
+      "Jiahang Bai",
+      "Leyang Wang",
+      "Zixuan Huang",
+      "Wenxuan Guo",
+      "Xutao Sun",
+      "Kaixi Ying",
+      "Xiaowen Qin",
+      "Ze Chen",
+      "Erjin Zhou",
+      "Yixing Gao"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.06133v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `memory-augmented` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Memory-augmented Vision-Language-Action (VLA) models hold strong promise for long-horizon robotic manipulation, yet their effectiveness remains limited by dual sparsity: (1) decisive visual cues are fleeting during...\n\n进一步看，论文的核心做法或实验重点可以概括为：To tackle this dual-sparsity challenge, we propose S$^2$Mem, a memory framework that enables VLA policies to retain, interpret, and actively act upon past visual evidence.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory augmented",
+      "memory-augmented"
+    ],
+    "one_liner": "Memory-augmented Vision-Language-Action (VLA) models hold strong promise for long-horizon robotic manipulation, yet their effectiveness remains limited by dual sparsity: (1)...",
+    "published": "2026-12-03",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：memory-augmented\n- 检索关键词命中：memory augmented, memory-augmented\n- 来源分类信息：cs.AI",
+    "slug": "s-2-mem-from-sparse-cues-to-decision-relevant-memory-in-vision-language-action-m",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.06133v1",
+    "tags": [
+      "memory-augmented"
+    ],
+    "title": "S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models",
+    "updated": "2026-12-03",
+    "url": "http://arxiv.org/abs/2612.06133v1",
+    "venue": ""
+  },
+  {
     "abstract": "Streaming video understanding faces a fundamental trade-off between memory efficiency and long-horizon retention. Existing streaming models discard or compress distant history, losing context from hours earlier, whereas long-video memory systems preserve it by captioning every clip with a generative model regardless of query demand. We introduce REMAIN, which pairs a local streaming window with a caption-free long-term memory. Instead of captions, REMAIN indexes past clips by two complementary keys, speech and frames, and reads the retrieved clips with the current window in one model call. By bypassing dense captioning during ingestion, REMAIN writes memory continuously at low cost while remaining ready to answer a query at any moment. On TeleEgo's multi-hour egocentric streams, REMAIN preserves accuracy on queries whose evidence lies within the window, and improves accuracy by 9.1 points once the evidence falls outside it. On EgoLifeQA's week-long stream, with every setting carried over from TeleEgo, it improves accuracy over the window alone by 7.2 points. With speech recognition as a front end shared by every method, writing the memory takes 84 to 94% less GPU time than captioning every clip. These findings demonstrate that, given transcribed speech, multi-hour egocentric streams can be indexed cheaply and interpreted strictly on demand. Code and the evaluation protocol will be released.",
     "authors": [
       "An-Kai Chen",
@@ -187,6 +224,91 @@
     "venue": ""
   },
   {
+    "abstract": "We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy. Operating experience can change policies, executable skills, or persistent memory. A retained skill can improve later behavior even when the underlying model weights stay fixed. Our evaluation protocol measures gains on tasks held out from practice across operating periods, using a matched control with the updated weights, skills, or memory held fixed to estimate the effect of the update. A reporting template traces each retained update to its source and records the human effort involved in practice, resets, and approval. We audited public evidence for 24 selected systems. The reports document different parts of the learning cycle, from months of experience collection to skill gains within individual sessions. No system in the sample had public evidence that met the full criteria for sustained autonomous improvement, mainly because physical runs were short or lacked matched controls. The roadmap proposes experiments to compare learning in service with further offline training, test retention of earlier skills through self-initiated learning cycles, and assess revised learning procedures on fresh learners facing unfamiliar tasks. The comparisons account for computation, robot time, and human assistance.",
+    "authors": [
+      "Shiyu Huang",
+      "Junjie He",
+      "Lianrui Fan",
+      "Qize Yu",
+      "Zetian Song",
+      "Wenxuan Song",
+      "Ieng Hou U",
+      "Peiyan Li",
+      "Yifan Xie",
+      "Jinkun Liu",
+      "Wen-Tse Chen",
+      "Huixuan Cheng",
+      "Ji Xie",
+      "Yue Chen",
+      "Yuran Wang",
+      "Kaixuan Wang",
+      "Hongming Chen",
+      "Jiadi You",
+      "Yiming Qin",
+      "Bowen Ping",
+      "Qiao Sun",
+      "Weijie Wang",
+      "Wenbo Zhang",
+      "Feng Chen",
+      "Akide Liu",
+      "Biao Wu",
+      "Haoxiao Wang",
+      "Chenyangguang Zhang",
+      "Feng Tian",
+      "Huichi Zhou",
+      "Yuxuan Huang",
+      "Lihui Niu",
+      "Jiangyou Zhu",
+      "Junjia Xu",
+      "Shuai Chen",
+      "Hanwu Liu",
+      "Jiaqi Zhang",
+      "Zeyu Zhang",
+      "Chang Liu",
+      "Zexi Li",
+      "Yifei Sun",
+      "Zizhe Xu",
+      "Jie Hu",
+      "Donny Y. Chen",
+      "Jiawang Bian",
+      "Chenjia Bai",
+      "Mengdi Xu",
+      "Yan Huang",
+      "Bin Fang",
+      "Yao Mu",
+      "Zhongyu Li",
+      "Xinhu Zheng",
+      "Haoang Li",
+      "Hongsheng Li",
+      "Jeff Schneider",
+      "Wenbo Ding",
+      "Ping Luo",
+      "Baoqiu Cui"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "id": "2612.05701v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `persistent memory` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities.\n\n进一步看，论文的核心做法或实验重点可以概括为：The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "persistent memory"
+    ],
+    "one_liner": "We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities.",
+    "published": "2026-12-03",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：persistent memory\n- 检索关键词命中：persistent memory\n- 来源分类信息：cs.RO, cs.AI",
+    "slug": "levels-of-embodied-intelligence-a-vision-and-roadmap-toward-self-evolving-robots",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.05701v1",
+    "tags": [
+      "persistent memory"
+    ],
+    "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+    "updated": "2026-12-03",
+    "url": "http://arxiv.org/abs/2612.05701v1",
+    "venue": ""
+  },
+  {
     "abstract": "When a network is split into modules, the link between them can cost more than the computation inside them. We study how a message between two recurrent modules should be sent under a fixed bit budget. In two-module networks trained on a working-memory task, one module, the sender, passes its output to the other, the receiver, on every frame. We compare three ways of spending one sixteenth of the full-precision payload: every frame at 2 bits; every other frame at 4 bits, at times fixed in advance; and 4-bit messages sent only when the quantized message has changed by more than a threshold. Predictions and decision rules were time-stamped before any of these conditions was run on the 530 evaluation models. With the best threshold per model, sending on change at 4 bits was more accurate than uniform 2 bits in 372 of the 375 models in which both reached the budget, and more accurate than fixed-time 4-bit sending in 368 of 375, so the gain is not explained by keeping 4 bits. The cost of a low-precision link depended on the division of labor: under uniform 2 bits, networks whose answer depends on the receiver lost far more accuracy than networks whose answer depends on the sender, in all three architectures. Three limits are reported. The scheme did not reach the budget in 155 models, mostly LSTMs, so 345 of the 375 comparable models are GRUs. In a post hoc analysis with one threshold per group fixed in advance, 203 of the 368 GRUs kept the budget and all 203 beat both comparators (medians 37.0 and 59.6 points); over all 530 models the scheme beat uniform 2 bits in 206, with no advantage in FBK-LSTMs and no comparable LSTM. And an earlier registered idea, that transmission times are set by task events and not by signal change, was not supported. Sending on change is not new; the contributions are the equal-bit comparisons, the link to the division of labor, and the registered tests.",
     "authors": [
       "Xuanyu Yang",
@@ -229,11 +351,13 @@
     "id": "2612.05645v1",
     "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, compression, context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Memory-augmented LLM agents leverage historical experiences and contextual knowledge to support robust long-horizon reasoning and interactions.\n\n进一步看，论文的核心做法或实验重点可以概括为：However, existing RL-based memory agents face critical bottlenecks: memory construction often operates on pre-defined structures and isolated sentences or fixed-length chunks, ignoring cross-turn semantic dependencies...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
     "matched_keywords": [
-      "agent memory"
+      "agent memory",
+      "memory augmented",
+      "memory-augmented"
     ],
     "one_liner": "Memory-augmented LLM agents leverage historical experiences and contextual knowledge to support robust long-horizon reasoning and interactions.",
     "published": "2026-12-03",
-    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, compression, context\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.CL",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, compression, context\n- 检索关键词命中：agent memory, memory augmented, memory-augmented\n- 来源分类信息：cs.CL",
     "slug": "e2mem-learning-to-evolve-agentic-memory-efficiently-via-reasoning-within-semanti",
     "source": "arXiv",
     "source_key": "http://arxiv.org/abs/2612.05645v1",

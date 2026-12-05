@@ -39,13 +39,13 @@ python3 scripts/update_papers.py --build-only
 
 ## Repository Snapshot
 
-- Total tracked papers: **1833**
+- Total tracked papers: **1835**
 - Last generated: **2026-12-05**
 
 ## Papers by Source
 
 - ACL Anthology: **24**
-- arXiv: **1663**
+- arXiv: **1665**
 - OpenReview: **146**
 
 ## Latest Papers
@@ -53,10 +53,12 @@ python3 scripts/update_papers.py --build-only
 | Date | Source | Paper | Tags |
 | --- | --- | --- | --- |
 | 2026-12-03 | arXiv | [Who Stole My Gravity? Probing Frontier Models Beyond Conventional Play](content/papers/who-stole-my-gravity-probing-frontier-models-beyond-conventional-play.md) | agent, benchmark, context |
+| 2026-12-03 | arXiv | [S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models](content/papers/s-2-mem-from-sparse-cues-to-decision-relevant-memory-in-vision-language-action-m.md) | memory-augmented |
 | 2026-12-03 | arXiv | [REMAIN: Remembering Past the Context in Streaming Egocentric Video](content/papers/remain-remembering-past-the-context-in-streaming-egocentric-video.md) | context, long-term |
 | 2026-12-03 | arXiv | [Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](content/papers/navigation-code-world-model-decoupling-semantic-path-planning-from-visual-render.md) | episodic |
 | 2026-12-03 | arXiv | [Mem-$\infty$: Test-time Evolving Memory Embedding Models](content/papers/mem-infty-test-time-evolving-memory-embedding-models.md) | agent, episodic, long-term |
 | 2026-12-03 | arXiv | [LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents](content/papers/longmemos-zero-llm-write-deterministic-long-term-memory-for-enterprise-ai-agents.md) | agent, benchmark, long-term |
+| 2026-12-03 | arXiv | [Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots](content/papers/levels-of-embodied-intelligence-a-vision-and-roadmap-toward-self-evolving-robots.md) | persistent memory |
 | 2026-12-03 | arXiv | [Fewer Messages or Coarser Messages? An Equal-Bit Comparison Between Recurrent Modules](content/papers/fewer-messages-or-coarser-messages-an-equal-bit-comparison-between-recurrent-mod.md) | memory |
 | 2026-12-03 | arXiv | [E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries](content/papers/e2mem-learning-to-evolve-agentic-memory-efficiently-via-reasoning-within-semanti.md) | agent, benchmark, compression |
 | 2026-12-03 | arXiv | [Diversity Is Measured, Not Assumed: Generating Memory Evaluations from Real Order Histories](content/papers/diversity-is-measured-not-assumed-generating-memory-evaluations-from-real-order-.md) | agent, benchmark |
@@ -70,8 +72,6 @@ python3 scripts/update_papers.py --build-only
 | 2026-12-02 | arXiv | [Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge](content/papers/schema-mem-structured-and-evolving-memory-for-long-term-conversational-knowledge.md) | agent, conversation, long-term |
 | 2026-12-02 | arXiv | [STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory](content/papers/stem-active-abductive-reasoning-for-long-horizon-sparse-state-evolution-via-spat.md) | agent, benchmark, context |
 | 2026-12-02 | arXiv | [MotionCast: Motion Forecasting for Dynamic Memory in Real-Time World Models](content/papers/motioncast-motion-forecasting-for-dynamic-memory-in-real-time-world-models.md) | long-term, retrieval |
-| 2026-12-02 | arXiv | [Human-like recursion difficulty without human-like memory constraints](content/papers/human-like-recursion-difficulty-without-human-like-memory-constraints.md) | working memory |
-| 2026-12-02 | arXiv | [Hierarchical Conditional Transition Memory for Generative Recommendation](content/papers/hierarchical-conditional-transition-memory-for-generative-recommendation.md) | benchmark, context, retrieval |
 
 ## Suggested GitHub Setup
 

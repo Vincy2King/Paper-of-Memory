@@ -27,7 +27,7 @@ Memory-augmented LLM agents leverage historical experiences and contextual knowl
 ## Why It Was Included
 - 来源：arXiv
 - 高亮主题命中：agent, benchmark, compression, context
-- 检索关键词命中：agent memory
+- 检索关键词命中：agent memory, memory augmented, memory-augmented
 - 来源分类信息：cs.CL
 
 ## Abstract Snapshot
