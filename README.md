@@ -39,19 +39,21 @@ python3 scripts/update_papers.py --build-only
 
 ## Repository Snapshot
 
-- Total tracked papers: **1862**
-- Last generated: **2026-12-08**
+- Total tracked papers: **1864**
+- Last generated: **2026-12-09**
 
 ## Papers by Source
 
 - ACL Anthology: **24**
-- arXiv: **1692**
+- arXiv: **1694**
 - OpenReview: **146**
 
 ## Latest Papers
 
 | Date | Source | Paper | Tags |
 | --- | --- | --- | --- |
+| 2026-12-08 | arXiv | [Recoverable Context Compression for Long-Horizon LLM Agents](content/papers/recoverable-context-compression-for-long-horizon-llm-agents.md) | agent, benchmark, compression |
+| 2026-12-08 | arXiv | [MADE: Pre-Generation Auditing of Directional Exposure in Agent Memory](content/papers/made-pre-generation-auditing-of-directional-exposure-in-agent-memory.md) | agent, context, retrieval |
 | 2026-12-07 | arXiv | [When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift](content/papers/when-knowledge-goes-stale-evaluating-and-repairing-externalized-knowledge-in-gui.md) | agent, benchmark |
 | 2026-12-07 | arXiv | [What a recurrent population must preserve to remember](content/papers/what-a-recurrent-population-must-preserve-to-remember.md) | working memory |
 | 2026-12-07 | arXiv | [What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction](content/papers/what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-i.md) | agent, benchmark, long-term |
@@ -70,8 +72,6 @@ python3 scripts/update_papers.py --build-only
 | 2026-12-05 | arXiv | [Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory](content/papers/where-does-the-rule-live-width-allocation-and-trial-stage-shape-the-division-of-.md) | context |
 | 2026-12-05 | arXiv | [When Not to Exploit: LLM Poker Agents with Hierarchical Opponent Memory and Confidence Gates](content/papers/when-not-to-exploit-llm-poker-agents-with-hierarchical-opponent-memory-and-confi.md) | agent |
 | 2026-12-05 | arXiv | [EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization](content/papers/effimem-efficient-multimodal-agent-memory-through-joint-fidelity-and-cache-optim.md) | agent, compression, context |
-| 2026-12-04 | arXiv | [Unsupervised Discovery of Individual Differences with Neural Networks](content/papers/unsupervised-discovery-of-individual-differences-with-neural-networks.md) | memory |
-| 2026-12-04 | arXiv | [Threshold-able Hybrid Search on Metadata and Text with Applications to Agentic Memory Stores in Security](content/papers/threshold-able-hybrid-search-on-metadata-and-text-with-applications-to-agentic-m.md) | agent, retrieval |
 
 ## Suggested GitHub Setup
 
