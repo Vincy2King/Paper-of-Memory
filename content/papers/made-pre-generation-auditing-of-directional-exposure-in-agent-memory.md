@@ -27,7 +27,7 @@ Memory-augmented large language model agents place retrieved histories directly 
 ## Why It Was Included
 - 来源：arXiv
 - 高亮主题命中：agent, context, retrieval
-- 检索关键词命中：memory augmented
+- 检索关键词命中：memory augmented, memory-augmented
 - 来源分类信息：cs.AI
 
 ## Abstract Snapshot

@@ -39,13 +39,13 @@ python3 scripts/update_papers.py --build-only
 
 ## Repository Snapshot
 
-- Total tracked papers: **1864**
-- Last generated: **2026-12-09**
+- Total tracked papers: **1868**
+- Last generated: **2026-12-10**
 
 ## Papers by Source
 
 - ACL Anthology: **24**
-- arXiv: **1694**
+- arXiv: **1698**
 - OpenReview: **146**
 
 ## Latest Papers
@@ -54,6 +54,9 @@ python3 scripts/update_papers.py --build-only
 | --- | --- | --- | --- |
 | 2026-12-08 | arXiv | [Recoverable Context Compression for Long-Horizon LLM Agents](content/papers/recoverable-context-compression-for-long-horizon-llm-agents.md) | agent, benchmark, compression |
 | 2026-12-08 | arXiv | [MADE: Pre-Generation Auditing of Directional Exposure in Agent Memory](content/papers/made-pre-generation-auditing-of-directional-exposure-in-agent-memory.md) | agent, context, retrieval |
+| 2026-12-08 | arXiv | [Learning to Act from Unified Visual Experience](content/papers/learning-to-act-from-unified-visual-experience.md) | benchmark, context, retrieval |
+| 2026-12-08 | arXiv | [Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents](content/papers/guarding-memory-validity-learning-joint-schema-and-content-maintenance-for-trust.md) | agent, benchmark, long-term |
+| 2026-12-08 | arXiv | [A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems](content/papers/a-deconfounded-memory-mechanism-for-machine-learning-engineer-agent-systems.md) | agent, retrieval |
 | 2026-12-07 | arXiv | [When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift](content/papers/when-knowledge-goes-stale-evaluating-and-repairing-externalized-knowledge-in-gui.md) | agent, benchmark |
 | 2026-12-07 | arXiv | [What a recurrent population must preserve to remember](content/papers/what-a-recurrent-population-must-preserve-to-remember.md) | working memory |
 | 2026-12-07 | arXiv | [What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction](content/papers/what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-i.md) | agent, benchmark, long-term |
@@ -66,12 +69,9 @@ python3 scripts/update_papers.py --build-only
 | 2026-12-07 | arXiv | [Different Strokes for Different Folks: Memory Transformation Routing for LLM Agents](content/papers/different-strokes-for-different-folks-memory-transformation-routing-for-llm-agen.md) | agent, context, long-term |
 | 2026-12-07 | arXiv | [DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?](content/papers/dejavubench-do-agents-learn-from-experience-over-ultra-long-horizons.md) | agent, benchmark, context |
 | 2026-12-07 | arXiv | [CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team](content/papers/cogarch-an-empirical-study-of-human-inspired-components-in-a-self-improving-lang.md) | agent, benchmark, episodic |
+| 2026-12-07 | arXiv | [A Write-Path Reconciliation Leak in Shared Agent Memory](content/papers/a-write-path-reconciliation-leak-in-shared-agent-memory.md) | agent, context |
 | 2026-12-06 | arXiv | [Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge](content/papers/schema-mem-structured-and-evolving-memory-for-long-term-conversational-knowledge.md) | agent, conversation, long-term |
 | 2026-12-06 | arXiv | [Localizing Hallucinations:Weakly Supervised Spatio-Temporal Uncertainty Quantification in LLM Activations](content/papers/localizing-hallucinations-weakly-supervised-spatio-temporal-uncertainty-quantifi.md) | long-term, retrieval |
-| 2026-12-06 | arXiv | [Equip, Don't Replace: Query-Time Memory Organisation with Retrieval as a Tool](content/papers/equip-don-t-replace-query-time-memory-organisation-with-retrieval-as-a-tool.md) | agent, benchmark, retrieval |
-| 2026-12-05 | arXiv | [Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory](content/papers/where-does-the-rule-live-width-allocation-and-trial-stage-shape-the-division-of-.md) | context |
-| 2026-12-05 | arXiv | [When Not to Exploit: LLM Poker Agents with Hierarchical Opponent Memory and Confidence Gates](content/papers/when-not-to-exploit-llm-poker-agents-with-hierarchical-opponent-memory-and-confi.md) | agent |
-| 2026-12-05 | arXiv | [EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization](content/papers/effimem-efficient-multimodal-agent-memory-through-joint-fidelity-and-cache-optim.md) | agent, compression, context |
 
 ## Suggested GitHub Setup
 
