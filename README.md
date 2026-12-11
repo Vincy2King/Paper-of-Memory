@@ -39,39 +39,39 @@ python3 scripts/update_papers.py --build-only
 
 ## Repository Snapshot
 
-- Total tracked papers: **1868**
-- Last generated: **2026-12-10**
+- Total tracked papers: **1888**
+- Last generated: **2026-12-11**
 
 ## Papers by Source
 
 - ACL Anthology: **24**
-- arXiv: **1698**
+- arXiv: **1718**
 - OpenReview: **146**
 
 ## Latest Papers
 
 | Date | Source | Paper | Tags |
 | --- | --- | --- | --- |
+| 2026-12-10 | arXiv | [WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather](content/papers/windsage-an-agentic-sequential-expert-fusion-framework-for-wind-power-forecastin.md) | agent, context, retrieval |
+| 2026-12-10 | arXiv | [Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge](content/papers/schema-mem-structured-and-evolving-memory-for-long-term-conversational-knowledge.md) | agent, conversation, long-term |
+| 2026-12-10 | arXiv | [RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems](content/papers/romem-role-owned-memory-with-collaboration-traces-for-multi-agent-systems.md) | agent, retrieval |
+| 2026-12-10 | arXiv | [MemCtrl: Do users have control over their agent's memory?](content/papers/memctrl-do-users-have-control-over-their-agent-s-memory.md) | agent, benchmark, conversation |
+| 2026-12-10 | arXiv | [Adaptive Memory-Augmented Large Multimodal Model for Unified Video Segmentation and Understanding](content/papers/adaptive-memory-augmented-large-multimodal-model-for-unified-video-segmentation-.md) | benchmark, retrieval |
+| 2026-12-09 | arXiv | [Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory](content/papers/where-does-the-rule-live-width-allocation-and-trial-stage-shape-the-division-of-.md) | context |
+| 2026-12-09 | arXiv | [What Memory Do World Models Need?](content/papers/what-memory-do-world-models-need.md) | compression, context, long-term |
+| 2026-12-09 | arXiv | [RoboMemo: Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action Policies](content/papers/robomemo-semantic-guided-online-memory-for-long-horizon-vision-language-action-p.md) | context |
+| 2026-12-09 | arXiv | [OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision](content/papers/opsdm-on-policy-self-distillation-for-personalized-agent-memory-via-dual-perspec.md) | agent, benchmark, retrieval |
+| 2026-12-09 | arXiv | [Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents](content/papers/multi-granular-tree-memory-preserving-temporal-locality-for-long-term-conversati.md) | agent, benchmark, context |
+| 2026-12-09 | arXiv | [Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation](content/papers/hybrid-episodic-recurrent-memory-augmented-vision-language-action-models-for-lon.md) | context, episodic, retrieval |
+| 2026-12-09 | arXiv | [EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator](content/papers/evohint-evolving-agent-harnesses-through-a-learnable-hint-generator.md) | agent, benchmark |
+| 2026-12-09 | arXiv | [CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval](content/papers/compassrag-navigating-multi-turn-graphrag-with-dynamic-evidence-memory-and-retri.md) | agent, benchmark, context |
 | 2026-12-08 | arXiv | [Recoverable Context Compression for Long-Horizon LLM Agents](content/papers/recoverable-context-compression-for-long-horizon-llm-agents.md) | agent, benchmark, compression |
+| 2026-12-08 | arXiv | [RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation](content/papers/raem-retrieval-aware-episodic-memory-with-hindsight-credit-assignment-for-long-h.md) | benchmark, context, episodic |
+| 2026-12-08 | arXiv | [MemTab: An Efficient Memory Chunking and Indexing Method Based on Position-Space Combinatorial Optimization](content/papers/memtab-an-efficient-memory-chunking-and-indexing-method-based-on-position-space-.md) | agent, long-term, retrieval |
 | 2026-12-08 | arXiv | [MADE: Pre-Generation Auditing of Directional Exposure in Agent Memory](content/papers/made-pre-generation-auditing-of-directional-exposure-in-agent-memory.md) | agent, context, retrieval |
+| 2026-12-08 | arXiv | [Locking and Unlocking Modules: Contextual Inference From Motor Learning for Adaptive Agents](content/papers/locking-and-unlocking-modules-contextual-inference-from-motor-learning-for-adapt.md) | agent, context |
+| 2026-12-08 | arXiv | [Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies](content/papers/living-governed-agent-memory-in-postgresql-post-graph-rag-continuous-time-decayi.md) | agent, retrieval |
 | 2026-12-08 | arXiv | [Learning to Act from Unified Visual Experience](content/papers/learning-to-act-from-unified-visual-experience.md) | benchmark, context, retrieval |
-| 2026-12-08 | arXiv | [Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents](content/papers/guarding-memory-validity-learning-joint-schema-and-content-maintenance-for-trust.md) | agent, benchmark, long-term |
-| 2026-12-08 | arXiv | [A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems](content/papers/a-deconfounded-memory-mechanism-for-machine-learning-engineer-agent-systems.md) | agent, retrieval |
-| 2026-12-07 | arXiv | [When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift](content/papers/when-knowledge-goes-stale-evaluating-and-repairing-externalized-knowledge-in-gui.md) | agent, benchmark |
-| 2026-12-07 | arXiv | [What a recurrent population must preserve to remember](content/papers/what-a-recurrent-population-must-preserve-to-remember.md) | working memory |
-| 2026-12-07 | arXiv | [What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction](content/papers/what-matters-right-now-unpacking-attention-misalignment-in-multi-turn-human-ai-i.md) | agent, benchmark, long-term |
-| 2026-12-07 | arXiv | [StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Adaptive Latent Reasoning in Language Models](content/papers/stepjepa-step-level-joint-embedding-prediction-as-a-paradigm-for-adaptive-latent.md) | working memory |
-| 2026-12-07 | arXiv | [Setting, Topic, Target, and Goal: Modeling Contextual Applicability for Preference Memory Retrieval in LLM Agents](content/papers/setting-topic-target-and-goal-modeling-contextual-applicability-for-preference-m.md) | agent, context, long-term |
-| 2026-12-07 | arXiv | [Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?](content/papers/patch-don-t-retrain-can-llm-agents-program-the-weights-of-a-complex-robot-policy.md) | agent |
-| 2026-12-07 | arXiv | [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](content/papers/memrsi-learning-self-improving-memory-agents-via-recursive-policy-harness-evolut.md) | agent, benchmark, conversation |
-| 2026-12-07 | arXiv | [LLMs Hallucinate by Construction: The Neuroscience of Confabulation, Cortical Mitosis and Strange Dreams](content/papers/llms-hallucinate-by-construction-the-neuroscience-of-confabulation-cortical-mito.md) | memory |
-| 2026-12-07 | arXiv | [HoMe: Toward Practical Harness Optimization of Memory Systems for Personal Assistants](content/papers/home-toward-practical-harness-optimization-of-memory-systems-for-personal-assist.md) | benchmark, retrieval |
-| 2026-12-07 | arXiv | [Different Strokes for Different Folks: Memory Transformation Routing for LLM Agents](content/papers/different-strokes-for-different-folks-memory-transformation-routing-for-llm-agen.md) | agent, context, long-term |
-| 2026-12-07 | arXiv | [DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?](content/papers/dejavubench-do-agents-learn-from-experience-over-ultra-long-horizons.md) | agent, benchmark, context |
-| 2026-12-07 | arXiv | [CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team](content/papers/cogarch-an-empirical-study-of-human-inspired-components-in-a-self-improving-lang.md) | agent, benchmark, episodic |
-| 2026-12-07 | arXiv | [A Write-Path Reconciliation Leak in Shared Agent Memory](content/papers/a-write-path-reconciliation-leak-in-shared-agent-memory.md) | agent, context |
-| 2026-12-06 | arXiv | [Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge](content/papers/schema-mem-structured-and-evolving-memory-for-long-term-conversational-knowledge.md) | agent, conversation, long-term |
-| 2026-12-06 | arXiv | [Localizing Hallucinations:Weakly Supervised Spatio-Temporal Uncertainty Quantification in LLM Activations](content/papers/localizing-hallucinations-weakly-supervised-spatio-temporal-uncertainty-quantifi.md) | long-term, retrieval |
 
 ## Suggested GitHub Setup
 

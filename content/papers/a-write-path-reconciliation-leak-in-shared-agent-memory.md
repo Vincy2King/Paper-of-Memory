@@ -27,7 +27,7 @@ Modern agent frameworks let the model maintain its own memory: on each write, an
 ## Why It Was Included
 - 来源：arXiv
 - 高亮主题命中：agent, context
-- 检索关键词命中：retrieval memory
+- 检索关键词命中：agent memory, retrieval memory
 - 来源分类信息：cs.AI, cs.CR
 
 ## Abstract Snapshot
