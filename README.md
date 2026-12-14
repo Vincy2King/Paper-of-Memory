@@ -39,19 +39,24 @@ python3 scripts/update_papers.py --build-only
 
 ## Repository Snapshot
 
-- Total tracked papers: **1888**
-- Last generated: **2026-12-13**
+- Total tracked papers: **1893**
+- Last generated: **2026-12-14**
 
 ## Papers by Source
 
 - ACL Anthology: **24**
-- arXiv: **1718**
+- arXiv: **1723**
 - OpenReview: **146**
 
 ## Latest Papers
 
 | Date | Source | Paper | Tags |
 | --- | --- | --- | --- |
+| 2026-12-11 | arXiv | [Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression](content/papers/separating-weight-derived-and-activation-dependent-components-of-adjacent-layer-.md) | compression, context |
+| 2026-12-11 | arXiv | [RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation](content/papers/raem-retrieval-aware-episodic-memory-with-hindsight-credit-assignment-for-long-h.md) | benchmark, context, episodic |
+| 2026-12-11 | arXiv | [ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution](content/papers/colorgui-technical-report-a-robust-real-device-mobile-gui-agent-built-on-model-h.md) | agent, benchmark, compression |
+| 2026-12-11 | arXiv | [Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents](content/papers/beyond-recall-a-fine-grained-multimodal-benchmark-for-agent-memory-across-images.md) | agent, benchmark, context |
+| 2026-12-11 | arXiv | [ADMIT: Support-Gated Memory-Write Admission for Document QA Agents](content/papers/admit-support-gated-memory-write-admission-for-document-qa-agents.md) | agent, retrieval |
 | 2026-12-10 | arXiv | [WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather](content/papers/windsage-an-agentic-sequential-expert-fusion-framework-for-wind-power-forecastin.md) | agent, context, retrieval |
 | 2026-12-10 | arXiv | [Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge](content/papers/schema-mem-structured-and-evolving-memory-for-long-term-conversational-knowledge.md) | agent, conversation, long-term |
 | 2026-12-10 | arXiv | [RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems](content/papers/romem-role-owned-memory-with-collaboration-traces-for-multi-agent-systems.md) | agent, retrieval |
@@ -67,11 +72,6 @@ python3 scripts/update_papers.py --build-only
 | 2026-12-09 | arXiv | [CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval](content/papers/compassrag-navigating-multi-turn-graphrag-with-dynamic-evidence-memory-and-retri.md) | agent, benchmark, context |
 | 2026-12-08 | arXiv | [Recoverable Context Compression for Long-Horizon LLM Agents](content/papers/recoverable-context-compression-for-long-horizon-llm-agents.md) | agent, benchmark, compression |
 | 2026-12-08 | arXiv | [RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation](content/papers/raem-retrieval-aware-episodic-memory-with-hindsight-credit-assignment-for-long-h.md) | benchmark, context, episodic |
-| 2026-12-08 | arXiv | [MemTab: An Efficient Memory Chunking and Indexing Method Based on Position-Space Combinatorial Optimization](content/papers/memtab-an-efficient-memory-chunking-and-indexing-method-based-on-position-space-.md) | agent, long-term, retrieval |
-| 2026-12-08 | arXiv | [MADE: Pre-Generation Auditing of Directional Exposure in Agent Memory](content/papers/made-pre-generation-auditing-of-directional-exposure-in-agent-memory.md) | agent, context, retrieval |
-| 2026-12-08 | arXiv | [Locking and Unlocking Modules: Contextual Inference From Motor Learning for Adaptive Agents](content/papers/locking-and-unlocking-modules-contextual-inference-from-motor-learning-for-adapt.md) | agent, context |
-| 2026-12-08 | arXiv | [Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies](content/papers/living-governed-agent-memory-in-postgresql-post-graph-rag-continuous-time-decayi.md) | agent, retrieval |
-| 2026-12-08 | arXiv | [Learning to Act from Unified Visual Experience](content/papers/learning-to-act-from-unified-visual-experience.md) | benchmark, context, retrieval |
 
 ## Suggested GitHub Setup
 

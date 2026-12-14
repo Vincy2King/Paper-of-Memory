@@ -1,5 +1,193 @@
 [
   {
+    "abstract": "Key-value (KV) cache compression is essential for reducing the persistent memory footprint of long-context large language model inference. However, existing methods either suffer substantial quality degradation under extremely low-bit compression or rely on calibration data and predictor fitting. In this paper, we show that the exact dependency between adjacent-layer KV caches can be decomposed into a weight-derived static mapping and an activation-dependent dynamic mapping. Based on this insight, we propose PrismCache, a training-free predictive KV cache compression framework that separates these two components through the Weight-Derived Base Transform (WBT) and the Chunk-Level Correction (CLC). The WBT derives shared closed-form adjacent-layer predictors solely from model weights to capture the static component. These predictors remain fixed throughout inference. The CLC adapts WBT predictions to activation-dependent variations via a lightweight per-channel diagonal affine correction, while compressing the remaining prediction residuals to capture the dynamic component. Experiments under extremely low-bit settings show that PrismCache reduces WikiText-2 perplexity by about 17\\% and improves LongBench scores by about 11\\% on average compared with representative calibration-free baselines. Meanwhile, PrismCache achieves performance competitive with calibration-based baselines, while requiring neither calibration data nor predictor training.",
+    "authors": [
+      "Lixinran Tang",
+      "Wenxuan Zhou",
+      "Zhihao Qu",
+      "Shihong Hu",
+      "Baoliu Ye"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.18227v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `compression, context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Key-value (KV) cache compression is essential for reducing the persistent memory footprint of long-context large language model inference.\n\n进一步看，论文的核心做法或实验重点可以概括为：However, existing methods either suffer substantial quality degradation under extremely low-bit compression or rely on calibration data and predictor fitting.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "persistent memory"
+    ],
+    "one_liner": "Key-value (KV) cache compression is essential for reducing the persistent memory footprint of long-context large language model inference.",
+    "published": "2026-12-11",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：compression, context\n- 检索关键词命中：persistent memory\n- 来源分类信息：cs.AI",
+    "slug": "separating-weight-derived-and-activation-dependent-components-of-adjacent-layer-",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.18227v1",
+    "tags": [
+      "compression",
+      "context"
+    ],
+    "title": "Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression",
+    "updated": "2026-12-11",
+    "url": "http://arxiv.org/abs/2612.18227v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Long-horizon manipulation requires acting on information that is no longer visible in the current observation. We study episodic memory for hierarchical vision-language-action policies, in which a high-level model retains keyframes and retrieves them for later decisions. Prior systems organize memory as a flat buffer and use task-agnostic heuristics to decide what to store, without considering whether a frame will later be useful. We present RAEM (Retrieval-Aware Episodic Memory), built on two ideas. First, keyframe images remain the primary episodic evidence, while policy-generated labels and fixed text and visual representations form a lightweight semantic index that consolidates frames by meaning rather than temporal proximity and retrieves relevant images on demand; capacity-based eviction bounds the bank. Second, we formulate keyframe write and release decisions as reinforcement learning actions. An RL hindsight reward retroactively credits a write when its stored frame is retrieved in a successful later segment, while a storage cost encourages selective retention. We evaluate RAEM on two benchmarks with complementary long-horizon memory demands: RoboMemArena contains 26 tasks across four memory-dependent categories, while RoboMME standardizes 16 tasks spanning temporal, spatial, object, and procedural memory. The complete system improves over the strongest benchmark baselines: it achieves 50.0% TSR / 63.1% CSR versus 38.5% / 55.2% on RoboMemArena, and 41.63% versus 29.00% under SimpleSG and 60.00% versus 42.38% under GroundedSG on RoboMME. On RoboCerebra, it further raises average success from 16.55% to 25.43%. Under matched comparison settings, our method outperforms symbolic and context-integrated perceptual-memory baselines.",
+    "authors": [
+      "Deshu Chen",
+      "Yuchen Liu",
+      "Xigui Li",
+      "Chao Qu",
+      "Yuan Qi"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "id": "2612.12668v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `benchmark, context, episodic, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Long-horizon manipulation requires acting on information that is no longer visible in the current observation.\n\n进一步看，论文的核心做法或实验重点可以概括为：We study episodic memory for hierarchical vision-language-action policies, in which a high-level model retains keyframes and retrieves them for later decisions.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "episodic memory"
+    ],
+    "one_liner": "Long-horizon manipulation requires acting on information that is no longer visible in the current observation.",
+    "published": "2026-12-08",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：benchmark, context, episodic, retrieval\n- 检索关键词命中：episodic memory\n- 来源分类信息：cs.RO, cs.LG",
+    "slug": "raem-retrieval-aware-episodic-memory-with-hindsight-credit-assignment-for-long-h",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.12668v2",
+    "tags": [
+      "benchmark",
+      "context",
+      "episodic",
+      "retrieval"
+    ],
+    "title": "RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation",
+    "updated": "2026-12-11",
+    "url": "http://arxiv.org/abs/2612.12668v2",
+    "venue": ""
+  },
+  {
+    "abstract": "Building reliable mobile GUI agents for real-world deployment requires not only strong model capabilities but also continuous adaptation to evolving application environments and execution requirements. We present ColorGUI, a production-oriented mobile GUI agent system built on the co-evolution of the model and Harness. The Harness coordinates knowledge-conditioned planning, stepwise action generation, and asynchronous memory compression, while automated failure-driven knowledge evolution improves task execution through validated standard operating procedures (SOPs) without updating model parameters. To align training and deployment, we establish a Harness-aware data flywheel that collects real-device trajectories across more than 100 applications and continuously adapts training data to model and Harness updates. Our post-training pipeline combines decision-level offline RL, which optimizes the Operator using more than 150K training samples without additional application execution, with online RL, which jointly optimizes the Operator and Compressor through real-device rollouts on about 1.5K verifiable tasks across real applications and trace-grounded mock apps. To assess real-world capabilities and guide system evolution, we construct a user-oriented internal benchmark of 1,000 manually authored tasks across more than 80 applications, with multi-dimensional evaluation and structured failure analysis. Built on a 27B backbone, ColorGUI achieves success rates of 76.7% on our internal benchmark and 86.32% on the GUI-only split of MobileWorld without SOP assistance, outperforming all compared models and agents on both benchmarks. In a separate evaluation on 206 tasks selected through automated failure detection, SOP guidance improves success rate by 4.85 percentage points. Asynchronous dual-screenshot memory compression reduces mean step latency by 28.4%-50.2% over synchronous execution.",
+    "authors": [
+      "Teng Wang",
+      "Qiqiang Lin",
+      "Hongjiang Chen",
+      "Jinxiang Xia",
+      "Jiamu Zhou",
+      "Xiaoyun Mo",
+      "Junjie Wu",
+      "Jiaye Wang",
+      "Yingyun Cui",
+      "Heyuan Huang",
+      "Jihong Wang",
+      "Xiangmou Qu",
+      "Jiaxin Yin",
+      "Mingzhi Wang",
+      "Jiadeng Huang",
+      "Yin Zhao",
+      "Haoyu Zhang",
+      "Weiwen Liu",
+      "Zhuosheng Zhang",
+      "Weinan Zhang",
+      "Xingyu Lou",
+      "Jun Wang"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "id": "2612.18323v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, compression` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Building reliable mobile GUI agents for real-world deployment requires not only strong model capabilities but also continuous adaptation to evolving application environments and execution requirements.\n\n进一步看，论文的核心做法或实验重点可以概括为：We present ColorGUI, a production-oriented mobile GUI agent system built on the co-evolution of the model and Harness.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory compression"
+    ],
+    "one_liner": "Building reliable mobile GUI agents for real-world deployment requires not only strong model capabilities but also continuous adaptation to evolving application environments and...",
+    "published": "2026-12-11",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, compression\n- 检索关键词命中：memory compression\n- 来源分类信息：cs.AI, cs.LG",
+    "slug": "colorgui-technical-report-a-robust-real-device-mobile-gui-agent-built-on-model-h",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.18323v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "compression"
+    ],
+    "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
+    "updated": "2026-12-11",
+    "url": "http://arxiv.org/abs/2612.18323v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Existing agent-memory benchmarks test factual recall from text, while multimodal benchmarks place visual evidence in a single turn or short context. They rarely distribute multimodal evidence across sessions occurring at different times, and their broad task categories make it difficult to evaluate specific memory abilities. We introduce Beyond Recall, a fine-grained benchmark for long-term agent memory containing 1,865 unique images, 85 multi-page PDF documents, and 314 videos. We organize the benchmark into 11 tasks across three dimensions: retrieval, reasoning, and management. Its questions require task-relevant multimodal evidence, reducing the chance of answering them from text alone. We construct the benchmark through a human-in-the-loop pipeline. Human experts create evidence, distractors, questions, and answers from real-world multimodal materials, while language models summarize topics and adapt context from open-source datasets into multi-session conversations. Human reviewers then check the resulting examples for evidence grounding, consistency, ambiguity, and answer leakage. Beyond Recall contains 1,163 long-term conversation trajectories, 1,269 question-answer pairs, and 23,775 timestamped sessions. We evaluate agent-memory frameworks, retrieval-augmented pipelines, and full-context baselines under a unified protocol. Performance varies greatly across memory abilities, and no single method performs best on all tasks. Across the evaluated retrieval and memory systems, complete evidence access averages 70.0%, yet average answer accuracy on these cases is only 40.7%. Together with our error analysis, this gap shows that current systems still struggle to use multimodal evidence effectively and combine information across sessions.",
+    "authors": [
+      "Chenyu Wang",
+      "Junkai Chen",
+      "Zhongkai Xue",
+      "Zhetao Guo",
+      "Shu Wu"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.18117v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, context, conversation` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Existing agent-memory benchmarks test factual recall from text, while multimodal benchmarks place visual evidence in a single turn or short context.\n\n进一步看，论文的核心做法或实验重点可以概括为：They rarely distribute multimodal evidence across sessions occurring at different times, and their broad task categories make it difficult to evaluate specific memory abilities.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory",
+      "memory benchmark",
+      "memory benchmarks"
+    ],
+    "one_liner": "Existing agent-memory benchmarks test factual recall from text, while multimodal benchmarks place visual evidence in a single turn or short context.",
+    "published": "2026-12-11",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, context, conversation, long-term, retrieval\n- 检索关键词命中：agent memory, memory benchmark, memory benchmarks\n- 来源分类信息：cs.AI",
+    "slug": "beyond-recall-a-fine-grained-multimodal-benchmark-for-agent-memory-across-images",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.18117v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "context",
+      "conversation",
+      "long-term",
+      "retrieval"
+    ],
+    "title": "Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents",
+    "updated": "2026-12-11",
+    "url": "http://arxiv.org/abs/2612.18117v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Document QA agents may reuse unverified intermediate answers in later retrieval and synthesis before checking the final answer. We formalize evidence-based storage decisions as Evidence-Constrained Memory Admission (ECMA) and propose ADMIT to separate answer delivery from automatic reuse. ADMIT checks whether each proposed value appears in reader-visible text and permits at most one reread per proposed write. Values failing this check after rereading are withheld from reusable memory, while original answers remain available as tentative outputs. Across three representative agent designs, ADMIT reduces lexical contamination from 13.67% to zero and scores 5.56 pp above an answer-refusal policy with the same zero contamination under a substring-based metric. In controlled downstream QA tests, evidence-based selection yields mean score gains of 3.50 pp over continued storage and 3.33 pp over randomly withholding the same number of writes. With admission unchanged, source excerpts and retries after initial refusals improve base ADMIT's score by 5.86 and 1.11 pp on average, respectively, in separate tests. The rule transfers across eighteen retrieval and document-processing pipelines and five dataset settings while maintaining zero lexical contamination. These results show ADMIT's potential as an agent memory admission system that preserves tentative answers, controls reuse, and supports downstream QA improvements and practical extensions.",
+    "authors": [
+      "Joongmin Shin",
+      "Gyuho Shim",
+      "Hyeonseok Moon",
+      "Jaehyung Seo"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.IR"
+    ],
+    "id": "2612.18217v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Document QA agents may reuse unverified intermediate answers in later retrieval and synthesis before checking the final answer.\n\n进一步看，论文的核心做法或实验重点可以概括为：We formalize evidence-based storage decisions as Evidence-Constrained Memory Admission (ECMA) and propose ADMIT to separate answer delivery from automatic reuse.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory"
+    ],
+    "one_liner": "Document QA agents may reuse unverified intermediate answers in later retrieval and synthesis before checking the final answer.",
+    "published": "2026-12-11",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, retrieval\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.CL, cs.IR",
+    "slug": "admit-support-gated-memory-write-admission-for-document-qa-agents",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.18217v1",
+    "tags": [
+      "agent",
+      "retrieval"
+    ],
+    "title": "ADMIT: Support-Gated Memory-Write Admission for Document QA Agents",
+    "updated": "2026-12-11",
+    "url": "http://arxiv.org/abs/2612.18217v1",
+    "venue": ""
+  },
+  {
     "abstract": "Accurate wind power forecasting under extreme weather is essential for reliable grid operation and informed dispatch decisions. The relative accuracy of forecasting models varies across weather contexts and forecast hours, making it difficult for a single model to maintain consistently accurate forecasts and motivating adaptive expert fusion. However, existing fusion methods often adapt model weights within predefined workflows, limiting autonomous control over the fusion process. To address this limitation, we introduce WindSage, an agentic framework that leverages multiple forecasting models as tool experts and formulates their fusion as a sequential decision-making task. WindSage adopts a two-stage learning approach grounded in numerical forecast supervision, without external teacher-generated decision demonstrations. The first stage establishes foundational tool-use capabilities by teaching a large language model to assign hourly fusion weights from historical power, meteorological information, and expert forecasts. The second stage iteratively refines the policy using the agent's own execution outcomes, learning autonomous fusion decisions that integrate state awareness, historical memory retrieval, and candidate review. Experiments across six wind power stations show that WindSage achieves average MAE and RMSE reductions of 6.66% and 5.40% relative to the best single expert, and 5.79% and 4.88% relative to the best agentic baseline, respectively. WindSage also achieves lower inference latency and peak GPU memory usage than all evaluated agentic baselines.",
     "authors": [
       "Wuyang Zhang",
