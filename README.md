@@ -39,19 +39,29 @@ python3 scripts/update_papers.py --build-only
 
 ## Repository Snapshot
 
-- Total tracked papers: **1905**
-- Last generated: **2026-12-15**
+- Total tracked papers: **1915**
+- Last generated: **2026-12-16**
 
 ## Papers by Source
 
 - ACL Anthology: **24**
-- arXiv: **1735**
+- arXiv: **1745**
 - OpenReview: **146**
 
 ## Latest Papers
 
 | Date | Source | Paper | Tags |
 | --- | --- | --- | --- |
+| 2026-12-15 | arXiv | [WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather](content/papers/windsage-an-agentic-sequential-expert-fusion-framework-for-wind-power-forecastin.md) | agent, context, retrieval |
+| 2026-12-15 | arXiv | [MemForage: Learning to Forage in Structured Memory via Reinforcement Learning](content/papers/memforage-learning-to-forage-in-structured-memory-via-reinforcement-learning.md) | agent, benchmark, compression |
+| 2026-12-15 | arXiv | [Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory](content/papers/lossless-is-not-a-benchmark-score-an-occurrence-contract-and-storage-audit-for-a.md) | agent, benchmark, context |
+| 2026-12-15 | arXiv | [Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory](content/papers/looped-delta-n-gram-recitation-as-the-address-of-a-forward-written-n-gram-memory.md) | context |
+| 2026-12-15 | arXiv | [How Context Shapes Linguistic Judgment by Humans and Models](content/papers/how-context-shapes-linguistic-judgment-by-humans-and-models.md) | context |
+| 2026-12-15 | arXiv | [Diversity Is Measured, Not Assumed: Generating Memory Evaluations from Real Order Histories](content/papers/diversity-is-measured-not-assumed-generating-memory-evaluations-from-real-order-.md) | agent, benchmark |
+| 2026-12-15 | arXiv | [CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers](content/papers/certmem-towards-reliable-long-term-memory-for-llm-agents-via-certain-answers.md) | agent, benchmark, context |
+| 2026-12-15 | arXiv | [BoRSI: Brain-Oriented Recursive Self-Improvement for Agents](content/papers/borsi-brain-oriented-recursive-self-improvement-for-agents.md) | agent, benchmark, episodic |
+| 2026-12-15 | arXiv | [AnchorOpt: Structured Runtime Optimization in Agent Harnesses](content/papers/anchoropt-structured-runtime-optimization-in-agent-harnesses.md) | agent |
+| 2026-12-14 | arXiv | [Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory](content/papers/where-does-the-rule-live-width-allocation-and-trial-stage-shape-the-division-of-.md) | context |
 | 2026-12-14 | arXiv | [Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory](content/papers/uproot-black-box-discovery-of-re-derivation-routes-for-fact-forgetting-in-llm-ag.md) | agent, benchmark, long-term |
 | 2026-12-14 | arXiv | [Reservoir computing plays Super Mario World: a frozen echo state network trained by imitating a save-state planner](content/papers/reservoir-computing-plays-super-mario-world-a-frozen-echo-state-network-trained-.md) | agent |
 | 2026-12-14 | arXiv | [LangState: Evaluating What Multilingual Agent Memory Keeps After a Correction](content/papers/langstate-evaluating-what-multilingual-agent-memory-keeps-after-a-correction.md) | agent, retrieval |
@@ -62,16 +72,6 @@ python3 scripts/update_papers.py --build-only
 | 2026-12-13 | arXiv | [MemoFlow: Memory-Anchored Flow Matching for Coupled Trajectory Imputation and Forecasting](content/papers/memoflow-memory-anchored-flow-matching-for-coupled-trajectory-imputation-and-for.md) | agent, context, retrieval |
 | 2026-12-12 | arXiv | [Let the Request Read the Memory: Affordable Joint Computation for Implicit Memory Retrieval](content/papers/let-the-request-read-the-memory-affordable-joint-computation-for-implicit-memory.md) | benchmark, conversation, retrieval |
 | 2026-12-12 | arXiv | [Keep in mind: Can LLMs imagine object relations without speaking?](content/papers/keep-in-mind-can-llms-imagine-object-relations-without-speaking.md) | context |
-| 2026-12-11 | arXiv | [Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression](content/papers/separating-weight-derived-and-activation-dependent-components-of-adjacent-layer-.md) | compression, context |
-| 2026-12-11 | arXiv | [RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation](content/papers/raem-retrieval-aware-episodic-memory-with-hindsight-credit-assignment-for-long-h.md) | benchmark, context, episodic |
-| 2026-12-11 | arXiv | [HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering](content/papers/harnesskg-evolving-hypergraph-memory-for-llm-context-engineering.md) | benchmark, context, retrieval |
-| 2026-12-11 | arXiv | [ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution](content/papers/colorgui-technical-report-a-robust-real-device-mobile-gui-agent-built-on-model-h.md) | agent, benchmark, compression |
-| 2026-12-11 | arXiv | [Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents](content/papers/beyond-recall-a-fine-grained-multimodal-benchmark-for-agent-memory-across-images.md) | agent, benchmark, context |
-| 2026-12-11 | arXiv | [Agentic AI for Automated Foundation Model Analysis in HEP](content/papers/agentic-ai-for-automated-foundation-model-analysis-in-hep.md) | agent |
-| 2026-12-11 | arXiv | [ADMIT: Support-Gated Memory-Write Admission for Document QA Agents](content/papers/admit-support-gated-memory-write-admission-for-document-qa-agents.md) | agent, retrieval |
-| 2026-12-10 | arXiv | [WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather](content/papers/windsage-an-agentic-sequential-expert-fusion-framework-for-wind-power-forecastin.md) | agent, context, retrieval |
-| 2026-12-10 | arXiv | [Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge](content/papers/schema-mem-structured-and-evolving-memory-for-long-term-conversational-knowledge.md) | agent, conversation, long-term |
-| 2026-12-10 | arXiv | [RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems](content/papers/romem-role-owned-memory-with-collaboration-traces-for-multi-agent-systems.md) | agent, retrieval |
 
 ## Suggested GitHub Setup
 

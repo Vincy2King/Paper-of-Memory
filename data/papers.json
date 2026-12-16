@@ -1,5 +1,347 @@
 [
   {
+    "abstract": "Accurate wind power forecasting under extreme weather is essential for reliable grid operation and informed dispatch decisions. The relative accuracy of forecasting models varies across weather contexts and forecast hours, making it difficult for a single model to maintain consistently accurate forecasts and motivating adaptive expert fusion. However, existing fusion methods often adapt model weights within predefined workflows, limiting autonomous control over the fusion process. To address this limitation, we introduce WindSage, an agentic framework that leverages multiple forecasting models as tool experts and formulates their fusion as a sequential decision-making task. WindSage adopts a two-stage learning approach grounded in numerical forecast supervision, without external teacher-generated decision demonstrations. The first stage establishes foundational tool-use capabilities by teaching a large language model to assign hourly fusion weights from historical power, meteorological information, and expert forecasts. The second stage iteratively refines the policy using the agent's own execution outcomes, learning autonomous fusion decisions that integrate state awareness, historical memory retrieval, and candidate review. Experiments across six wind power stations show that WindSage achieves average MAE and RMSE reductions of 6.66% and 5.40% relative to the best single expert, and 5.79% and 4.88% relative to the best agentic baseline, respectively. WindSage also achieves lower inference latency and peak GPU memory usage than all evaluated agentic baselines.",
+    "authors": [
+      "Wuyang Zhang",
+      "Xiaoning Yu",
+      "Jiahui Huang",
+      "Qi Wang",
+      "Hongwei Zhao",
+      "Lei Liu",
+      "Bin Li"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.16954v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, context, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Accurate wind power forecasting under extreme weather is essential for reliable grid operation and informed dispatch decisions.\n\n进一步看，论文的核心做法或实验重点可以概括为：The relative accuracy of forecasting models varies across weather contexts and forecast hours, making it difficult for a single model to maintain consistently accurate forecasts and motivating adaptive expert fusion.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory retrieval"
+    ],
+    "one_liner": "Accurate wind power forecasting under extreme weather is essential for reliable grid operation and informed dispatch decisions.",
+    "published": "2026-12-10",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, context, retrieval\n- 检索关键词命中：memory retrieval\n- 来源分类信息：cs.AI",
+    "slug": "windsage-an-agentic-sequential-expert-fusion-framework-for-wind-power-forecastin",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.16954v2",
+    "tags": [
+      "agent",
+      "context",
+      "retrieval"
+    ],
+    "title": "WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather",
+    "updated": "2026-12-15",
+    "url": "http://arxiv.org/abs/2612.16954v2",
+    "venue": ""
+  },
+  {
+    "abstract": "Question answering over long-horizon dialogues is inherently challenging, as it demands tracking information accumulated across thousands of conversational turns. External memory architectures have emerged as the predominant approach to augmenting LLMs, yet they face critical limitations: compression-based memory discards retrieval-critical context, fixed single-turn access policies cannot adapt to question complexity, and sparse terminal rewards provide no per-step feedback to distinguish productive retrieval actions from redundant ones. We observe that the fundamental abstraction for long-horizon memory utilization is not a fixed retrieval workflow driven by LLMs, but an adaptive exploration process in which an autonomous agent iteratively queries memory and decides when gathered evidence is sufficient. We propose MemForage, an end-to-end agent for long-horizon dialogue QA trained through reinforcement learning to learn adaptive multi-turn foraging strategies over structured memory. MemForage couples a hierarchical episodic memory that preserves conversations without destructive compression, a multi-turn adaptive foraging agent whose search depth adjusts to question complexity, and a reward shaping mechanism comprising an abstention penalty, a redundancy penalty, and a consolidation bonus that provides fine-grained credit assignment. Our 7B-parameter MemForage achieves state-of-the-art performance on the LoCoMo benchmark, improving 4.84 F1 and 2.76 accuracy points over the strongest baseline, with the learned strategies transferring zero-shot to LongMemEval. Our work establishes a new paradigm for adaptive memory utilization in long-horizon dialogues.",
+    "authors": [
+      "Naen Xu",
+      "Wanqing Cui",
+      "Yibo Hu",
+      "Shixin Hong",
+      "Hengyu An",
+      "Meiguang Jin",
+      "Junfeng Ma",
+      "Chunyi Zhou",
+      "Yuyuan Li",
+      "Tianyu Du"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "id": "2612.23512v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, compression, context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Question answering over long-horizon dialogues is inherently challenging, as it demands tracking information accumulated across thousands of conversational turns.\n\n进一步看，论文的核心做法或实验重点可以概括为：External memory architectures have emerged as the predominant approach to augmenting LLMs, yet they face critical limitations: compression-based memory discards retrieval-critical context, fixed single-turn access...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "episodic memory"
+    ],
+    "one_liner": "Question answering over long-horizon dialogues is inherently challenging, as it demands tracking information accumulated across thousands of conversational turns.",
+    "published": "2026-12-15",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, compression, context, conversation, episodic\n- 检索关键词命中：episodic memory\n- 来源分类信息：cs.CL, cs.AI",
+    "slug": "memforage-learning-to-forage-in-structured-memory-via-reinforcement-learning",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.23512v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "compression",
+      "context",
+      "conversation",
+      "episodic",
+      "retrieval"
+    ],
+    "title": "MemForage: Learning to Forage in Structured Memory via Reinforcement Learning",
+    "updated": "2026-12-15",
+    "url": "http://arxiv.org/abs/2612.23512v1",
+    "venue": ""
+  },
+  {
+    "abstract": "A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition of one message occurrence and an audit of its store against the host's transcript. We give both for LCM-X, our Lossless Context Management (LCM) plugin for Hermes Agent, through v0.30.4. We state the retention half of losslessness as an occurrence contract: each occurrence in the host's transcript is stored, a replay creates none, and doubt favours a marked copy; some cases stay open. Against a stub host, its cases reproduced one known shipped loss: a changed reply without timestamp or message id was not stored. In twelve chats on a real gateway, every final-transcript row had a stored match, but retries, undos and outside deliveries often left visible second copies. A storage audit of v0.30.4 and v0.30.3 printed FAIL on 3 and 2 pairs of rows; a later hand check explained all five, and a log check found a distinct stored match for each of the 932 prompts sent per version in 938 calls. LCM-X's leaderboard rows cannot stand in for that audit: these v0.28.0-era rows ran no compaction and no host ingest path, and test full-text plus vector retrieval over raw messages and a 1,200-character prefix of each session, not LCM. Among reproduced scores, they placed second of 13 on LongMemEval (used in development), led OmniMemEval BEAM by 1.08 and 3.57 points whose uncertainty these data cannot estimate, and placed fifth to eighth on three others; with platform-side answering and scoring and a disclosed local embedder, they placed fourth of 20 and 65th of 89 on two AML Cycle 2 boards. Such scores need care: a text matcher found none of one PersonaMem-v2 category's 509 dev gold turns in the delivered context, and only one is verbatim in the ingested 32k histories.",
+    "authors": [
+      "Andrew Ryan"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.IR"
+    ],
+    "id": "2612.25039v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, context, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it.\n\n进一步看，论文的核心做法或实验重点可以概括为：How can such a plugin show that it loses no message and stores no silent copy?\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory"
+    ],
+    "one_liner": "A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it.",
+    "published": "2026-12-15",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, context, retrieval\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.CL, cs.AI, cs.IR",
+    "slug": "lossless-is-not-a-benchmark-score-an-occurrence-contract-and-storage-audit-for-a",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.25039v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "context",
+      "retrieval"
+    ],
+    "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
+    "updated": "2026-12-15",
+    "url": "http://arxiv.org/abs/2612.25039v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Delta N-gram (arXiv:2610.31125) showed that a language model can write new facts into a sparse N-gram table with forward passes alone while keeping backbone weights frozen; the challenge is reading a fact back without repeating its write-time phrasing. We close the loop by using autoregressive generation as the memory address. In Looped Delta N-gram, a frozen backbone encodes evidence in 128-token blocks and writes bounded vectors into normalized 1-3-gram rows under a frequency-scaled radial cap and a differentiable frequency-priced quadratic program with budget B. At question time, with no evidence in context, a recite-then-answer readout restates supporting facts; each generated token forms the next 1-3-gram address before decoder layer 2, pulling stored continuations into the residual stream. We formalize the discounted least-squares write family, the budget's cross-row competition Jacobian, Bucket-Delta as bucket-local linear delta-attention, and a frozen expert-code fallback via binary cosine equivalence and a bivariate-normal surrogate. On frozen Qwen3-8B across 3,095 unseen questions, Mean-Slot answers 499/1,307 memory questions vs. 21 closed-book and 916 full-context (53.4% of full-context memory gain), outperforming direct readout by 17.5 pp and full context on two-hop bAbI QA2 (66.7% vs. 40.0%), with unwritten-text drift within check lines overall (0.0037 nats/token, 2.16% flips). Frozen-checkpoint diagnostics reveal a single-write vs. 16-round overwrite trade-off (Bucket-Delta 95.8% vs. Mean-Slot 25.0%) and isolate the three-condition failure boundary on natural text (HotpotQA, LoCoMo, 35,000-write chain). On Qwen3.8-Flash-Next's native table, the loop lifts memory answers from 38 closed-book to 135/1,307 (9.1% of the 1,065 net full-context gain from 38 to 1,103), with weaker 2%-step writes, above-line drift (0.0211 / 5.89%), and replicated HotpotQA derailment (38 -> 29/97).",
+    "authors": [
+      "Hao Wu"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "id": "2612.24932v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Delta N-gram (arXiv:2610.31125) showed that a language model can write new facts into a sparse N-gram table with forward passes alone while keeping backbone weights frozen; the challenge is reading a fact back without...\n\n进一步看，论文的核心做法或实验重点可以概括为：We close the loop by using autoregressive generation as the memory address.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "context memory"
+    ],
+    "one_liner": "Delta N-gram (arXiv:2610.31125) showed that a language model can write new facts into a sparse N-gram table with forward passes alone while keeping backbone weights frozen; the...",
+    "published": "2026-12-15",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：context\n- 检索关键词命中：context memory\n- 来源分类信息：cs.LG, cs.CL",
+    "slug": "looped-delta-n-gram-recitation-as-the-address-of-a-forward-written-n-gram-memory",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.24932v1",
+    "tags": [
+      "context"
+    ],
+    "title": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory",
+    "updated": "2026-12-15",
+    "url": "http://arxiv.org/abs/2612.24932v1",
+    "venue": ""
+  },
+  {
+    "abstract": "We examine the influence of context on sentence relatedness judgment by manipulating two conditions (modality X relevance). We find that context raises sentence relatedness judgment by humans overall. Textual contexts raise relatedness judgments more than visual contexts, supporting a multi-channel model of working memory, described in the literature. Relevant contexts raise relatedness judgments for all sorts of sentence pairs, while irrelevant contexts only raise them for related pairs, supporting a discourse coherence effect, as identified in prior work. We find that proprietary models behave quite similarly to humans when integrating previous contexts, while open-source models do not, with irrelevant textual contexts being the strongest confusion case for them.",
+    "authors": [
+      "Hyewon Jang",
+      "Nikolai Ilinykh",
+      "Shalom Lappin",
+      "Sharid Loáiciga",
+      "Jey Han Lau"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "id": "2612.23666v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：We examine the influence of context on sentence relatedness judgment by manipulating two conditions (modality X relevance).\n\n进一步看，论文的核心做法或实验重点可以概括为：We find that context raises sentence relatedness judgment by humans overall.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "working memory"
+    ],
+    "one_liner": "We examine the influence of context on sentence relatedness judgment by manipulating two conditions (modality X relevance).",
+    "published": "2026-12-15",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：context\n- 检索关键词命中：working memory\n- 来源分类信息：cs.CL",
+    "slug": "how-context-shapes-linguistic-judgment-by-humans-and-models",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.23666v1",
+    "tags": [
+      "context"
+    ],
+    "title": "How Context Shapes Linguistic Judgment by Humans and Models",
+    "updated": "2026-12-15",
+    "url": "http://arxiv.org/abs/2612.23666v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Personalization is crucial to the agentic commerce experience, and is in turn dependent on consumer memory. Most benchmarks for memory in this space evaluate an agent downstream of memory, confounding memory quality with agent behavior and harness. We present PantryBenchGen, a pipeline that generates consumer memory benchmarks at scale from order histories, and we run it on the public Delivery Hero Recommendation Dataset (DHRD). Each question is drafted by an LLM constrained by up to five semantic axes (memory type, lookup type, verb, noun, situation). LLM judges then evaluate the question-answer pair against evidence in the consumer's order history. Questions deemed unsupported then become abstention questions to test for hallucination. A deterministic parser check with Stanza, an open-source NLP tool, confirms that each question matches the intent of its fixed semantic axes. Our pipeline makes question diversity measurable as variety (Vendi count over embeddings), coverage (over category pairs within semantic axes), and complexity (lookup type, and number and selection of constrained semantic axes). We find that without constraints from semantic axes, we observe diversity collapse in question-drafting which replicates in both a private cohort and DHRD. On the Stockholm cohort, a Vendi count over sentence embeddings finds 7.6 distinct questions per 40 exported free draws, against 12.2 to 14.8 for constrained questions. Our variety and coverage findings replicate across three LLM families (Claude Opus 5, GPT-5.6, and Gemini 3.5 Flash) and all three cities in DHRD. We release PantryBenchGen for teams to generate benchmarks from their own data, with the DHRD run and its Mem0 and Letta artifacts as a reference.",
+    "authors": [
+      "Mario Michael Krell",
+      "Ellen Ma",
+      "Sebastian Zuba",
+      "Marcus Yearwood"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.CL",
+      "cs.IR"
+    ],
+    "id": "2612.04967v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Personalization is crucial to the agentic commerce experience, and is in turn dependent on consumer memory.\n\n进一步看，论文的核心做法或实验重点可以概括为：Most benchmarks for memory in this space evaluate an agent downstream of memory, confounding memory quality with agent behavior and harness.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory benchmark",
+      "memory benchmarks"
+    ],
+    "one_liner": "Personalization is crucial to the agentic commerce experience, and is in turn dependent on consumer memory.",
+    "published": "2026-12-03",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark\n- 检索关键词命中：memory benchmark, memory benchmarks\n- 来源分类信息：cs.LG, cs.CL, cs.IR",
+    "slug": "diversity-is-measured-not-assumed-generating-memory-evaluations-from-real-order-",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.04967v2",
+    "tags": [
+      "agent",
+      "benchmark"
+    ],
+    "title": "Diversity Is Measured, Not Assumed: Generating Memory Evaluations from Real Order Histories",
+    "updated": "2026-12-15",
+    "url": "http://arxiv.org/abs/2612.04967v2",
+    "venue": ""
+  },
+  {
+    "abstract": "Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction. However, existing agent memories rely on an implicit assumption that every conflict among remembered facts has a single winner: they let the model pick one version, overwrite older entries with newer ones, or resolve conflicts at read time into one value. We show that this assumption breaks whenever the evidence only partially orders the versions (a fact recorded late, an unverified report, an undated statement) or when a fact depends on another that has since changed; the memory then returns a confident but unsupported answer. To address this issue, we propose CertMem, a memory that answers with certain answers, a notion from the theory of inconsistent databases. Specifically, CertMem stores what an LLM extracts from each session as versions under key constraints, dependency rules and deletions, orders them by a partial priority derived from source and valid time, and returns a value only if it holds in every preferred repair of the memory; otherwise it reports that the answer is not determined and why. Certain answers over this memory are sound, independent of the order in which facts are written, and computable in polynomial time for rooted path queries. Extensive experiments on three benchmarks, two agent harnesses and three LLM backbones show that CertMem cuts wrong answers by a wide margin under dependency changes, deletions and partially ordered evidence, matches the strongest baselines on standard conflicts, and reads several times fewer tokens per question than full-context reading. Code and data are available at https://github.com/EonHao/CertMem.",
+    "authors": [
+      "Enhao Huang",
+      "Kaichun Hu",
+      "Yiming Li",
+      "Mengze Hong",
+      "Di Jiang",
+      "Wangze Ni",
+      "Zhan Qin",
+      "Kui Ren"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.DB"
+    ],
+    "id": "2612.24625v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, context, long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction.\n\n进一步看，论文的核心做法或实验重点可以概括为：However, existing agent memories rely on an implicit assumption that every conflict among remembered facts has a single winner: they let the model pick one version, overwrite older entries with newer ones, or resolve...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory",
+      "long-term memory"
+    ],
+    "one_liner": "Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction.",
+    "published": "2026-12-15",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, context, long-term\n- 检索关键词命中：agent memory, long-term memory\n- 来源分类信息：cs.AI, cs.DB",
+    "slug": "certmem-towards-reliable-long-term-memory-for-llm-agents-via-certain-answers",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.24625v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "context",
+      "long-term"
+    ],
+    "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+    "updated": "2026-12-15",
+    "url": "http://arxiv.org/abs/2612.24625v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Self-improvement enables general-purpose agents to accumulate capabilities and adapt to new tasks. Yet task-specific learning can overfit feedback and interfere with prior knowledge, limiting memory generalization. To address this problem, we design BoRSI (Brain-oriented Recursive Self-Improvement), a cognitive agent motivated by complementary learning systems and sleep-related memory consolidation. Rapid hippocampal encoding and integration into cortical knowledge motivate preserving individual evidence while consolidating shared relations. BoRSI organizes this process through episodic, long-term, and working memory. Within long-term memory, Abstraction links diagnosed episodes into generalizable experience anchors with explicit roles, relations, and applicability boundaries. Reverse Grounding binds these roles to current entities and reconstructs task-specific Chain-of-Thought Action. Independent verification updates the evidence supporting or restricting subsequent reuse. This architecture couples experience consolidation with action reconstruction throughout self-improvement. BoRSI achieves leading performance across three standard benchmarks and one long-horizon software-engineering benchmark, resolving 83.93% of held-out DeepSWE tasks and completing 94.64% of AppWorld computer-use tasks. The results support experience reuse through this brain-inspired organization of agent memory.",
+    "authors": [
+      "Yanjing Yang",
+      "Lyuye Zhang",
+      "Shi Yan",
+      "Wenbo Guo",
+      "Bohan Liu",
+      "Chenxing Zhong",
+      "Yang Liu",
+      "He Zhang"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.24958v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, episodic, long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Self-improvement enables general-purpose agents to accumulate capabilities and adapt to new tasks.\n\n进一步看，论文的核心做法或实验重点可以概括为：Yet task-specific learning can overfit feedback and interfere with prior knowledge, limiting memory generalization.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory",
+      "long-term memory",
+      "working memory"
+    ],
+    "one_liner": "Self-improvement enables general-purpose agents to accumulate capabilities and adapt to new tasks.",
+    "published": "2026-12-15",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, episodic, long-term\n- 检索关键词命中：agent memory, long-term memory, working memory\n- 来源分类信息：cs.AI",
+    "slug": "borsi-brain-oriented-recursive-self-improvement-for-agents",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.24958v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "episodic",
+      "long-term"
+    ],
+    "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
+    "updated": "2026-12-15",
+    "url": "http://arxiv.org/abs/2612.24958v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these decisions jointly is challenging: intervention placement determines what can be observed and executed, signals and policies must be designed together, and local modifications interact through downstream trajectories. We introduce AnchorOpt, a structured runtime optimization framework that decomposes this coupled runtime-control problem into tractable local decisions within a fixed agent loop. First, backward localization identifies consequential decisions from residual failures, while runtime boundaries constrain observable signals and feasible interventions. Second, the optimizer searches for local policies under available signals and expands the signal representation when search stalls. Third, accepted controllers are installed sequentially, with residuals re-mined and candidates evaluated against the evolving incumbent by their downstream task value. The resulting controllers have explicit runtime activation and execution semantics. Experiments on BFCL Agent Memory and AppWorld demonstrate improvements across multiple host models and environments. We further show that local runtime optimization can complement global prompt optimization, yielding additional gains when composed with GEPA. Finally, we evaluate optimization and deployment costs, cross-host transfer, repeated-execution reliability, and constraint-mitigation trade-offs.",
+    "authors": [
+      "Wei Sun",
+      "Tenzin Gyaltsen",
+      "Ruofeng Liu",
+      "Linh Tran"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "id": "2612.25069v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery.\n\n进一步看，论文的核心做法或实验重点可以概括为：Optimizing these decisions jointly is challenging: intervention placement determines what can be observed and executed, signals and policies must be designed together, and local modifications interact through...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory"
+    ],
+    "one_liner": "Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery.",
+    "published": "2026-12-15",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.AI, cs.CL, cs.LG",
+    "slug": "anchoropt-structured-runtime-optimization-in-agent-harnesses",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.25069v1",
+    "tags": [
+      "agent"
+    ],
+    "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+    "updated": "2026-12-15",
+    "url": "http://arxiv.org/abs/2612.25069v1",
+    "venue": ""
+  },
+  {
+    "abstract": "When an animal makes an error in a working-memory task, it may have lost the item or applied the wrong rule, and behavior alone cannot tell these apart. Neural recordings could, but a variable that is decodable from an area need not be used there. We studied where a context-dependent rule is carried in recurrent networks built from two modules: an item module (I) that receives the items and a task module (T) that receives the context and the cue. Vanilla RNNs, GRUs and LSTMs were trained to apply one of three operations to a stored permutation, with the operation set jointly by context and cue in a Latin square. State swaps between trials that differ only in context located the rule. The context was decodable from I in vanilla RNNs in which swapping the state of I rarely changed the answer. Which module carried the rule depended on how width was divided between the modules, and differed between the moment before the cue and the moment before the answer. The size of the context x cue interaction in the signal sent from T to I recovered the swap result without a swap in all 68 LSTMs that the swaps had typed. Networks of this kind were consistent with the direction of errors made by two macaques.",
+    "authors": [
+      "Xuanyu Yang"
+    ],
+    "categories": [
+      "q-bio.NC",
+      "cs.LG",
+      "cs.NE"
+    ],
+    "id": "2612.08577v3",
+    "intro": "这篇论文被纳入仓库，是因为它和 `context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：When an animal makes an error in a working-memory task, it may have lost the item or applied the wrong rule, and behavior alone cannot tell these apart.\n\n进一步看，论文的核心做法或实验重点可以概括为：Neural recordings could, but a variable that is decodable from an area need not be used there.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "working memory"
+    ],
+    "one_liner": "When an animal makes an error in a working-memory task, it may have lost the item or applied the wrong rule, and behavior alone cannot tell these apart.",
+    "published": "2026-12-05",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：context\n- 检索关键词命中：working memory\n- 来源分类信息：q-bio.NC, cs.LG, cs.NE",
+    "slug": "where-does-the-rule-live-width-allocation-and-trial-stage-shape-the-division-of-",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.08577v3",
+    "tags": [
+      "context"
+    ],
+    "title": "Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory",
+    "updated": "2026-12-14",
+    "url": "http://arxiv.org/abs/2612.08577v3",
+    "venue": ""
+  },
+  {
     "abstract": "Long-term memory is now standard for LLM agents, but current systems cannot reliably erase requested facts. Deleting records that explicitly state a target fact fails because memory stores redundant, inferentially connected information: removed values can still be deduced from leftover related memories. We frame forgetting a fact as cutting every derivation route that reconstructs it, so the smallest deletion cutting them all is a minimum hitting set over those routes. We introduce Uproot, a black-box forgetting framework that discovers hidden inference pathways without pre-defined dependency schemas: it masks memory subsets, uses an adversarial LLM to test fact recoverability, isolates minimal derivation routes, deletes the smallest set blocking all routes, and re-probes until the tested adversary can no longer recover the target, flagging the requests it cannot resolve. We build a benchmark labelling every fact with all its derivation routes and optimal deletion set, evaluate Uproot on a retrieval-faithful vector-store simulation, replicate it on a live agent archival server, and audit native deletion on two knowledge-graph backends. First, the tradeoff between deletion completeness and minimal collateral damage is an artefact of using retrieval relevance as a proxy for logical entailment: greedy deletion by retrieval rank achieves comparable erasure rates but destroys a protected record on nearly one request in four, while Uproot matches completeness and destroys only one protected record. Second, native deletion on the two graph backends we tested left the data in graph storage, so retrieval audits falsely report success while target facts remain accessible via raw database queries. We conclude that redundant inferential links, not retrieval limits, break standard memory deletion, and that erasure should be validated by reconstructability testing rather than retrieval audits.",
     "authors": [
       "Muhammad Salman Al Farisi",
