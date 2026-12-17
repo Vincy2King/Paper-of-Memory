@@ -39,25 +39,32 @@ python3 scripts/update_papers.py --build-only
 
 ## Repository Snapshot
 
-- Total tracked papers: **1915**
+- Total tracked papers: **1922**
 - Last generated: **2026-12-17**
 
 ## Papers by Source
 
 - ACL Anthology: **24**
-- arXiv: **1745**
+- arXiv: **1752**
 - OpenReview: **146**
 
 ## Latest Papers
 
 | Date | Source | Paper | Tags |
 | --- | --- | --- | --- |
+| 2026-12-16 | arXiv | [The Duty to Remember Memory: the DORY Unified SKOS Thesaurus of Memory Definitions](content/papers/the-duty-to-remember-memory-the-dory-unified-skos-thesaurus-of-memory-definition.md) | agent |
+| 2026-12-16 | arXiv | [My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory](content/papers/my-mom-is-not-your-mom-measuring-false-merges-of-context-dependent-reference-in-.md) | agent, benchmark, context |
+| 2026-12-16 | arXiv | [LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation](content/papers/lifearcbench-benchmarking-personal-agents-on-long-horizon-everyday-life-delegati.md) | agent, benchmark, context |
+| 2026-12-16 | arXiv | [Dual-Stream Agentic Memory Construction and Evaluation for Long-Term Persona-Driven Conversational Systems](content/papers/dual-stream-agentic-memory-construction-and-evaluation-for-long-term-persona-dri.md) | agent, compression, context |
+| 2026-12-16 | arXiv | [A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems](content/papers/a-deconfounded-memory-mechanism-for-machine-learning-engineer-agent-systems.md) | agent, retrieval |
 | 2026-12-15 | arXiv | [WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather](content/papers/windsage-an-agentic-sequential-expert-fusion-framework-for-wind-power-forecastin.md) | agent, context, retrieval |
 | 2026-12-15 | arXiv | [MemForage: Learning to Forage in Structured Memory via Reinforcement Learning](content/papers/memforage-learning-to-forage-in-structured-memory-via-reinforcement-learning.md) | agent, benchmark, compression |
 | 2026-12-15 | arXiv | [Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory](content/papers/lossless-is-not-a-benchmark-score-an-occurrence-contract-and-storage-audit-for-a.md) | agent, benchmark, context |
 | 2026-12-15 | arXiv | [Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory](content/papers/looped-delta-n-gram-recitation-as-the-address-of-a-forward-written-n-gram-memory.md) | context |
 | 2026-12-15 | arXiv | [How Context Shapes Linguistic Judgment by Humans and Models](content/papers/how-context-shapes-linguistic-judgment-by-humans-and-models.md) | context |
+| 2026-12-15 | arXiv | [Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](content/papers/frames-the-prompt-cache-as-a-third-category-of-agent-context-beside-memory-and-s.md) | agent, context |
 | 2026-12-15 | arXiv | [Diversity Is Measured, Not Assumed: Generating Memory Evaluations from Real Order Histories](content/papers/diversity-is-measured-not-assumed-generating-memory-evaluations-from-real-order-.md) | agent, benchmark |
+| 2026-12-15 | arXiv | [Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents](content/papers/control-what-enters-unlearn-what-persists-mute-for-memory-augmented-llm-agents.md) | agent, context |
 | 2026-12-15 | arXiv | [CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers](content/papers/certmem-towards-reliable-long-term-memory-for-llm-agents-via-certain-answers.md) | agent, benchmark, context |
 | 2026-12-15 | arXiv | [BoRSI: Brain-Oriented Recursive Self-Improvement for Agents](content/papers/borsi-brain-oriented-recursive-self-improvement-for-agents.md) | agent, benchmark, episodic |
 | 2026-12-15 | arXiv | [AnchorOpt: Structured Runtime Optimization in Agent Harnesses](content/papers/anchoropt-structured-runtime-optimization-in-agent-harnesses.md) | agent |
@@ -65,13 +72,6 @@ python3 scripts/update_papers.py --build-only
 | 2026-12-14 | arXiv | [Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory](content/papers/uproot-black-box-discovery-of-re-derivation-routes-for-fact-forgetting-in-llm-ag.md) | agent, benchmark, long-term |
 | 2026-12-14 | arXiv | [Reservoir computing plays Super Mario World: a frozen echo state network trained by imitating a save-state planner](content/papers/reservoir-computing-plays-super-mario-world-a-frozen-echo-state-network-trained-.md) | agent |
 | 2026-12-14 | arXiv | [LangState: Evaluating What Multilingual Agent Memory Keeps After a Correction](content/papers/langstate-evaluating-what-multilingual-agent-memory-keeps-after-a-correction.md) | agent, retrieval |
-| 2026-12-14 | arXiv | [Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory](content/papers/build-on-recall-query-reusable-just-in-time-construction-for-on-device-agent-mem.md) | agent, benchmark, context |
-| 2026-12-14 | arXiv | [Buffer of Program: Reusing Executable Examples for LLM Reasoning](content/papers/buffer-of-program-reusing-executable-examples-for-llm-reasoning.md) | benchmark |
-| 2026-12-13 | arXiv | [WorkMem: Evolving Workspace Memory for Long-Horizon Agents](content/papers/workmem-evolving-workspace-memory-for-long-horizon-agents.md) | agent, benchmark, context |
-| 2026-12-13 | arXiv | [SSGM: A Framework and Evaluation Protocol for Governed Memory in Agentic AI Systems](content/papers/ssgm-a-framework-and-evaluation-protocol-for-governed-memory-in-agentic-ai-syste.md) | agent, retrieval |
-| 2026-12-13 | arXiv | [MemoFlow: Memory-Anchored Flow Matching for Coupled Trajectory Imputation and Forecasting](content/papers/memoflow-memory-anchored-flow-matching-for-coupled-trajectory-imputation-and-for.md) | agent, context, retrieval |
-| 2026-12-12 | arXiv | [Let the Request Read the Memory: Affordable Joint Computation for Implicit Memory Retrieval](content/papers/let-the-request-read-the-memory-affordable-joint-computation-for-implicit-memory.md) | benchmark, conversation, retrieval |
-| 2026-12-12 | arXiv | [Keep in mind: Can LLMs imagine object relations without speaking?](content/papers/keep-in-mind-can-llms-imagine-object-relations-without-speaking.md) | context |
 
 ## Suggested GitHub Setup
 

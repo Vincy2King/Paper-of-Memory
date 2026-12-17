@@ -1,5 +1,194 @@
 [
   {
+    "abstract": "Memory systems have been studied across multiple domains. Psychology and cognitive neurosciences studied human memory, knowledge management surveyed and designed corporate memories for decades, and artificial intelligence research developed many types of memories including the latest agentic memory architectures. As a result, the term ''memory'' and its derivatives are now used across many domains with different, sometimes incompatible meanings, which produces confusion and misalignment in the claims, methods and results. Recent memory frameworks for AI agents either draw definitions from other fields, or provide their own interpretation of what memory is, making it difficult to compare proposals. This motivates our work on a unified thesaurus of the different forms of memory. In this paper, we bootstrap a SKOS thesaurus unifying definitions of the human, corporate and agentic memories grounded in a literature review. Such a thesaurus aims to serve as a reliable and reusable design tool to facilitate scientific communication and memory characterization of current and future memory systems.",
+    "authors": [
+      "Krysto Dagues de la Hellerie",
+      "Mokhtar Boumedyen Billami",
+      "Catherine Faron",
+      "Fabien Gandon",
+      "Pierre Monnin"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.26458v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Memory systems have been studied across multiple domains.\n\n进一步看，论文的核心做法或实验重点可以概括为：Psychology and cognitive neurosciences studied human memory, knowledge management surveyed and designed corporate memories for decades, and artificial intelligence research developed many types of memories including...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory"
+    ],
+    "one_liner": "Memory systems have been studied across multiple domains.",
+    "published": "2026-12-16",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.AI",
+    "slug": "the-duty-to-remember-memory-the-dory-unified-skos-thesaurus-of-memory-definition",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.26458v1",
+    "tags": [
+      "agent"
+    ],
+    "title": "The Duty to Remember Memory: the DORY Unified SKOS Thesaurus of Memory Definitions",
+    "updated": "2026-12-16",
+    "url": "http://arxiv.org/abs/2612.26458v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Memory systems for assistants extract facts about people from conversations, and many of the words that pick out those people take their referent from the speaker: \"my mom is a nurse\", said by two people, is two facts about two women. We ask whether memory systems keep such referents apart. In 50,793 annotated person mentions from a television corpus, 63.6% are first or second person, and grouping \"my\" plus a relational noun by the phrase alone puts the same person in only 14.5% of grouped pairs. We then build a preregistered benchmark of 120 paired two-speaker histories in which each speaker's same-relation referent gets two attributes, once in speaker-relative wording (\"my brother\") and once in an explicit twin (\"Kira's brother\"). We run three open-source memory systems under one shared-transcript protocol and one fixed reader, read what each system stores, and score the answers. All three systems store more merged or misfiled facts under the relative wording. Graphiti does so in 39 of 120 relative histories against 3 of 120 explicit (+30.0 points, 95% interval +21.7 to +39.2), 33 against 3 counting merges alone, and answers with the other person's value in 24 against 2; Cognee's write-error difference is +13.3 points and Mem0's +6.7. A post hoc check that removes one known false-positive pattern of our store reader leaves Graphiti at 29 against 0. The reader alone, given the whole history, also gives the other person's value (8 against 0). The explicit twin adds names as well as removing the possessive, so the effect belongs to the whole wording change. We release the generator, the frozen sets, the scorers, every model output the tables are computed from, and a ledger of every paid call.",
+    "authors": [
+      "Ali Rahbar"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "id": "2612.25673v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, context, conversation` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Memory systems for assistants extract facts about people from conversations, and many of the words that pick out those people take their referent from the speaker: \"my mom is a nurse\", said by two people, is two facts...\n\n进一步看，论文的核心做法或实验重点可以概括为：We ask whether memory systems keep such referents apart.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory"
+    ],
+    "one_liner": "Memory systems for assistants extract facts about people from conversations, and many of the words that pick out those people take their referent from the speaker: \"my mom is a...",
+    "published": "2026-12-16",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, context, conversation\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.CL, cs.AI",
+    "slug": "my-mom-is-not-your-mom-measuring-false-merges-of-context-dependent-reference-in-",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.25673v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "context",
+      "conversation"
+    ],
+    "title": "My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory",
+    "updated": "2026-12-16",
+    "url": "http://arxiv.org/abs/2612.25673v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Large language models are becoming personal agents that run everyday errands for one user over months. Such delegation requires inferring the unstated premises of a terse request from bills, messages, and conversations that span months; respecting the permission boundary of each channel; and deciding when to intervene proactively. We present LifeArcBench, a benchmark for personal agents in the Chinese everyday-services ecosystem. Agents act in an environment with transactional service ledgers, seven read-only connectors, and household long-term memory. Ten fictional personas in eight cities yield 600 consecutive episodes over 825 days, while each persona's searchable history grows from 9.2K to 166.8K tokens. Scoring is two-stage: deterministic code checks hard constraints, and a fine-tuned 4B option-judge scores the remaining semantics (86.33% accuracy, $κ=0.647$ on 300 doubly annotated trajectories). Across 12 models (7,200 trajectories) the best success rate is 78.00%. On 60 unprompted long-range episodes, a stronger BM25+dense retriever adds 11.7-15.0 points on two models, placing all past assistant conversations ($\\le$60K tokens) in context lifts them to 56.7-75.0%, and handing over the 1-2 source records raises four representative models from 13.3-35.0% to 61.7-86.7%: the main bottleneck is proactive cross-domain query planning, followed by multi-constraint accounting. Models also diverge on pre-authorized direct handling, completing writes after consent, and proactive reminder timing.",
+    "authors": [
+      "Ruichao Mao",
+      "Teng Guo",
+      "Zhihao Liao",
+      "Hanxiu Chen",
+      "Zhou Fang",
+      "Hao Wang",
+      "Binghui Dong",
+      "Kui Liu",
+      "Zhubin Gu",
+      "Xingmin Zhu"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "id": "2612.26010v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, context, conversation` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Large language models are becoming personal agents that run everyday errands for one user over months.\n\n进一步看，论文的核心做法或实验重点可以概括为：Such delegation requires inferring the unstated premises of a terse request from bills, messages, and conversations that span months; respecting the permission boundary of each channel; and deciding when to intervene...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "long-term memory"
+    ],
+    "one_liner": "Large language models are becoming personal agents that run everyday errands for one user over months.",
+    "published": "2026-12-16",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, context, conversation, long-term\n- 检索关键词命中：long-term memory\n- 来源分类信息：cs.AI, cs.CL",
+    "slug": "lifearcbench-benchmarking-personal-agents-on-long-horizon-everyday-life-delegati",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.26010v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "context",
+      "conversation",
+      "long-term"
+    ],
+    "title": "LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation",
+    "updated": "2026-12-16",
+    "url": "http://arxiv.org/abs/2612.26010v1",
+    "venue": ""
+  },
+  {
+    "abstract": "In long-term persona-driven dialogue, interaction histories often exceed the context window of large language models. External agentic memory frameworks are therefore used to retain past information. Existing frameworks predominantly store objective facts while deferring persona-specific interpretation to response generation, during which role cues are easily diluted across long retrieved contexts. This article contributes a dialogue dataset, a dual-stream memory framework, and systematic evaluation. First, RoleMemo is constructed across 2,052 personas in 23 domains and histories up to 256k tokens, with separate training and evaluation splits over four reasoning tasks and separate retrieval metrics for objective facts and persona-conditioned interpretations (termed insights). Second, a dual-stream framework, DualMem, is proposed to derive persona-conditioned insights during memory construction. It builds linked factual and insight streams inside a unified memory bank, with a 4-billion-parameter constructor trained via supervised fine-tuning and reinforcement learning on RoleMemo. On the RoleMemo evaluation split, zero-shot baselines driven by 685-billion-parameter models capture factual details but rarely retain persona-conditioned insights. In contrast, DualMem outperforms all eight memory baselines in factual and insight retrieval as well as dialogue quality at lower estimated construction cost. Further analyses demonstrate 7.20x history compression and consistent gains across construction models, retrieval depths, and judges.",
+    "authors": [
+      "Rongsheng Zhang",
+      "Ruofan Hu",
+      "Weijie Chen",
+      "Jiji Tang",
+      "Shengyang Xu",
+      "Junnan Ren",
+      "Tangjie Lv",
+      "Tao Jin",
+      "Zhou Zhao"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.IR"
+    ],
+    "id": "2612.06745v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, compression, context, conversation` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：In long-term persona-driven dialogue, interaction histories often exceed the context window of large language models.\n\n进一步看，论文的核心做法或实验重点可以概括为：External agentic memory frameworks are therefore used to retain past information.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory"
+    ],
+    "one_liner": "In long-term persona-driven dialogue, interaction histories often exceed the context window of large language models.",
+    "published": "2026-12-04",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, compression, context, conversation, long-term, retrieval\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.CL, cs.IR",
+    "slug": "dual-stream-agentic-memory-construction-and-evaluation-for-long-term-persona-dri",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.06745v2",
+    "tags": [
+      "agent",
+      "compression",
+      "context",
+      "conversation",
+      "long-term",
+      "retrieval"
+    ],
+    "title": "Dual-Stream Agentic Memory Construction and Evaluation for Long-Term Persona-Driven Conversational Systems",
+    "updated": "2026-12-16",
+    "url": "http://arxiv.org/abs/2612.06745v2",
+    "venue": ""
+  },
+  {
+    "abstract": "The memory mechanisms of large language model (LLM)-based agents enable cross-episode self-improvement, expanding their ability to automate the end-to-end process of machine learning (ML) research and development (R&D). However, existing ML engineer agents typically promote or demote hypotheses in memory based on the final outcome of the episode in which they are tested. Such outcome-based memory updates are highly confounded: a negative outcome may result from factors unrelated to the hypothesis itself, causing valid hypotheses to be incorrectly demoted and permanently excluded from subsequent research. We refer to genuinely valid hypotheses that receive a confounded negative outcome in an R&D episode as false-negative hypotheses. In this paper, we propose DEC-MEM, a principled memory mechanism for deconfounding episode outcomes. When an R&D episode yields a negative outcome, DEC-MEM first counterfactually probes the episode to identify the causes of the outcome, collecting thorough evidence within a minimal computational budget. We then employ a write policy that stores each hypothesis together with the attributed causes of the outcome and supporting evidence to guide future R&D episodes. During memory retrieval in future episodes, we rank stored memory items using a novel metric that uncovers items associated with confounded negative outcomes, giving their hypotheses an opportunity to be re-examined rather than permanently discarded. In addition, we propose novel evaluation metrics to quantify how well a memory mechanism identifies false-negative hypotheses and re-examines them in later episodes. Extensive experiments across R&D streams show that DEC-MEM identifies false-negative hypotheses more effectively than state-of-the-art baselines and improves cumulative R&D performance by re-examining these hypotheses.",
+    "authors": [
+      "Yinhan He",
+      "Wendy Zheng",
+      "Zaiyi Zheng",
+      "Lifeng Wang",
+      "Renjie Song",
+      "Daqi Pei",
+      "Zexin Zhuang",
+      "Jin Zhu",
+      "Ziliu Li",
+      "Liang Wu",
+      "Santanu Kolay",
+      "Vivek Bitla",
+      "Zhen Chen",
+      "Sandeep Pandey",
+      "Luke Simon",
+      "Cassie Dong",
+      "Jundong Li"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "id": "2612.14007v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：The memory mechanisms of large language model (LLM)-based agents enable cross-episode self-improvement, expanding their ability to automate the end-to-end process of machine learning (ML) research and development (R&D).\n\n进一步看，论文的核心做法或实验重点可以概括为：However, existing ML engineer agents typically promote or demote hypotheses in memory based on the final outcome of the episode in which they are tested.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory retrieval"
+    ],
+    "one_liner": "The memory mechanisms of large language model (LLM)-based agents enable cross-episode self-improvement, expanding their ability to automate the end-to-end process of machine...",
+    "published": "2026-12-08",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, retrieval\n- 检索关键词命中：memory retrieval\n- 来源分类信息：cs.LG, cs.AI",
+    "slug": "a-deconfounded-memory-mechanism-for-machine-learning-engineer-agent-systems",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.14007v2",
+    "tags": [
+      "agent",
+      "retrieval"
+    ],
+    "title": "A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems",
+    "updated": "2026-12-16",
+    "url": "http://arxiv.org/abs/2612.14007v2",
+    "venue": ""
+  },
+  {
     "abstract": "Accurate wind power forecasting under extreme weather is essential for reliable grid operation and informed dispatch decisions. The relative accuracy of forecasting models varies across weather contexts and forecast hours, making it difficult for a single model to maintain consistently accurate forecasts and motivating adaptive expert fusion. However, existing fusion methods often adapt model weights within predefined workflows, limiting autonomous control over the fusion process. To address this limitation, we introduce WindSage, an agentic framework that leverages multiple forecasting models as tool experts and formulates their fusion as a sequential decision-making task. WindSage adopts a two-stage learning approach grounded in numerical forecast supervision, without external teacher-generated decision demonstrations. The first stage establishes foundational tool-use capabilities by teaching a large language model to assign hourly fusion weights from historical power, meteorological information, and expert forecasts. The second stage iteratively refines the policy using the agent's own execution outcomes, learning autonomous fusion decisions that integrate state awareness, historical memory retrieval, and candidate review. Experiments across six wind power stations show that WindSage achieves average MAE and RMSE reductions of 6.66% and 5.40% relative to the best single expert, and 5.79% and 4.88% relative to the best agentic baseline, respectively. WindSage also achieves lower inference latency and peak GPU memory usage than all evaluated agentic baselines.",
     "authors": [
       "Wuyang Zhang",
@@ -169,6 +358,35 @@
     "venue": ""
   },
   {
+    "abstract": "Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it works (Wang et al., 2023; Anthropic, 2025). Both decide what enters the prompt, but neither governs what the prompt costs. For long-running agents, input cost is dominated by the provider's prompt cache. Across 206,753 model calls and 14,022 sessions recorded in a single developer's production workspace on an agent harness for coding and productivity work between July and November 2026, 89.9% of prompt tokens were served from cache. Cache writes were only 9.3% of prompt tokens, yet they accounted for 54-68% of input spend. A hit-rate dashboard reports such an agent as healthy while most of its input budget goes to rewrites. We propose Frames as a third category of agent context. A Frame is a named, versioned, byte-stable prompt prefix paired with a sharing and lifetime policy, a per-call cost and reset ledger, and a replay evaluation that prices policy changes on recorded traffic before deployment. Like a skill, a Frame is a declarative file (FRAME.md) owned and versioned by the user.",
+    "authors": [
+      "Bing Dai",
+      "Junlin Liu"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.25352v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it works (Wang et al., 2023; Anthropic, 2025).\n\n进一步看，论文的核心做法或实验重点可以概括为：Both decide what enters the prompt, but neither governs what the prompt costs.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "context memory"
+    ],
+    "one_liner": "Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it works (Wang et al., 2023;...",
+    "published": "2026-12-15",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, context\n- 检索关键词命中：context memory\n- 来源分类信息：cs.AI",
+    "slug": "frames-the-prompt-cache-as-a-third-category-of-agent-context-beside-memory-and-s",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.25352v1",
+    "tags": [
+      "agent",
+      "context"
+    ],
+    "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+    "updated": "2026-12-15",
+    "url": "http://arxiv.org/abs/2612.25352v1",
+    "venue": ""
+  },
+  {
     "abstract": "Personalization is crucial to the agentic commerce experience, and is in turn dependent on consumer memory. Most benchmarks for memory in this space evaluate an agent downstream of memory, confounding memory quality with agent behavior and harness. We present PantryBenchGen, a pipeline that generates consumer memory benchmarks at scale from order histories, and we run it on the public Delivery Hero Recommendation Dataset (DHRD). Each question is drafted by an LLM constrained by up to five semantic axes (memory type, lookup type, verb, noun, situation). LLM judges then evaluate the question-answer pair against evidence in the consumer's order history. Questions deemed unsupported then become abstention questions to test for hallucination. A deterministic parser check with Stanza, an open-source NLP tool, confirms that each question matches the intent of its fixed semantic axes. Our pipeline makes question diversity measurable as variety (Vendi count over embeddings), coverage (over category pairs within semantic axes), and complexity (lookup type, and number and selection of constrained semantic axes). We find that without constraints from semantic axes, we observe diversity collapse in question-drafting which replicates in both a private cohort and DHRD. On the Stockholm cohort, a Vendi count over sentence embeddings finds 7.6 distinct questions per 40 exported free draws, against 12.2 to 14.8 for constrained questions. Our variety and coverage findings replicate across three LLM families (Claude Opus 5, GPT-5.6, and Gemini 3.5 Flash) and all three cities in DHRD. We release PantryBenchGen for teams to generate benchmarks from their own data, with the DHRD run and its Mem0 and Letta artifacts as a reference.",
     "authors": [
       "Mario Michael Krell",
@@ -200,6 +418,44 @@
     "title": "Diversity Is Measured, Not Assumed: Generating Memory Evaluations from Real Order Histories",
     "updated": "2026-12-15",
     "url": "http://arxiv.org/abs/2612.04967v2",
+    "venue": ""
+  },
+  {
+    "abstract": "Memory-augmented LLM agents may retain user-/institution-specific information via two distinct but compositionally coupled paths: adapted model parameters and external-memory records retrieved into the model context. Existing interventions typically control only one path: parameter-based unlearning leaves external memory unchanged, whereas disabling memory leaves parametric recall intact. We formalize the resulting gap between the intervention scope and deployed agent's leakage surface as \\textbf{Dual-Path Unlearning Mismatch}. Our evaluation reveals two failures: controlling either path alone leaves agent-level disclosure through the other, while aggressive parameter suppression reduces disclosure at the cost of retained utility. We introduce \\mute, which coordinates memory-path control and parameter-path alignment under a shared sanitized-prompt policy. Its memory controller uses query-role classification, provenance-aware reranking, and prompt admission to exclude target-linked records while preserving admissible retained evidence. Its parameter alignment operates on the same sanitized prompts and combines forget-abstention and retain-preservation objectives with conflict-aware optimization. Across two backbones and both QA and session memory on LongMemEval and AgentEHR, \\mute consistently improves the unlearning-utility trade-off. On Qwen3-8B-base with LongMemEval QA memory, it reduces disclosure on original and paraphrased forget queries to 6--7\\% while preserving approximately 97\\% retained accuracy.",
+    "authors": [
+      "Xiaoyu Xu",
+      "Minxin Du",
+      "Zi Liang",
+      "Yulin Jin",
+      "Shiming Wang",
+      "Zhicong Huang",
+      "Cheng Hong",
+      "Qingqing Ye",
+      "Haibo Hu"
+    ],
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ],
+    "id": "2612.25873v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Memory-augmented LLM agents may retain user-/institution-specific information via two distinct but compositionally coupled paths: adapted model parameters and external-memory records retrieved into the model context.\n\n进一步看，论文的核心做法或实验重点可以概括为：Existing interventions typically control only one path: parameter-based unlearning leaves external memory unchanged, whereas disabling memory leaves parametric recall intact.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory augmented",
+      "memory-augmented"
+    ],
+    "one_liner": "Memory-augmented LLM agents may retain user-/institution-specific information via two distinct but compositionally coupled paths: adapted model parameters and external-memory...",
+    "published": "2026-12-15",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, context\n- 检索关键词命中：memory augmented, memory-augmented\n- 来源分类信息：cs.CR, cs.AI",
+    "slug": "control-what-enters-unlearn-what-persists-mute-for-memory-augmented-llm-agents",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.25873v1",
+    "tags": [
+      "agent",
+      "context"
+    ],
+    "title": "Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents",
+    "updated": "2026-12-15",
+    "url": "http://arxiv.org/abs/2612.25873v1",
     "venue": ""
   },
   {
