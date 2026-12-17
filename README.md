@@ -40,7 +40,7 @@ python3 scripts/update_papers.py --build-only
 ## Repository Snapshot
 
 - Total tracked papers: **1915**
-- Last generated: **2026-12-16**
+- Last generated: **2026-12-17**
 
 ## Papers by Source
 
