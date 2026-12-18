@@ -39,19 +39,32 @@ python3 scripts/update_papers.py --build-only
 
 ## Repository Snapshot
 
-- Total tracked papers: **1922**
+- Total tracked papers: **1935**
 - Last generated: **2026-12-18**
 
 ## Papers by Source
 
 - ACL Anthology: **24**
-- arXiv: **1752**
+- arXiv: **1765**
 - OpenReview: **146**
 
 ## Latest Papers
 
 | Date | Source | Paper | Tags |
 | --- | --- | --- | --- |
+| 2026-12-17 | arXiv | [WeLA: Everything as Evidence for Local Personal Agents](content/papers/wela-everything-as-evidence-for-local-personal-agents.md) | agent, context, long-term |
+| 2026-12-17 | arXiv | [SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](content/papers/swiftwam-rolling-multi-horizon-latent-world-action-models-from-scratch-for-real-.md) | agent |
+| 2026-12-17 | arXiv | [Retrieval-Augmented Memory Is Not Enough: The Monotonic Retrieval Paradox in Long-Term Conversations](content/papers/retrieval-augmented-memory-is-not-enough-the-monotonic-retrieval-paradox-in-long.md) | benchmark, context, conversation |
+| 2026-12-17 | arXiv | [Quantifying Modality Contribution in Continuous User Memory](content/papers/quantifying-modality-contribution-in-continuous-user-memory.md) | agent, retrieval |
+| 2026-12-17 | arXiv | [Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech](content/papers/project-alicization-technical-report-building-alice-a-modular-full-duplex-ai-com.md) | agent, long-term |
+| 2026-12-17 | arXiv | [Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling](content/papers/omni-psybench-benchmarking-counseling-competence-of-text-and-speech-language-mod.md) | benchmark |
+| 2026-12-17 | arXiv | [MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management](content/papers/memdirector-instance-conditioned-policy-routing-for-adaptive-long-term-memory-ma.md) | agent, context, long-term |
+| 2026-12-17 | arXiv | [Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems](content/papers/losing-track-of-sources-measuring-and-preventing-revocation-errors-in-agent-memo.md) | agent, retrieval |
+| 2026-12-17 | arXiv | [How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory](content/papers/how-hybrid-language-models-use-attention-and-recurrent-state-for-in-context-memo.md) | context, retrieval |
+| 2026-12-17 | arXiv | [GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation](content/papers/gcfsim-learning-goal-conditioned-functional-similarity-for-mobile-gui-navigation.md) | agent, retrieval |
+| 2026-12-17 | arXiv | [FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration](content/papers/faithkv-diagnosing-and-mitigating-faithfulness-collapse-in-heterogeneous-kv-cach.md) | benchmark, long-term, retrieval |
+| 2026-12-16 | arXiv | [acumen: optimizing package-specific agentic skills](content/papers/acumen-optimizing-package-specific-agentic-skills.md) | agent, long-term |
+| 2026-12-16 | arXiv | [WorkMem: Evolving Workspace Memory for Long-Horizon Agents](content/papers/workmem-evolving-workspace-memory-for-long-horizon-agents.md) | agent, benchmark, context |
 | 2026-12-16 | arXiv | [The Duty to Remember Memory: the DORY Unified SKOS Thesaurus of Memory Definitions](content/papers/the-duty-to-remember-memory-the-dory-unified-skos-thesaurus-of-memory-definition.md) | agent |
 | 2026-12-16 | arXiv | [My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory](content/papers/my-mom-is-not-your-mom-measuring-false-merges-of-context-dependent-reference-in-.md) | agent, benchmark, context |
 | 2026-12-16 | arXiv | [LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation](content/papers/lifearcbench-benchmarking-personal-agents-on-long-horizon-everyday-life-delegati.md) | agent, benchmark, context |
@@ -59,19 +72,6 @@ python3 scripts/update_papers.py --build-only
 | 2026-12-16 | arXiv | [A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems](content/papers/a-deconfounded-memory-mechanism-for-machine-learning-engineer-agent-systems.md) | agent, retrieval |
 | 2026-12-15 | arXiv | [WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather](content/papers/windsage-an-agentic-sequential-expert-fusion-framework-for-wind-power-forecastin.md) | agent, context, retrieval |
 | 2026-12-15 | arXiv | [MemForage: Learning to Forage in Structured Memory via Reinforcement Learning](content/papers/memforage-learning-to-forage-in-structured-memory-via-reinforcement-learning.md) | agent, benchmark, compression |
-| 2026-12-15 | arXiv | [Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory](content/papers/lossless-is-not-a-benchmark-score-an-occurrence-contract-and-storage-audit-for-a.md) | agent, benchmark, context |
-| 2026-12-15 | arXiv | [Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory](content/papers/looped-delta-n-gram-recitation-as-the-address-of-a-forward-written-n-gram-memory.md) | context |
-| 2026-12-15 | arXiv | [How Context Shapes Linguistic Judgment by Humans and Models](content/papers/how-context-shapes-linguistic-judgment-by-humans-and-models.md) | context |
-| 2026-12-15 | arXiv | [Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](content/papers/frames-the-prompt-cache-as-a-third-category-of-agent-context-beside-memory-and-s.md) | agent, context |
-| 2026-12-15 | arXiv | [Diversity Is Measured, Not Assumed: Generating Memory Evaluations from Real Order Histories](content/papers/diversity-is-measured-not-assumed-generating-memory-evaluations-from-real-order-.md) | agent, benchmark |
-| 2026-12-15 | arXiv | [Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents](content/papers/control-what-enters-unlearn-what-persists-mute-for-memory-augmented-llm-agents.md) | agent, context |
-| 2026-12-15 | arXiv | [CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers](content/papers/certmem-towards-reliable-long-term-memory-for-llm-agents-via-certain-answers.md) | agent, benchmark, context |
-| 2026-12-15 | arXiv | [BoRSI: Brain-Oriented Recursive Self-Improvement for Agents](content/papers/borsi-brain-oriented-recursive-self-improvement-for-agents.md) | agent, benchmark, episodic |
-| 2026-12-15 | arXiv | [AnchorOpt: Structured Runtime Optimization in Agent Harnesses](content/papers/anchoropt-structured-runtime-optimization-in-agent-harnesses.md) | agent |
-| 2026-12-14 | arXiv | [Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory](content/papers/where-does-the-rule-live-width-allocation-and-trial-stage-shape-the-division-of-.md) | context |
-| 2026-12-14 | arXiv | [Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory](content/papers/uproot-black-box-discovery-of-re-derivation-routes-for-fact-forgetting-in-llm-ag.md) | agent, benchmark, long-term |
-| 2026-12-14 | arXiv | [Reservoir computing plays Super Mario World: a frozen echo state network trained by imitating a save-state planner](content/papers/reservoir-computing-plays-super-mario-world-a-frozen-echo-state-network-trained-.md) | agent |
-| 2026-12-14 | arXiv | [LangState: Evaluating What Multilingual Agent Memory Keeps After a Correction](content/papers/langstate-evaluating-what-multilingual-agent-memory-keeps-after-a-correction.md) | agent, retrieval |
 
 ## Suggested GitHub Setup
 
