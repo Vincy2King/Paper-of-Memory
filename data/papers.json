@@ -1,5 +1,269 @@
 [
   {
+    "abstract": "Conversational memory systems frequently retrieve conflicting reports of past states, yet standard benchmark replays conflate delivering relevant evidence with selecting the report that matches a question's temporal direction. On LongMemEval-S (470 questions), MemReranker-4B raises accepted answers from 287 to 323 over hybrid fusion under a fixed reader and token budget; on 180 native MemConflict questions over full observed histories, it raises blind acceptance from 51 to 72. To isolate direction-sensitive selection, we construct four-way date-swap tests that exchange report dates while holding candidate pools, wording, and questions fixed across earlier/later directions. All nine page scorers pass 0/32 LongMemEval-S report-order histories, and even an oracle constant-offset correction recovers at most 2/32 for Qwen3-8B. On 100 MemConflict report pairs queried the next day, MemReranker-4B and BGE-Reranker-v2-M3 pass 0/100, unconditionally favoring the later report on 90 and 70 pairs; shifting the query 91 days later drops MemReranker's always-later count to 25 while passes stay at 0/100, and Qwen3-8B passes drop from 1-30 to 0-4 across equivalent wordings. Conversely, delivering both reports resolves many ranker errors: unlabeled lexical pairing lifts 14B four-way passes on LongMemEval-S from 2/32 to 10-11/32, and supplying the correct report label lifts Gemma 3 12B eight-way naming on MemConflict from 43/100 to 99/100. Evaluating conversational memory thus requires separating evidence delivery, direction-sensitive selection, and answer generation. (The first author of this paper is a student.)",
+    "authors": [
+      "Jinhu Qi",
+      "Wentao Zhang",
+      "Bingguang Hao",
+      "Irwin King"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "id": "2612.30091v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `benchmark, conversation` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Conversational memory systems frequently retrieve conflicting reports of past states, yet standard benchmark replays conflate delivering relevant evidence with selecting the report that matches a question's temporal...\n\n进一步看，论文的核心做法或实验重点可以概括为：On LongMemEval-S (470 questions), MemReranker-4B raises accepted answers from 287 to 323 over hybrid fusion under a fixed reader and token budget; on 180 native MemConflict questions over full observed histories, it...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "conversational memory"
+    ],
+    "one_liner": "Conversational memory systems frequently retrieve conflicting reports of past states, yet standard benchmark replays conflate delivering relevant evidence with selecting the...",
+    "published": "2026-12-18",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：benchmark, conversation\n- 检索关键词命中：conversational memory\n- 来源分类信息：cs.CL",
+    "slug": "when-does-reranking-resolve-conflicts-in-conversational-memory",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.30091v1",
+    "tags": [
+      "benchmark",
+      "conversation"
+    ],
+    "title": "When Does Reranking Resolve Conflicts in Conversational Memory?",
+    "updated": "2026-12-18",
+    "url": "http://arxiv.org/abs/2612.30091v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Working memory persists while the neural activity that carries it changes. What must that activity preserve for recall? Using recurrent neural networks, we compared observational measures of population activity before and after training with the effects of directly perturbing the trained networks. Cue identity was decodable even before training. As recall improved with training, measured noise correlations weakened, while trial-specific population activity predicted subsequent activity both before and after training. Recombining components of the population state across trials involving the same item preserved recall, whereas replacing the population state with one representing another item changed the report. Perturbations of equal magnitude impaired recall more when directed toward another item's population state than when applied in random directions. In a continuous memory task, tangential displacements with lengths corresponding to a 10-degree change in the represented angle shifted the reported angle by 9.9 degrees. Orthogonal displacements of equal length shifted it by only 1.9 degrees in both leaky rate-based and gated recurrent networks. Yet the estimated relaxation time in directions transverse to the representation was ten times longer in gated networks. These findings distinguish the changes in population activity that recall can tolerate from the dynamical mechanisms that support such tolerance. Robust recall need not require restoration of the original activity pattern.",
+    "authors": [
+      "Daison Darlan",
+      "Adeyinka Adedigba",
+      "Rammohan Mallipeddi"
+    ],
+    "categories": [
+      "cs.NE",
+      "cs.LG"
+    ],
+    "id": "2612.10343v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `working memory` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Working memory persists while the neural activity that carries it changes.\n\n进一步看，论文的核心做法或实验重点可以概括为：What must that activity preserve for recall?\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "working memory"
+    ],
+    "one_liner": "Working memory persists while the neural activity that carries it changes.",
+    "published": "2026-12-07",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：working memory\n- 检索关键词命中：working memory\n- 来源分类信息：cs.NE, cs.LG",
+    "slug": "what-a-recurrent-neural-population-must-preserve-to-remember",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.10343v2",
+    "tags": [
+      "working memory"
+    ],
+    "title": "What a recurrent neural population must preserve to remember",
+    "updated": "2026-12-18",
+    "url": "http://arxiv.org/abs/2612.10343v2",
+    "venue": ""
+  },
+  {
+    "abstract": "Advertisers sometimes refer to a campaign by an account they no longer use. Our support assistant needs the old account ID to find the campaign, but recommending that account would be a mistake. We deployed a long-term memory system that distinguishes additions from replacements at write time. It keeps superseded records searchable and links them to their successors, so a query mentioning an old ID can retrieve the current account and dated excerpts from the conversation. In a two-week A/B test, a service expert reviewed replies for 200 returning accounts per arm. The share of reviewed replies that treated outdated information as current fell from 11.4% to 2.3%, while the share rated satisfactory rose from 64.2% to 72.8%. The new system processed updates in the background. Memory reads took 38 ms at the median and 92 ms at the 95th percentile.",
+    "authors": [
+      "Ming Xu",
+      "Yiding Sun",
+      "Linfang Shang",
+      "Lingxiang Hu",
+      "Ning Zheng",
+      "Wei Xu"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "id": "2612.30884v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `conversation, long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Advertisers sometimes refer to a campaign by an account they no longer use.\n\n进一步看，论文的核心做法或实验重点可以概括为：Our support assistant needs the old account ID to find the campaign, but recommending that account would be a mistake.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "long-term memory"
+    ],
+    "one_liner": "Advertisers sometimes refer to a campaign by an account they no longer use.",
+    "published": "2026-12-18",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：conversation, long-term\n- 检索关键词命中：long-term memory\n- 来源分类信息：cs.CL",
+    "slug": "remembering-what-still-holds-deploying-versioned-memory-for-advertiser-support",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.30884v1",
+    "tags": [
+      "conversation",
+      "long-term"
+    ],
+    "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support",
+    "updated": "2026-12-18",
+    "url": "http://arxiv.org/abs/2612.30884v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Reinforcement learning (RL) has become an increasingly common paradigm for training LLM memory builders that compress multi-session dialogues into external memory. Yet existing rewards leave retention under-supervised: terminal rewards re-test old facts only once at the end, while dense session-level rewards certify only that newly written content is answerable now. Later memory maintenance can therefore render previously answerable questions unanswerable without these rewards noticing---a failure mode we formalize as silent forgetting and measure with a longitudinal protocol separating never-acquired, stably retained, and silently forgotten outcomes, plus the normalized Memory Retention Length (nMRL). We propose MemRetain, which replays historical questions against the current memory as a retention reward. Uniform replay already reduces forgetting, yet a training-side diagnosis shows that it squanders most of its budget: ${\\sim}75\\%$ of replay groups score identically across rollouts and carry no retention signal. Variance-Prioritized Replay (VPR) therefore allocates the budget to questions whose cross-rollout answer variance predicts informative GRPO gradients. On LoCoMo, LongMemEval, and PerLTQA, MemRetain reduces the silent-forgetting (SilF) rate by 1.69, 1.33, and 0.61 points over the MemBuilder baseline (RL without replay), while improving end-of-dialogue accuracy and nMRL on all three.",
+    "authors": [
+      "Leikun Liang",
+      "Guoshuai Wang",
+      "Yushan Han",
+      "Xingsheng He",
+      "Qifang Zhao",
+      "Xiaoxiao Xu",
+      "Lin Qu"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "id": "2612.30181v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Reinforcement learning (RL) has become an increasingly common paradigm for training LLM memory builders that compress multi-session dialogues into external memory.\n\n进一步看，论文的核心做法或实验重点可以概括为：Yet existing rewards leave retention under-supervised: terminal rewards re-test old facts only once at the end, while dense session-level rewards certify only that newly written content is answerable now.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "long-term memory"
+    ],
+    "one_liner": "Reinforcement learning (RL) has become an increasingly common paradigm for training LLM memory builders that compress multi-session dialogues into external memory.",
+    "published": "2026-12-18",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：long-term\n- 检索关键词命中：long-term memory\n- 来源分类信息：cs.CL",
+    "slug": "memretain-combating-silent-forgetting-in-long-term-memory-construction-via-varia",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.30181v1",
+    "tags": [
+      "long-term"
+    ],
+    "title": "MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay",
+    "updated": "2026-12-18",
+    "url": "http://arxiv.org/abs/2612.30181v1",
+    "venue": ""
+  },
+  {
+    "abstract": "LLM-based agents improve their capabilities by storing and reusing prior experiences as memory, but this reliance also creates an attack surface for memory poisoning. Existing safeguards address this threat by screening retrieved memories before they are used for agent reasoning and action. While effective, this paradigm treats memory safety primarily as an access-control problem: it determines which memories are exposed to the agent, but does not teach the acting policy how to respond when untrusted information remains in context. Our core idea is that the agent itself should learn how retrieved experience ought to influence its behavior, rather than rely solely on an external component to determine which memories it may observe. The decisive event is not retrieval alone, but whether a memory is incorporated into the agent's reasoning, planning, or action. Based on this insight, we propose On-Policy Counterfactual Reflection (OPCR), a reinforcement-learning framework that internalizes contextual memory trust into the acting policy. OPCR trains the agent to reflect on memory use within its own on-policy trajectories and converts a high-quality, human-verified set of context-dependent memory-use annotations into behavioral learning signals. Reflection is used only during training and removed at inference, allowing the trained agent to operate through its original task interface without an external classifier or an additional model call. Experiments under AgentPoison and MINJA show that OPCR substantially reduces the behavioral influence of poisoned memories and downstream attack success while preserving clean-task utility and, in some settings, even improving task accuracy. These results suggest a shift in memory safety from filtering retrieved memories to aligning how agents use them.",
+    "authors": [
+      "Qianshan Wei",
+      "Zheming Zhang",
+      "Zechen Li",
+      "Jiaming Wang",
+      "Xueliang Yang",
+      "Chunzheng Zhu",
+      "Ziqi Zhou",
+      "Kai Ruan",
+      "Jiaming He",
+      "Hanwei Zhu",
+      "Qixin Zhang",
+      "Yi Yu",
+      "Qi Li"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "id": "2612.30670v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, context, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：LLM-based agents improve their capabilities by storing and reusing prior experiences as memory, but this reliance also creates an attack surface for memory poisoning.\n\n进一步看，论文的核心做法或实验重点可以概括为：Existing safeguards address this threat by screening retrieved memories before they are used for agent reasoning and action.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "retrieval memory"
+    ],
+    "one_liner": "LLM-based agents improve their capabilities by storing and reusing prior experiences as memory, but this reliance also creates an attack surface for memory poisoning.",
+    "published": "2026-12-18",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, context, retrieval\n- 检索关键词命中：retrieval memory\n- 来源分类信息：cs.LG, cs.AI",
+    "slug": "learning-to-resist-poisoned-memories-an-empirical-analysis",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.30670v1",
+    "tags": [
+      "agent",
+      "context",
+      "retrieval"
+    ],
+    "title": "Learning to Resist Poisoned Memories: An Empirical Analysis",
+    "updated": "2026-12-18",
+    "url": "http://arxiv.org/abs/2612.30670v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Long-term memory systems for conversational agents differ in how they organize memory but share one retrieval primitive: dense embeddings ranked by cosine similarity. We argue that this primitive, not the memory structure, is the bottleneck, because personal recall hinges on rare user-specific identifiers whose exact identity mean pooling averages away. We reframe recall as imprint-following, where each rare token is a trace pointing back to its source session, and instantiate it in IMPRINT, whose single Token Profile Table serves as an IDF-weighted inverted index and drives an online consolidation pool, with no retrieval training, no LLM calls at indexing, and no GPU at query time. We prove that rarity-weighted exact matching keeps a separation margin independent of the retrieval-unit length, whereas the dense margin decays as $L^{-1/2}$; the same result explains why session-level sparse retrieval was dismissed by prior work. On LoCoMo (27 sessions) and LongMemEval (500 sessions), IMPRINT beats the strongest prior memory system by up to +15.8 Recall@3 and +3.9 QA-F1, outperforms dense retrieval under an identical pipeline, and produces the best answers on LoCoMo.",
+    "authors": [
+      "Yilin Zhang",
+      "Chunyu Wei",
+      "Yueguo Chen"
+    ],
+    "categories": [
+      "cs.IR",
+      "cs.AI"
+    ],
+    "id": "2612.30095v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, conversation, long-term, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Long-term memory systems for conversational agents differ in how they organize memory but share one retrieval primitive: dense embeddings ranked by cosine similarity.\n\n进一步看，论文的核心做法或实验重点可以概括为：We argue that this primitive, not the memory structure, is the bottleneck, because personal recall hinges on rare user-specific identifiers whose exact identity mean pooling averages away.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory",
+      "long-term memory"
+    ],
+    "one_liner": "Long-term memory systems for conversational agents differ in how they organize memory but share one retrieval primitive: dense embeddings ranked by cosine similarity.",
+    "published": "2026-12-18",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, conversation, long-term, retrieval\n- 检索关键词命中：agent memory, long-term memory\n- 来源分类信息：cs.IR, cs.AI",
+    "slug": "imprint-rethinking-retrieval-for-long-term-conversational-agent-memory",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.30095v1",
+    "tags": [
+      "agent",
+      "conversation",
+      "long-term",
+      "retrieval"
+    ],
+    "title": "IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory",
+    "updated": "2026-12-18",
+    "url": "http://arxiv.org/abs/2612.30095v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Workplace agents serving multiple users at once must gather evidence from colleagues' private silos under scarce attention budgets. We argue that shared memory here is decided upstream, at acquisition time. Asking narrowly for one user discards records needed by peers. Asking broadly and forwarding raw replies leaks peer records. We propose Verified Joint Inquiry (VJI), which asks wide and delivers narrow. A joint LLM planner issues one shared query per turn for several users, pooling replies in Shared Receipt Memory (L1). A deterministic, fail-closed relational router derives each user's Task-Scoped Working Memory (L2), attaching an audited certificate of declared-demand equivalence with zero raw fallback. Across all 47 eligible development-disjoint PeopleJoin-QA organizations at one query per turn, VJI beats batch individual planning by +9.31 pp (p=0.0006). This gain replicates across runs, payload fees, and a second model family. It narrows when three queries fit per turn or budgets relax, and reverses on wide-table multi-query schemas. On identical shared receipts, verified routing cuts cataloged exposure by 75.7% over raw forwarding and nearly halves tasks with same-table peer-row exposure left by column projection. It raises adversarial safe-accuracy on cataloged (+8.85 pp) and open-semantic (+16.81 pp) audits, with zero false deliveries across 5,575 empirical and 25,007 admitted fuzzing certificates (62,500 pairs, 40.01% acceptance). Against narrower single-task acquisition, pooling more L1 cells trades higher residual open-semantic disclosure for accuracy.",
+    "authors": [
+      "Xuhang Shi",
+      "Linyao Zheng",
+      "Zhifang Mao"
+    ],
+    "categories": [
+      "cs.IR",
+      "cs.CR"
+    ],
+    "id": "2612.29983v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Workplace agents serving multiple users at once must gather evidence from colleagues' private silos under scarce attention budgets.\n\n进一步看，论文的核心做法或实验重点可以概括为：We argue that shared memory here is decided upstream, at acquisition time.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "working memory"
+    ],
+    "one_liner": "Workplace agents serving multiple users at once must gather evidence from colleagues' private silos under scarce attention budgets.",
+    "published": "2026-12-18",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent\n- 检索关键词命中：working memory\n- 来源分类信息：cs.IR, cs.CR",
+    "slug": "ask-once-answer-many-rethinking-shared-memory-for-multi-user-agents-across-organ",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.29983v1",
+    "tags": [
+      "agent"
+    ],
+    "title": "Ask Once, Answer Many: Rethinking Shared Memory for Multi-User Agents Across Organizational Silos",
+    "updated": "2026-12-18",
+    "url": "http://arxiv.org/abs/2612.29983v1",
+    "venue": ""
+  },
+  {
+    "abstract": "For memory-augmented LLM agents, retaining a longitudinal history does not guarantee that downstream reasoning receives the relevant evidence or its cross-time relationships. This gap is especially salient in affective histories, where interpreting local expressions often requires relating observations across interactions. We investigate longitudinal context construction through two complementary dimensions: historical evidence availability and cross-time representation. We introduce AffectLedger, a host-modular memory layer that separates persistent evidence preservation from access-time longitudinal context construction. At write time, it retains source-grounded local affective observations in an append-only Ledger. At memory access, it first assembles relevant observations into a bounded historical evidence sequence, then reconstructs compact, evidence-linked claims that make their supported cross-time relationships explicit. These claims supplement the existing memory Host's context without modifying its native memory procedures. Across five heterogeneous Hosts and two CloneMem history scales, AffectLedger improves accuracy in all ten comparisons (+3.10--13.98 percentage points). Controlled studies show that assembled evidence contributes utility before reconstruction, while relation-aware reconstruction produces shorter supplements with accuracy comparable to generic reconstruction. Compared with a persistent-account-plus-raw design, AffectLedger matches accuracy at 100k using 92.3% fewer added downstream tokens, with an accuracy--context trade-off at 500k. Additional benchmarks show task-dependent benefits in integrating and updating distributed histories. These findings highlight the complementary utility of constructing explicit longitudinal context from revisitable evidence.",
+    "authors": [
+      "Rui Zhang"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "id": "2612.30089v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：For memory-augmented LLM agents, retaining a longitudinal history does not guarantee that downstream reasoning receives the relevant evidence or its cross-time relationships.\n\n进一步看，论文的核心做法或实验重点可以概括为：This gap is especially salient in affective histories, where interpreting local expressions often requires relating observations across interactions.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory augmented",
+      "memory-augmented"
+    ],
+    "one_liner": "For memory-augmented LLM agents, retaining a longitudinal history does not guarantee that downstream reasoning receives the relevant evidence or its cross-time relationships.",
+    "published": "2026-12-18",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, context\n- 检索关键词命中：memory augmented, memory-augmented\n- 来源分类信息：cs.AI, cs.CL",
+    "slug": "affectledger-preserving-affective-evidence-and-reconstructing-longitudinal-conte",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.30089v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "context"
+    ],
+    "title": "AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents",
+    "updated": "2026-12-18",
+    "url": "http://arxiv.org/abs/2612.30089v1",
+    "venue": ""
+  },
+  {
     "abstract": "Long-term personal data offers rich opportunities for personalized assistance, yet trustworthy local analysis remains difficult: relevant evidence is scattered across heterogeneous sources and timelines, while on-device agents operate with bounded context and memory. Existing retrieval, memory, and context-management methods offer complementary mechanisms, yet jointly supporting record-level provenance, prior-evidence recovery, and cross-source coverage under on-device constraints remains underexplored. We propose WeLA, an evidence-grounded on-device agent for personal world understanding, formulated as a Verifiable Evidence Bottleneck: under a bounded active context, the agent must expose sufficient evidence for current reasoning while preserving complete task evidence for later verification and recovery. WeLA combines WeLA-H, an evidence runtime that registers observations in an addressable evidence ledger and uses a built-in evidence-role classifier on the shared backbone to inform evidence admission, activation, recycling, and recovery, with WeLA-R, an outcome-gated trajectory reward where answer quality sets the ceiling and citation and retrieval quality determine retained credit, trained alongside a separate classification loss for the evidence-role classifier. We further construct WeTrace, a synthetic personal-world dataset of 238 personal worlds, 657K life events, 785K records across five sources, and 38K closed-evidence tasks, 66% requiring multiple sources. Under limited context budgets, WeLA-H achieves the highest Macro Evidence F1 among competing context-management harnesses; on evaluated backbone models, WeLA delivers an average relative improvement of 26.8% across six metrics covering answer quality and evidence grounding. The data and models will be available after internal approval.",
     "authors": [
       "Zhiqiang Yuan",
@@ -144,6 +408,39 @@
     "title": "Quantifying Modality Contribution in Continuous User Memory",
     "updated": "2026-12-17",
     "url": "http://arxiv.org/abs/2612.29118v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Persistent-memory LLM agents reuse past observations and summaries when proposing durable actions. Authentic records alone cannot establish current authority for an exact operation, target, payload, and execution context. Current authority alone cannot justify a material change to the proposal. ProvMem is an application-layer monitor that verifies current evidence or reconstructs provenance through a trusted resolver, checks exact issuer-key grants, and authorizes the complete action. It automatically executes only exact or canonically equivalent proposals. Material changes require fresh, version-bound confirmation. An isolated executor rechecks the typed authority certificate, snapshot, confirmation, nonce, and idempotency key in the PostgreSQL transaction that records the outcome. Recovery-Enabled IFC and Always-Resolve Exact match ProvMem on several safety and task outcomes. In a post-hoc audit of 1,800 terminal-matched artifact pairs, both Recovery-Enabled IFC and ProvMem artifacts supported verification of the exact action, context, checked snapshot, and effect binding. Only the ProvMem artifacts supported reconstruction of the exact issuer grant and complete provenance closure. An earlier rewrite rule produced 2,100 authorized but proposal-incompatible commits. Canonical rewriting with version-bound confirmation produced zero in the deterministic suite. All 670 benign ProvMem commits in the frozen replay carried the expected certificate. Confirmation binding was tested separately on 4,200 fault cases and 300 controls. Only 27 of 654 targeted continuations produced a parser-valid action. Results apply to synthetic domains, registered tools, recorded provider configurations, and an application-layer trusted computing base.",
+    "authors": [
+      "Xu Zheng",
+      "FeiYu Wu",
+      "YiMing Dai",
+      "Zhuocheng Wang",
+      "Hui Li"
+    ],
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ],
+    "id": "2612.31089v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Persistent-memory LLM agents reuse past observations and summaries when proposing durable actions.\n\n进一步看，论文的核心做法或实验重点可以概括为：Authentic records alone cannot establish current authority for an exact operation, target, payload, and execution context.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "persistent memory"
+    ],
+    "one_liner": "Persistent-memory LLM agents reuse past observations and summaries when proposing durable actions.",
+    "published": "2026-12-17",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, context\n- 检索关键词命中：persistent memory\n- 来源分类信息：cs.CR, cs.AI",
+    "slug": "provmem-an-authority-to-commit-monitor-for-persistent-memory-llm-agents",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.31089v1",
+    "tags": [
+      "agent",
+      "context"
+    ],
+    "title": "ProvMem: An Authority-to-Commit Monitor for Persistent-Memory LLM Agents",
+    "updated": "2026-12-17",
+    "url": "http://arxiv.org/abs/2612.31089v1",
     "venue": ""
   },
   {
@@ -353,6 +650,35 @@
     "title": "GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation",
     "updated": "2026-12-17",
     "url": "http://arxiv.org/abs/2612.28910v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it works (Wang et al., 2023; Anthropic, 2025). Both decide what enters the prompt, but neither governs what the prompt costs. For long-running agents, input cost is dominated by the provider's prompt cache. Across 206,753 model calls and 14,022 sessions recorded in a single developer's production workspace on an agent harness for coding and productivity work between July and November 2026, 89.9% of prompt tokens were served from cache. Cache writes were only 9.3% of prompt tokens, yet they accounted for 54-68% of input spend. A hit-rate dashboard reports such an agent as healthy while most of its input budget goes to rewrites. We propose Frames as a third category of agent context. A Frame is a named, versioned, byte-stable prompt prefix paired with a sharing and lifetime policy, a per-call cost and reset ledger, and a replay evaluation that prices policy changes on recorded traffic before deployment. Like a skill, a Frame is a declarative file (FRAME.md) owned and versioned by the user.",
+    "authors": [
+      "Bing Dai",
+      "Junlin Liu"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.25352v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it works (Wang et al., 2023; Anthropic, 2025).\n\n进一步看，论文的核心做法或实验重点可以概括为：Both decide what enters the prompt, but neither governs what the prompt costs.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "context memory"
+    ],
+    "one_liner": "Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it works (Wang et al., 2023;...",
+    "published": "2026-12-15",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, context\n- 检索关键词命中：context memory\n- 来源分类信息：cs.AI",
+    "slug": "frames-the-prompt-cache-as-a-third-category-of-agent-context-beside-memory-and-s",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.25352v2",
+    "tags": [
+      "agent",
+      "context"
+    ],
+    "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+    "updated": "2026-12-17",
+    "url": "http://arxiv.org/abs/2612.25352v2",
     "venue": ""
   },
   {

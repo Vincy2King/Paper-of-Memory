@@ -1,0 +1,39 @@
+# Learning to Resist Poisoned Memories: An Empirical Analysis
+
+- Source: arXiv
+- Venue: N/A
+- Paper ID: 2612.30670v1
+- Published: 2026-12-18
+- Updated: 2026-12-18
+- Authors: Qianshan Wei, Zheming Zhang, Zechen Li, Jiaming Wang, Xueliang Yang, Chunzheng Zhu, Ziqi Zhou, Kai Ruan, Jiaming He, Hanwei Zhu, Qixin Zhang, Yi Yu, Qi Li
+- Tags: agent, context, retrieval
+- Categories: cs.LG, cs.AI
+- URL: http://arxiv.org/abs/2612.30670v1
+
+## One-Sentence Summary
+LLM-based agents improve their capabilities by storing and reusing prior experiences as memory, but this reliance also creates an attack surface for memory poisoning.
+
+## Introduction
+这篇论文被纳入仓库，是因为它和 `agent, context, retrieval` 这些主题直接相关。
+
+它当前来自 `arXiv`。
+
+从摘要来看，作者主要关注的是：LLM-based agents improve their capabilities by storing and reusing prior experiences as memory, but this reliance also creates an attack surface for memory poisoning.
+
+进一步看，论文的核心做法或实验重点可以概括为：Existing safeguards address this threat by screening retrieved memories before they are used for agent reasoning and action.
+
+如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。
+
+## Why It Was Included
+- 来源：arXiv
+- 高亮主题命中：agent, context, retrieval
+- 检索关键词命中：retrieval memory
+- 来源分类信息：cs.LG, cs.AI
+
+## Abstract Snapshot
+LLM-based agents improve their capabilities by storing and reusing prior experiences as memory, but this reliance also creates an attack surface for memory poisoning. Existing safeguards address this threat by screening retrieved memories before they are used for agent reasoning and action. While effective, this paradigm treats memory safety primarily as an access-control problem: it determines which memories are exposed to the agent, but does not teach the acting policy how to respond when untrusted information remains in context. Our core idea is that the agent itself should learn how retrieved experience ought to influence its behavior, rather than rely solely on an external component to determine which memories it may observe. The decisive event is not retrieval alone, but whether a memory is incorporated into the agent's reasoning, planning, or action. Based on this insight, we propose On-Policy Counterfactual Reflection (OPCR), a reinforcement-learning framework that internalizes contextual memory trust into the acting policy. OPCR trains the agent to reflect on memory use within its own on-policy trajectories and converts a high-quality, human-verified set of context-dependent memory-use annotations into behavioral learning signals. Reflection is used only during training and removed at inference, allowing the trained agent to operate through its original task interface without an external classifier or an additional model call. Experiments under AgentPoison and MINJA show that OPCR substantially reduces the behavioral influence of poisoned memories and downstream attack success while preserving clean-task utility and, in some settings, even improving task accuracy. These results suggest a shift in memory safety from filtering retrieved memories to aligning how agents use them.
+
+## Manual Notes
+<!-- MANUAL_NOTES_START -->
+在这里补充你的人工解读、和其他工作的关系、复现记录，或你认为最值得读的段落。
+<!-- MANUAL_NOTES_END -->
