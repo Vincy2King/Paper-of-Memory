@@ -39,19 +39,22 @@ python3 scripts/update_papers.py --build-only
 
 ## Repository Snapshot
 
-- Total tracked papers: **1945**
-- Last generated: **2026-12-21**
+- Total tracked papers: **1948**
+- Last generated: **2026-12-22**
 
 ## Papers by Source
 
 - ACL Anthology: **24**
-- arXiv: **1775**
+- arXiv: **1778**
 - OpenReview: **146**
 
 ## Latest Papers
 
 | Date | Source | Paper | Tags |
 | --- | --- | --- | --- |
+| 2026-12-20 | arXiv | [QMemBench: Benchmarking Query-Conditioned Agent Memory for Personalized E-Commerce](content/papers/qmembench-benchmarking-query-conditioned-agent-memory-for-personalized-e-commerc.md) | agent, benchmark |
+| 2026-12-20 | arXiv | [AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory](content/papers/agentforgetbench-a-benchmark-for-deletion-granularity-in-agent-memory.md) | agent, benchmark, retrieval |
+| 2026-12-19 | arXiv | [Remember Me, But Not Like That: Exploring User Expectations of Agent Memory in Design Collaboration Across Sessions](content/papers/remember-me-but-not-like-that-exploring-user-expectations-of-agent-memory-in-des.md) | agent, context |
 | 2026-12-18 | arXiv | [When Does Reranking Resolve Conflicts in Conversational Memory?](content/papers/when-does-reranking-resolve-conflicts-in-conversational-memory.md) | benchmark, conversation |
 | 2026-12-18 | arXiv | [What a recurrent neural population must preserve to remember](content/papers/what-a-recurrent-neural-population-must-preserve-to-remember.md) | working memory |
 | 2026-12-18 | arXiv | [Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support](content/papers/remembering-what-still-holds-deploying-versioned-memory-for-advertiser-support.md) | conversation, long-term |
@@ -69,9 +72,6 @@ python3 scripts/update_papers.py --build-only
 | 2026-12-17 | arXiv | [Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling](content/papers/omni-psybench-benchmarking-counseling-competence-of-text-and-speech-language-mod.md) | benchmark |
 | 2026-12-17 | arXiv | [MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management](content/papers/memdirector-instance-conditioned-policy-routing-for-adaptive-long-term-memory-ma.md) | agent, context, long-term |
 | 2026-12-17 | arXiv | [Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems](content/papers/losing-track-of-sources-measuring-and-preventing-revocation-errors-in-agent-memo.md) | agent, retrieval |
-| 2026-12-17 | arXiv | [How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory](content/papers/how-hybrid-language-models-use-attention-and-recurrent-state-for-in-context-memo.md) | context, retrieval |
-| 2026-12-17 | arXiv | [GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation](content/papers/gcfsim-learning-goal-conditioned-functional-similarity-for-mobile-gui-navigation.md) | agent, retrieval |
-| 2026-12-17 | arXiv | [Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](content/papers/frames-the-prompt-cache-as-a-third-category-of-agent-context-beside-memory-and-s.md) | agent, context |
 
 ## Suggested GitHub Setup
 
