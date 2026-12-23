@@ -39,19 +39,24 @@ python3 scripts/update_papers.py --build-only
 
 ## Repository Snapshot
 
-- Total tracked papers: **1966**
-- Last generated: **2026-12-22**
+- Total tracked papers: **1971**
+- Last generated: **2026-12-23**
 
 ## Papers by Source
 
 - ACL Anthology: **24**
-- arXiv: **1796**
+- arXiv: **1801**
 - OpenReview: **146**
 
 ## Latest Papers
 
 | Date | Source | Paper | Tags |
 | --- | --- | --- | --- |
+| 2026-12-22 | arXiv | [TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval](content/papers/taggraph-v2-hierarchical-5w-filtering-for-auditable-agent-memory-retrieval.md) | agent, context, retrieval |
+| 2026-12-22 | arXiv | [Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers](content/papers/long-term-memory-as-a-database-workload-foundations-systems-and-research-frontie.md) | agent, compression, long-term |
+| 2026-12-22 | arXiv | [ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation](content/papers/execdroid-a-state-aware-compilation-and-execution-framework-for-efficient-mobile.md) | agent, retrieval |
+| 2026-12-22 | arXiv | [BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory](content/papers/beliefgraph-query-independent-conflict-detection-and-resolution-for-long-term-ag.md) | agent, benchmark, conversation |
+| 2026-12-22 | arXiv | [Ask Once, Answer Many: Rethinking Shared Memory for Multi-User Agents Across Organizational Silos](content/papers/ask-once-answer-many-rethinking-shared-memory-for-multi-user-agents-across-organ.md) | agent |
 | 2026-12-21 | arXiv | [Which Memories Are Worth Consolidating? Selective Memory Consolidation for Language Model Agents](content/papers/which-memories-are-worth-consolidating-selective-memory-consolidation-for-langua.md) | agent, retrieval |
 | 2026-12-21 | arXiv | [Where Thought Meets the World: Anatomy of Embodied Agent Harnesses](content/papers/where-thought-meets-the-world-anatomy-of-embodied-agent-harnesses.md) | agent, benchmark, episodic |
 | 2026-12-21 | arXiv | [T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory](content/papers/t-mem-version-aware-evidence-retrieval-for-long-term-llm-agent-memory.md) | agent, context, long-term |
@@ -67,11 +72,6 @@ python3 scripts/update_papers.py --build-only
 | 2026-12-20 | arXiv | [QMemBench: Benchmarking Query-Conditioned Agent Memory for Personalized E-Commerce](content/papers/qmembench-benchmarking-query-conditioned-agent-memory-for-personalized-e-commerc.md) | agent, benchmark |
 | 2026-12-20 | arXiv | [NexKV: Cost-Efficient Long-Context LLM Serving with SmartNIC-Based Context Memory Storage](content/papers/nexkv-cost-efficient-long-context-llm-serving-with-smartnic-based-context-memory.md) | context, retrieval |
 | 2026-12-20 | arXiv | [MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates](content/papers/memdelta-learning-long-term-parametric-memory-for-llm-agents-through-selective-d.md) | agent, benchmark, long-term |
-| 2026-12-20 | arXiv | [AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory](content/papers/agentforgetbench-a-benchmark-for-deletion-granularity-in-agent-memory.md) | agent, benchmark, retrieval |
-| 2026-12-20 | arXiv | [A Shared Causal Interface for Variable Binding Across Language Model Architectures](content/papers/a-shared-causal-interface-for-variable-binding-across-language-model-architectur.md) | context |
-| 2026-12-20 | arXiv | [A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems](content/papers/a-deconfounded-memory-mechanism-for-machine-learning-engineer-agent-systems.md) | agent, retrieval |
-| 2026-12-19 | arXiv | [Remember Me, But Not Like That: Exploring User Expectations of Agent Memory in Design Collaboration Across Sessions](content/papers/remember-me-but-not-like-that-exploring-user-expectations-of-agent-memory-in-des.md) | agent, context |
-| 2026-12-19 | arXiv | [Optimal Sample Complexity for Streaming Entropy Estimation](content/papers/optimal-sample-complexity-for-streaming-entropy-estimation.md) | working memory |
 
 ## Suggested GitHub Setup
 

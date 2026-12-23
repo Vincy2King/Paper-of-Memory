@@ -1,5 +1,173 @@
 [
   {
+    "abstract": "LLM agents must deliver relevant evidence from growing interaction histories within limited reader contexts. Preserved interactions can still be excluded during retrieval and context selection. TagGraph preserves source interactions and indexes them with grounded hierarchical Who, What, When, Where, Why, and Extra tags. Explicit candidate admission, ranking, and whole-body packing make evidence selection inspectable. Matched retrieval comparisons use frozen Qwen- and provisional Gemma-ingested LongMemEval-S-cleaned memories; some evaluation questions had informed earlier filter development. On 325 Qwen-ingested questions, TagGraph achieves 84.62% QA accuracy versus 76.62% for BM25, 74.46% for MiniLM dense retrieval, and 81.85% for hybrid. Baselines search the same notes with tags+body under a shared GPT-4.1-mini reader, judge, and context policy; mean source-body contexts are 5.8-6.0K tokens. Paired intervals support gains over BM25 and dense retrieval; the hybrid QA difference remains uncertain. Complete-evidence retrieval at top-12 improves over hybrid in both ingestion conditions. Tag-augmentation and all-notes controls support useful vocabulary and ordering signals; a vocabulary-preserving flat index reproduces candidate sets, while ancestor tag context helps ranking under some conditions. Most inspected LoCoMo failures occur after admission; historical ATANT traces identify blocked recovery. These results establish an evaluated memory-retrieval pipeline whose stage outputs connect performance to inspectable evidence-selection decisions.",
+    "authors": [
+      "Yu-Shu Chen",
+      "Yu-Jung Liang",
+      "Pengtao Xie"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.IR"
+    ],
+    "id": "2612.36145v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, context, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：LLM agents must deliver relevant evidence from growing interaction histories within limited reader contexts.\n\n进一步看，论文的核心做法或实验重点可以概括为：Preserved interactions can still be excluded during retrieval and context selection.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory",
+      "memory retrieval"
+    ],
+    "one_liner": "LLM agents must deliver relevant evidence from growing interaction histories within limited reader contexts.",
+    "published": "2026-12-22",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, context, retrieval\n- 检索关键词命中：agent memory, memory retrieval\n- 来源分类信息：cs.AI, cs.IR",
+    "slug": "taggraph-v2-hierarchical-5w-filtering-for-auditable-agent-memory-retrieval",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.36145v1",
+    "tags": [
+      "agent",
+      "context",
+      "retrieval"
+    ],
+    "title": "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval",
+    "updated": "2026-12-22",
+    "url": "http://arxiv.org/abs/2612.36145v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Long-running AI agents and large language model (LLM) based systems require persistent, evolving memory that spans sessions and interactions over time. This tutorial proposes and reviews the current long-term memory systems as a workload for multiple database systems (i.e. polyglot persistence systems). In particular, we propose to handle the storage and processing of long-term memories with five database paradigms, including knowledge graph databases, multi-model databases, spatiotemporal databases, probabilistic databases, and streaming databases. There are six tasks for long-term memory management, including consolidation, indexing, updating, compression, forgetting and retrieval. We discuss how to solve these six challenges of long-term memory with the five database systems. This tutorial will demonstrate two systems to show how to develop a polyglot database system to implement long-term memory. The tutorial targets researchers and practitioners who are interested in the synergy between AI agent memory and data management.",
+    "authors": [
+      "Yu Wang",
+      "Bowen Qin",
+      "Xinle Wu",
+      "Yao Lu",
+      "Jiaheng Lu"
+    ],
+    "categories": [
+      "cs.DB",
+      "cs.AI"
+    ],
+    "id": "2612.36815v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, compression, long-term, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Long-running AI agents and large language model (LLM) based systems require persistent, evolving memory that spans sessions and interactions over time.\n\n进一步看，论文的核心做法或实验重点可以概括为：This tutorial proposes and reviews the current long-term memory systems as a workload for multiple database systems (i.e. polyglot persistence systems).\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory"
+    ],
+    "one_liner": "Long-running AI agents and large language model (LLM) based systems require persistent, evolving memory that spans sessions and interactions over time.",
+    "published": "2026-12-22",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, compression, long-term, retrieval\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.DB, cs.AI",
+    "slug": "long-term-memory-as-a-database-workload-foundations-systems-and-research-frontie",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.36815v1",
+    "tags": [
+      "agent",
+      "compression",
+      "long-term",
+      "retrieval"
+    ],
+    "title": "Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",
+    "updated": "2026-12-22",
+    "url": "http://arxiv.org/abs/2612.36815v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Recent advances in Multimodal Large Language Models (MLLMs) have enabled mobile GUI agents to autonomously perform complex tasks. However, existing agents predominantly follow the ReAct-based paradigm, repeatedly invoking MLLMs for perception, reasoning, and action generation, incurring substantial latency and token consumption. Memory-augmented approaches reuse interaction trajectories but still require step-by-step MLLM reasoning. Reusable procedure-based approaches reduce reasoning overhead but often offer limited execution flexibility or require additional model involvement. We propose ExecDroid, a device-cloud collaborative framework that compiles interaction trajectories into reusable Agentic Execution Programs (AEPs) for efficient mobile automation. AEPs encode executable GUI logic with structured control flows, parameters, and state constraints, enabling state-aware closed-loop on-device execution without repeated online MLLM reasoning. Execution feedback drives failure correction and AEP recompilation for continual evolution. Experiments on AndroidWorld demonstrate competitive task success rates, with AEP reuse reducing latency by over 83% and token consumption by over 99% compared with the ReAct-based DroidRun. ExecDroid also maintains an 81.3% success rate using a 2B model for AEP retrieval and instantiation.",
+    "authors": [
+      "Jianning Zhang",
+      "Shengyuan Ye",
+      "LieKang Zeng",
+      "Xu Chen"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.HC"
+    ],
+    "id": "2612.36465v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Recent advances in Multimodal Large Language Models (MLLMs) have enabled mobile GUI agents to autonomously perform complex tasks.\n\n进一步看，论文的核心做法或实验重点可以概括为：However, existing agents predominantly follow the ReAct-based paradigm, repeatedly invoking MLLMs for perception, reasoning, and action generation, incurring substantial latency and token consumption.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory-augmented"
+    ],
+    "one_liner": "Recent advances in Multimodal Large Language Models (MLLMs) have enabled mobile GUI agents to autonomously perform complex tasks.",
+    "published": "2026-12-22",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, retrieval\n- 检索关键词命中：memory-augmented\n- 来源分类信息：cs.AI, cs.HC",
+    "slug": "execdroid-a-state-aware-compilation-and-execution-framework-for-efficient-mobile",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.36465v1",
+    "tags": [
+      "agent",
+      "retrieval"
+    ],
+    "title": "ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation",
+    "updated": "2026-12-22",
+    "url": "http://arxiv.org/abs/2612.36465v1",
+    "venue": ""
+  },
+  {
+    "abstract": "AI coworkers in a team's chat channels need one shared memory for many people over many months. The hard problem for that memory is conflict, not recall. A new fact on one topic can silently invalidate an older judgment on another, and two people can disagree. We present BeliefGraph, a memory layer that detects such cross-topic conflicts when a fact is written, independent of any query, and settles them under a contract, a rule file that each team writes. For one person the newest statement wins. Across people, both statements stay until a person decides, or a named owner of the topic wins. A language-model agent compares each new fact with facts on linked wiki pages, and deterministic code retires the losing fact and records the decision. On a corporate-finance benchmark with planted cross-topic conflicts, we score detection, resolution, serving, and answering separately, so a correct answer cannot hide an unrepaired memory. In the single-person setting, BeliefGraph detects 30 of 30 planted conflicts on the development set, durably repairs 27 of 30, and serves the corrected value without the outdated one in 26 of 30. On the comparison set it answers 28 of 30 contested questions correctly (93.3%) and recalls 89 of 90 ordinary facts (98.9%). The four compared memory systems either leave both values active or lose ordinary recall. BeliefGraph scores 164 of 199 (82%) on a public long-conversation benchmark. On a second benchmark of 20 two-person conflicts, it answers 20 of 20 questions correctly when a person decides and 19 of 20 when the topic owner decides, and it retires no fact without a recorded decision.",
+    "authors": [
+      "Jianhong Xin",
+      "Jake Schulte",
+      "Vinod Durairaj",
+      "Gary Chen",
+      "Rajeev Ranjan",
+      "Terry Ding",
+      "Juan Pablo De la Cruz Weinstein"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "id": "2612.36217v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, conversation, long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：AI coworkers in a team's chat channels need one shared memory for many people over many months.\n\n进一步看，论文的核心做法或实验重点可以概括为：The hard problem for that memory is conflict, not recall.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory"
+    ],
+    "one_liner": "AI coworkers in a team's chat channels need one shared memory for many people over many months.",
+    "published": "2026-12-22",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, conversation, long-term\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.CL, cs.AI",
+    "slug": "beliefgraph-query-independent-conflict-detection-and-resolution-for-long-term-ag",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.36217v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "conversation",
+      "long-term"
+    ],
+    "title": "BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory",
+    "updated": "2026-12-22",
+    "url": "http://arxiv.org/abs/2612.36217v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Workplace agents serving multiple users at once must gather evidence from colleagues' private silos under scarce attention budgets. We argue that shared memory here is decided upstream, at acquisition time. Asking narrowly for one user discards records needed by peers. Asking broadly and forwarding raw replies leaks peer records. We propose Verified Joint Inquiry (VJI), which asks wide and delivers narrow. A joint LLM planner issues one shared query per turn for several users, pooling replies in Shared Receipt Memory (L1). A deterministic, fail-closed relational router derives each user's Task-Scoped Working Memory (L2), attaching an audited certificate of declared-demand equivalence with zero raw fallback. Across all 47 eligible development-disjoint PeopleJoin-QA organizations at one query per turn, VJI beats batch individual planning by +9.31 pp (p=0.0006). This gain replicates across runs, payload fees, and a second model family. It narrows when three queries fit per turn or budgets relax, and reverses on wide-table multi-query schemas. On identical shared receipts, verified routing cuts cataloged exposure by 75.7% over raw forwarding and nearly halves tasks with same-table peer-row exposure left by column projection. It raises adversarial safe-accuracy on cataloged (+8.85 pp) and open-semantic (+16.81 pp) audits, with zero false deliveries across 5,575 empirical and 25,007 admitted fuzzing certificates (62,500 pairs, 40.01% acceptance). Against narrower single-task acquisition, pooling more L1 cells trades higher residual open-semantic disclosure for accuracy.",
+    "authors": [
+      "Xuhang Shi",
+      "Linyao Zheng",
+      "Zhifang Mao",
+      "Qianli Ma"
+    ],
+    "categories": [
+      "cs.IR",
+      "cs.CR"
+    ],
+    "id": "2612.29983v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Workplace agents serving multiple users at once must gather evidence from colleagues' private silos under scarce attention budgets.\n\n进一步看，论文的核心做法或实验重点可以概括为：We argue that shared memory here is decided upstream, at acquisition time.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "working memory"
+    ],
+    "one_liner": "Workplace agents serving multiple users at once must gather evidence from colleagues' private silos under scarce attention budgets.",
+    "published": "2026-12-18",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent\n- 检索关键词命中：working memory\n- 来源分类信息：cs.IR, cs.CR",
+    "slug": "ask-once-answer-many-rethinking-shared-memory-for-multi-user-agents-across-organ",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.29983v2",
+    "tags": [
+      "agent"
+    ],
+    "title": "Ask Once, Answer Many: Rethinking Shared Memory for Multi-User Agents Across Organizational Silos",
+    "updated": "2026-12-22",
+    "url": "http://arxiv.org/abs/2612.29983v2",
+    "venue": ""
+  },
+  {
     "abstract": "External memories enable large language model agents to reuse prior experience, improve exploration, and solve complex interactive tasks more effectively. However, relying on external memory makes agent performance dependent on retrieving appropriate memories, while noisy or conflicting guidance may lead to incorrect actions. Memory consolidation offers an alternative by selectively transferring experience that contributes to further policy improvement into model parameters, turning accumulated memories into reusable capabilities and reducing reliance on retrieval. The key challenge is to identify which memories remain useful for learning as training progresses, since a memory's usefulness in guiding a rollout does not necessarily translate into further improvement of the memory-free policy. We propose Consolidation of Memory into Parameters (CoMP), a selective memory consolidation framework that identifies memories whose induced updates can persistently improve the memory-free policy. CoMP uses memories to guide trajectory generation and reinforcement learning to consolidate useful behaviors, selecting memories based on whether their induced updates are compatible with memory-free policy improvement. Experiments on ALFWorld, WebShop, and ScienceWorld show that CoMP consistently improves memory-free performance over GRPO and memory-augmented baselines. Specifically, CoMP achieves relative improvements of up to 16.5% in ALFWorld average performance and 12.7% in WebShop task score over GRPO across model scales, while showing potential benefits for generalization to held-out tasks in ScienceWorld.",
     "authors": [
       "Yurui Chang",
