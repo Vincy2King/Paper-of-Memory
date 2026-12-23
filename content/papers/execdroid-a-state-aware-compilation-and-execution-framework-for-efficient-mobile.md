@@ -27,7 +27,7 @@ Recent advances in Multimodal Large Language Models (MLLMs) have enabled mobile 
 ## Why It Was Included
 - 来源：arXiv
 - 高亮主题命中：agent, retrieval
-- 检索关键词命中：memory-augmented
+- 检索关键词命中：memory augmented, memory-augmented
 - 来源分类信息：cs.AI, cs.HC
 
 ## Abstract Snapshot

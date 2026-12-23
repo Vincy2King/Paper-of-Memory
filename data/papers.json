@@ -1,5 +1,38 @@
 [
   {
+    "abstract": "Romantic AI companion platforms facilitate intimate disclosure and relational engagement, yet governance of the associated data and risks remains underexplored. To address this, we examine 42 romantic AI companionship apps through policy analysis, task-based UX/UI walkthroughs, and a user-facing traceability analysis comparing policy statements to observable interface features. We find that platforms retain broad authority while users receive fragmented control over conversations, memories, and downstream data use. Policy and implementation correspond more closely for routine account management than for relationship-specific controls. We also find that most policies did not recognize intimate interaction as generating distinctive data-protection needs, a pattern we term an intimacy recognition gap. These findings reveal an imbalance between users' relational agency to shape companion relationships and their governance agency to understand and influence how relationships are governed. We offer implications for relationship-sensitive controls, traceable commitments, and accountable governance of AI-mediated intimacy.",
+    "authors": [
+      "Xiao Zhan",
+      "Yifan Xu",
+      "Shijing He",
+      "Rongjun Ma",
+      "Jose Luis Martin-Navarro",
+      "Jose Such"
+    ],
+    "categories": [
+      "cs.HC",
+      "cs.CY"
+    ],
+    "id": "2612.36989v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `conversation` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Romantic AI companion platforms facilitate intimate disclosure and relational engagement, yet governance of the associated data and risks remains underexplored.\n\n进一步看，论文的核心做法或实验重点可以概括为：To address this, we examine 42 romantic AI companionship apps through policy analysis, task-based UX/UI walkthroughs, and a user-facing traceability analysis comparing policy statements to observable interface features.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "conversational memory"
+    ],
+    "one_liner": "Romantic AI companion platforms facilitate intimate disclosure and relational engagement, yet governance of the associated data and risks remains underexplored.",
+    "published": "2026-12-22",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：conversation\n- 检索关键词命中：conversational memory\n- 来源分类信息：cs.HC, cs.CY",
+    "slug": "the-intimacy-recognition-gap-tracing-policy-user-control-and-accountability-in-r",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.36989v1",
+    "tags": [
+      "conversation"
+    ],
+    "title": "The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps",
+    "updated": "2026-12-22",
+    "url": "http://arxiv.org/abs/2612.36989v1",
+    "venue": ""
+  },
+  {
     "abstract": "LLM agents must deliver relevant evidence from growing interaction histories within limited reader contexts. Preserved interactions can still be excluded during retrieval and context selection. TagGraph preserves source interactions and indexes them with grounded hierarchical Who, What, When, Where, Why, and Extra tags. Explicit candidate admission, ranking, and whole-body packing make evidence selection inspectable. Matched retrieval comparisons use frozen Qwen- and provisional Gemma-ingested LongMemEval-S-cleaned memories; some evaluation questions had informed earlier filter development. On 325 Qwen-ingested questions, TagGraph achieves 84.62% QA accuracy versus 76.62% for BM25, 74.46% for MiniLM dense retrieval, and 81.85% for hybrid. Baselines search the same notes with tags+body under a shared GPT-4.1-mini reader, judge, and context policy; mean source-body contexts are 5.8-6.0K tokens. Paired intervals support gains over BM25 and dense retrieval; the hybrid QA difference remains uncertain. Complete-evidence retrieval at top-12 improves over hybrid in both ingestion conditions. Tag-augmentation and all-notes controls support useful vocabulary and ordering signals; a vocabulary-preserving flat index reproduces candidate sets, while ancestor tag context helps ranking under some conditions. Most inspected LoCoMo failures occur after admission; historical ATANT traces identify blocked recovery. These results establish an evaluated memory-retrieval pipeline whose stage outputs connect performance to inspectable evidence-selection decisions.",
     "authors": [
       "Yu-Shu Chen",
@@ -33,6 +66,45 @@
     "venue": ""
   },
   {
+    "abstract": "In retrieval-augmented generation (RAG), knowledge conflicts arise when retrieved contexts disagree with each other or with the model's parametric memory. Reinforcement Learning with Verifiable Rewards (RLVR) has emerged as a standard approach to address such conflicts. However, existing RLVR-based methods are typically formulated under a single-conflict assumption. In realistic mixed-conflict settings where Inter-Context and Context-Memory co-exist, unified RLVR optimization does not distinguish conflict types. As a result, the type with stronger advantage signals dominates policy updates, leaving the other under-optimized and thus yielding imbalanced performance across conflict types. To address this challenge, we propose ReCon, a type-aware RLVR framework for balanced learning across Inter-Context and Context-Memory conflicts. Specifically, ReCon computes a step-level imbalance signal from type-wise mean absolute advantage and triggers resampling on the weaker conflict type. Instead of resampling from scratch, ReCon branches from informative failures. It selects an informative failed trajectory using uncertainty and closeness signals, then branches at an entropy-jump point, concentrating additional rollouts on critical reasoning decisions. Experiments show that ReCon yields stronger and more balanced performance across knowledge-conflict and multi-hop QA benchmarks, and also generalizing well under mixed-conflict settings.",
+    "authors": [
+      "Huipeng Ma",
+      "Dandan Song",
+      "Shaonan Ma",
+      "Changzhi Zhou",
+      "Jun Yang",
+      "Yuhang Tian",
+      "Luan Zhang",
+      "Chenhao Li",
+      "Xudong Li",
+      "Fang Xi",
+      "Guangyuan Feng"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2611.35803v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `benchmark, context, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：In retrieval-augmented generation (RAG), knowledge conflicts arise when retrieved contexts disagree with each other or with the model's parametric memory.\n\n进一步看，论文的核心做法或实验重点可以概括为：Reinforcement Learning with Verifiable Rewards (RLVR) has emerged as a standard approach to address such conflicts.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "context memory"
+    ],
+    "one_liner": "In retrieval-augmented generation (RAG), knowledge conflicts arise when retrieved contexts disagree with each other or with the model's parametric memory.",
+    "published": "2026-11-26",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：benchmark, context, retrieval\n- 检索关键词命中：context memory\n- 来源分类信息：cs.AI",
+    "slug": "recon-toward-balanced-learning-under-inter-context-and-context-memory-conflicts",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2611.35803v2",
+    "tags": [
+      "benchmark",
+      "context",
+      "retrieval"
+    ],
+    "title": "ReCon: Toward Balanced Learning under Inter-Context and Context-Memory Conflicts",
+    "updated": "2026-12-22",
+    "url": "http://arxiv.org/abs/2611.35803v2",
+    "venue": ""
+  },
+  {
     "abstract": "Long-running AI agents and large language model (LLM) based systems require persistent, evolving memory that spans sessions and interactions over time. This tutorial proposes and reviews the current long-term memory systems as a workload for multiple database systems (i.e. polyglot persistence systems). In particular, we propose to handle the storage and processing of long-term memories with five database paradigms, including knowledge graph databases, multi-model databases, spatiotemporal databases, probabilistic databases, and streaming databases. There are six tasks for long-term memory management, including consolidation, indexing, updating, compression, forgetting and retrieval. We discuss how to solve these six challenges of long-term memory with the five database systems. This tutorial will demonstrate two systems to show how to develop a polyglot database system to implement long-term memory. The tutorial targets researchers and practitioners who are interested in the synergy between AI agent memory and data management.",
     "authors": [
       "Yu Wang",
@@ -48,11 +120,12 @@
     "id": "2612.36815v1",
     "intro": "这篇论文被纳入仓库，是因为它和 `agent, compression, long-term, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Long-running AI agents and large language model (LLM) based systems require persistent, evolving memory that spans sessions and interactions over time.\n\n进一步看，论文的核心做法或实验重点可以概括为：This tutorial proposes and reviews the current long-term memory systems as a workload for multiple database systems (i.e. polyglot persistence systems).\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
     "matched_keywords": [
-      "agent memory"
+      "agent memory",
+      "long-term memory"
     ],
     "one_liner": "Long-running AI agents and large language model (LLM) based systems require persistent, evolving memory that spans sessions and interactions over time.",
     "published": "2026-12-22",
-    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, compression, long-term, retrieval\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.DB, cs.AI",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, compression, long-term, retrieval\n- 检索关键词命中：agent memory, long-term memory\n- 来源分类信息：cs.DB, cs.AI",
     "slug": "long-term-memory-as-a-database-workload-foundations-systems-and-research-frontie",
     "source": "arXiv",
     "source_key": "http://arxiv.org/abs/2612.36815v1",
@@ -65,6 +138,44 @@
     "title": "Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",
     "updated": "2026-12-22",
     "url": "http://arxiv.org/abs/2612.36815v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
+    "authors": [
+      "Heng You",
+      "Jinyi Liu",
+      "Haoran Li",
+      "Yuanliang Zhu",
+      "Hao Wei",
+      "Xiaoyong Chen",
+      "Qiyu Wu",
+      "Dong Li",
+      "Yan Zheng",
+      "Jianye Hao"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.37536v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control...\n\n进一步看，论文的核心做法或实验重点可以概括为：We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "long-term memory"
+    ],
+    "one_liner": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone...",
+    "published": "2026-12-22",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, long-term\n- 检索关键词命中：long-term memory\n- 来源分类信息：cs.AI",
+    "slug": "learning-what-to-remember-dedicated-memory-writers-for-long-term-ai-agents",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.37536v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "long-term"
+    ],
+    "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+    "updated": "2026-12-22",
+    "url": "http://arxiv.org/abs/2612.37536v1",
     "venue": ""
   },
   {
@@ -82,11 +193,12 @@
     "id": "2612.36465v1",
     "intro": "这篇论文被纳入仓库，是因为它和 `agent, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Recent advances in Multimodal Large Language Models (MLLMs) have enabled mobile GUI agents to autonomously perform complex tasks.\n\n进一步看，论文的核心做法或实验重点可以概括为：However, existing agents predominantly follow the ReAct-based paradigm, repeatedly invoking MLLMs for perception, reasoning, and action generation, incurring substantial latency and token consumption.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
     "matched_keywords": [
+      "memory augmented",
       "memory-augmented"
     ],
     "one_liner": "Recent advances in Multimodal Large Language Models (MLLMs) have enabled mobile GUI agents to autonomously perform complex tasks.",
     "published": "2026-12-22",
-    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, retrieval\n- 检索关键词命中：memory-augmented\n- 来源分类信息：cs.AI, cs.HC",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, retrieval\n- 检索关键词命中：memory augmented, memory-augmented\n- 来源分类信息：cs.AI, cs.HC",
     "slug": "execdroid-a-state-aware-compilation-and-execution-framework-for-efficient-mobile",
     "source": "arXiv",
     "source_key": "http://arxiv.org/abs/2612.36465v1",
@@ -137,6 +249,34 @@
     "venue": ""
   },
   {
+    "abstract": "Autoregressive language models condition on a fixed input per turn and define no distribution over whether to act at a given moment. End-to-end embodied models couple cognition and motor control: action-space changes may require retraining, and running the full model on every observation slows response. We address both by organizing computation and learning by physical time scales: semantic decisions span sub-second to tens of seconds across devices, motor control needs millisecond, mechanism-specific feedback, and each receives learning signals at a different rate. We introduce the Brain-Body Model (BBM), separating a cloud brain from edge bodies across a single timestamped, full-duplex event stream. Its main loop, the cerebellum, is a clock-driven decoder reading the active window and retrieved memories each tick to model a distribution over action sets: the empty set means silence, deferring to slow reasoning is a symbol in the same output space, and outcomes return asynchronously as events. The cerebrum (slow reasoning) and hippocampus (memory) share the same parameters. Bodies close control loops locally and learn continually during execution, leaving the brain unchanged as bodies attach, swap, or become skilled. Initialized from a 35B-class multimodal language model, our reference implementation realizes part of BBM (implemented and design parts are marked). With only the cerebellum at 1 tick/s, all 420 silent ticks of 450 yield legal action sets within one period at 0.6 s median latency (the 30 deferral ticks are illegal without the slow path). Connected to an event-level simulated phone and a simulated arm, one brain completes 30/30 trials each of mid-flight stopping and pre-attachment instructions; alone, a body raises new-scene grasp success from 64.6% to 99.7% in 144 executions.",
+    "authors": [
+      "Haoran Lv",
+      "Yongchang Yu",
+      "Manqin Wang",
+      "Chengjin Ni"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.36600v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `memory research` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Autoregressive language models condition on a fixed input per turn and define no distribution over whether to act at a given moment.\n\n进一步看，论文的核心做法或实验重点可以概括为：End-to-end embodied models couple cognition and motor control: action-space changes may require retraining, and running the full model on every observation slows response.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "retrieval memory"
+    ],
+    "one_liner": "Autoregressive language models condition on a fixed input per turn and define no distribution over whether to act at a given moment.",
+    "published": "2026-12-22",
+    "relevance": "- 来源：arXiv\n- 检索关键词命中：retrieval memory\n- 来源分类信息：cs.AI",
+    "slug": "bbm-brain-body-models-for-real-time-embodied-intelligence",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.36600v1",
+    "tags": [],
+    "title": "BBM: Brain-Body Models for Real-Time Embodied Intelligence",
+    "updated": "2026-12-22",
+    "url": "http://arxiv.org/abs/2612.36600v1",
+    "venue": ""
+  },
+  {
     "abstract": "Workplace agents serving multiple users at once must gather evidence from colleagues' private silos under scarce attention budgets. We argue that shared memory here is decided upstream, at acquisition time. Asking narrowly for one user discards records needed by peers. Asking broadly and forwarding raw replies leaks peer records. We propose Verified Joint Inquiry (VJI), which asks wide and delivers narrow. A joint LLM planner issues one shared query per turn for several users, pooling replies in Shared Receipt Memory (L1). A deterministic, fail-closed relational router derives each user's Task-Scoped Working Memory (L2), attaching an audited certificate of declared-demand equivalence with zero raw fallback. Across all 47 eligible development-disjoint PeopleJoin-QA organizations at one query per turn, VJI beats batch individual planning by +9.31 pp (p=0.0006). This gain replicates across runs, payload fees, and a second model family. It narrows when three queries fit per turn or budgets relax, and reverses on wide-table multi-query schemas. On identical shared receipts, verified routing cuts cataloged exposure by 75.7% over raw forwarding and nearly halves tasks with same-table peer-row exposure left by column projection. It raises adversarial safe-accuracy on cataloged (+8.85 pp) and open-semantic (+16.81 pp) audits, with zero false deliveries across 5,575 empirical and 25,007 admitted fuzzing certificates (62,500 pairs, 40.01% acceptance). Against narrower single-task acquisition, pooling more L1 cells trades higher residual open-semantic disclosure for accuracy.",
     "authors": [
       "Xuhang Shi",
@@ -165,6 +305,36 @@
     "title": "Ask Once, Answer Many: Rethinking Shared Memory for Multi-User Agents Across Organizational Silos",
     "updated": "2026-12-22",
     "url": "http://arxiv.org/abs/2612.29983v2",
+    "venue": ""
+  },
+  {
+    "abstract": "Partial wave analysis (PWA) is an essential tool in the study of hadron spectroscopy, enabling determinations of the quantum numbers, masses, widths, and couplings of hadron states by fitting coherent amplitude models to data. With increasing data statistics and model complexity, PWA becomes time-consuming and computationally demanding, posing a major challenge for conventional expert-driven analyses. We present \\texttt{Auto-PWA}, a goal-driven agentic AI framework in which a large language model (LLM) autonomously performs PWA through an iterative loop of model selection, fitting, and physics validation. A deterministic gate enforces the symmetries and conservation laws for each proposed model and supplies guidance from a knowledge base, while a persistent memory maintains the analysis status across successive rounds. In three blind truth level channels of increasing complexity, \\texttt{Auto-PWA} reconstructs the correct partial wave models from an empty configuration without human intervention. A controlled comparison shows that both the knowledge base guidance and the memory contribute to reliable autonomous model selection. \\texttt{Auto-PWA} thus bridges the capability gap between a general-purpose LLM and the specialised task of PWA, providing an approach to accelerating data analyses.",
+    "authors": [
+      "Benhou Xiang",
+      "Shuangshi Fang",
+      "Beijiang Liu"
+    ],
+    "categories": [
+      "cs.AI",
+      "hep-ex"
+    ],
+    "id": "2612.37520v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Partial wave analysis (PWA) is an essential tool in the study of hadron spectroscopy, enabling determinations of the quantum numbers, masses, widths, and couplings of hadron states by fitting coherent amplitude models...\n\n进一步看，论文的核心做法或实验重点可以概括为：With increasing data statistics and model complexity, PWA becomes time-consuming and computationally demanding, posing a major challenge for conventional expert-driven analyses.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "persistent memory"
+    ],
+    "one_liner": "Partial wave analysis (PWA) is an essential tool in the study of hadron spectroscopy, enabling determinations of the quantum numbers, masses, widths, and couplings of hadron...",
+    "published": "2026-12-22",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent\n- 检索关键词命中：persistent memory\n- 来源分类信息：cs.AI, hep-ex",
+    "slug": "a-goal-driven-agentic-ai-framework-for-autonomous-partial-wave-analysis",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.37520v1",
+    "tags": [
+      "agent"
+    ],
+    "title": "A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis",
+    "updated": "2026-12-22",
+    "url": "http://arxiv.org/abs/2612.37520v1",
     "venue": ""
   },
   {

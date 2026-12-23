@@ -27,7 +27,7 @@ Long-running AI agents and large language model (LLM) based systems require pers
 ## Why It Was Included
 - 来源：arXiv
 - 高亮主题命中：agent, compression, long-term, retrieval
-- 检索关键词命中：agent memory
+- 检索关键词命中：agent memory, long-term memory
 - 来源分类信息：cs.DB, cs.AI
 
 ## Abstract Snapshot

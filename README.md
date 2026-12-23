@@ -39,24 +39,29 @@ python3 scripts/update_papers.py --build-only
 
 ## Repository Snapshot
 
-- Total tracked papers: **1971**
+- Total tracked papers: **1976**
 - Last generated: **2026-12-23**
 
 ## Papers by Source
 
 - ACL Anthology: **24**
-- arXiv: **1801**
+- arXiv: **1806**
 - OpenReview: **146**
 
 ## Latest Papers
 
 | Date | Source | Paper | Tags |
 | --- | --- | --- | --- |
+| 2026-12-22 | arXiv | [The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps](content/papers/the-intimacy-recognition-gap-tracing-policy-user-control-and-accountability-in-r.md) | conversation |
 | 2026-12-22 | arXiv | [TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval](content/papers/taggraph-v2-hierarchical-5w-filtering-for-auditable-agent-memory-retrieval.md) | agent, context, retrieval |
+| 2026-12-22 | arXiv | [ReCon: Toward Balanced Learning under Inter-Context and Context-Memory Conflicts](content/papers/recon-toward-balanced-learning-under-inter-context-and-context-memory-conflicts.md) | benchmark, context, retrieval |
 | 2026-12-22 | arXiv | [Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers](content/papers/long-term-memory-as-a-database-workload-foundations-systems-and-research-frontie.md) | agent, compression, long-term |
+| 2026-12-22 | arXiv | [Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents](content/papers/learning-what-to-remember-dedicated-memory-writers-for-long-term-ai-agents.md) | agent, benchmark, long-term |
 | 2026-12-22 | arXiv | [ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation](content/papers/execdroid-a-state-aware-compilation-and-execution-framework-for-efficient-mobile.md) | agent, retrieval |
 | 2026-12-22 | arXiv | [BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory](content/papers/beliefgraph-query-independent-conflict-detection-and-resolution-for-long-term-ag.md) | agent, benchmark, conversation |
+| 2026-12-22 | arXiv | [BBM: Brain-Body Models for Real-Time Embodied Intelligence](content/papers/bbm-brain-body-models-for-real-time-embodied-intelligence.md) | memory |
 | 2026-12-22 | arXiv | [Ask Once, Answer Many: Rethinking Shared Memory for Multi-User Agents Across Organizational Silos](content/papers/ask-once-answer-many-rethinking-shared-memory-for-multi-user-agents-across-organ.md) | agent |
+| 2026-12-22 | arXiv | [A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis](content/papers/a-goal-driven-agentic-ai-framework-for-autonomous-partial-wave-analysis.md) | agent |
 | 2026-12-21 | arXiv | [Which Memories Are Worth Consolidating? Selective Memory Consolidation for Language Model Agents](content/papers/which-memories-are-worth-consolidating-selective-memory-consolidation-for-langua.md) | agent, retrieval |
 | 2026-12-21 | arXiv | [Where Thought Meets the World: Anatomy of Embodied Agent Harnesses](content/papers/where-thought-meets-the-world-anatomy-of-embodied-agent-harnesses.md) | agent, benchmark, episodic |
 | 2026-12-21 | arXiv | [T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory](content/papers/t-mem-version-aware-evidence-retrieval-for-long-term-llm-agent-memory.md) | agent, context, long-term |
@@ -67,11 +72,6 @@ python3 scripts/update_papers.py --build-only
 | 2026-12-21 | arXiv | [KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses](content/papers/kirolean-lean-checked-contracts-for-context-memory-and-tool-use-in-agent-harness.md) | agent, context |
 | 2026-12-21 | arXiv | [BranchMem: A Shared Page Pool for Efficient Reads in Branching Databases](content/papers/branchmem-a-shared-page-pool-for-efficient-reads-in-branching-databases.md) | agent |
 | 2026-12-21 | arXiv | [Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration](content/papers/autonomous-agentic-learning-of-manipulation-skills-from-a-single-teleoperation-d.md) | agent |
-| 2026-12-20 | arXiv | [ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels](content/papers/zipsradamw-masterless-4-bit-adamw-via-emb32-ln32-protection-zero-division-precon.md) | persistent memory |
-| 2026-12-20 | arXiv | [Recall Is Not Enough: Two Small-Scale Diagnostics of Unprompted Personal-Memory Use in LLMs](content/papers/recall-is-not-enough-two-small-scale-diagnostics-of-unprompted-personal-memory-u.md) | context, long-term |
-| 2026-12-20 | arXiv | [QMemBench: Benchmarking Query-Conditioned Agent Memory for Personalized E-Commerce](content/papers/qmembench-benchmarking-query-conditioned-agent-memory-for-personalized-e-commerc.md) | agent, benchmark |
-| 2026-12-20 | arXiv | [NexKV: Cost-Efficient Long-Context LLM Serving with SmartNIC-Based Context Memory Storage](content/papers/nexkv-cost-efficient-long-context-llm-serving-with-smartnic-based-context-memory.md) | context, retrieval |
-| 2026-12-20 | arXiv | [MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates](content/papers/memdelta-learning-long-term-parametric-memory-for-llm-agents-through-selective-d.md) | agent, benchmark, long-term |
 
 ## Suggested GitHub Setup
 
