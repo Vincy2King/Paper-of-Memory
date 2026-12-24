@@ -39,19 +39,22 @@ python3 scripts/update_papers.py --build-only
 
 ## Repository Snapshot
 
-- Total tracked papers: **1976**
-- Last generated: **2026-12-23**
+- Total tracked papers: **1979**
+- Last generated: **2026-12-24**
 
 ## Papers by Source
 
 - ACL Anthology: **24**
-- arXiv: **1806**
+- arXiv: **1809**
 - OpenReview: **146**
 
 ## Latest Papers
 
 | Date | Source | Paper | Tags |
 | --- | --- | --- | --- |
+| 2026-12-23 | arXiv | [When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments](content/papers/when-useful-experience-fails-silently-applicability-boundaries-and-selective-ada.md) | agent |
+| 2026-12-23 | arXiv | [Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents](content/papers/some-things-are-best-left-remembered-the-privacy-cost-of-forgetting-in-ai-agents.md) | agent, benchmark |
+| 2026-12-23 | arXiv | [Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](content/papers/memory-as-program-should-agents-run-their-experience-instead-of-rereading-it.md) | agent, context, retrieval |
 | 2026-12-22 | arXiv | [The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps](content/papers/the-intimacy-recognition-gap-tracing-policy-user-control-and-accountability-in-r.md) | conversation |
 | 2026-12-22 | arXiv | [TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval](content/papers/taggraph-v2-hierarchical-5w-filtering-for-auditable-agent-memory-retrieval.md) | agent, context, retrieval |
 | 2026-12-22 | arXiv | [ReCon: Toward Balanced Learning under Inter-Context and Context-Memory Conflicts](content/papers/recon-toward-balanced-learning-under-inter-context-and-context-memory-conflicts.md) | benchmark, context, retrieval |
@@ -69,9 +72,6 @@ python3 scripts/update_papers.py --build-only
 | 2026-12-21 | arXiv | [SOLM: Self-Organizing Lattice Memory for LLM Agents](content/papers/solm-self-organizing-lattice-memory-for-llm-agents.md) | agent, context, long-term |
 | 2026-12-21 | arXiv | [RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory](content/papers/repeatmem-scope-aware-retrieval-for-scope-complete-queries-in-long-horizon-agent.md) | agent, benchmark, context |
 | 2026-12-21 | arXiv | [Rashomon Recall: What Makes a Memory System Win, Architecture or Benchmark?](content/papers/rashomon-recall-what-makes-a-memory-system-win-architecture-or-benchmark.md) | benchmark, conversation |
-| 2026-12-21 | arXiv | [KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses](content/papers/kirolean-lean-checked-contracts-for-context-memory-and-tool-use-in-agent-harness.md) | agent, context |
-| 2026-12-21 | arXiv | [BranchMem: A Shared Page Pool for Efficient Reads in Branching Databases](content/papers/branchmem-a-shared-page-pool-for-efficient-reads-in-branching-databases.md) | agent |
-| 2026-12-21 | arXiv | [Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration](content/papers/autonomous-agentic-learning-of-manipulation-skills-from-a-single-teleoperation-d.md) | agent |
 
 ## Suggested GitHub Setup
 
