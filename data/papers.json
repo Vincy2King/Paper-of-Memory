@@ -29,6 +29,104 @@
     "venue": ""
   },
   {
+    "abstract": "Advances in large language models (LLMs) and retrieval-augmented generation (RAG) have made grounded question answering widely practical. In enterprise settings, a natural application is supporting decision-making over meeting archives. Such archives face two distinct retrieval needs: gathering broad evidence across meetings, and finding historical precedents from a current situation and task alone. Unstructured summaries blend context, actions, and outcomes into one vector, whereas open entity-relation graphs add extraction and LLM cost without fixed type boundaries. We study a Schema-Fixed, Content-Open neuro-symbolic episodic memory that structures episodes into utterance-grounded Situation ($S$), Task ($T$), Action ($A$), and Result ($R$) types, forming the STAR schema, and extracts STAR-typed concept tags separately from $S$ and $T$ at write time. Across two within-series dense-retrieval benchmarks on 55 International Computer Science Institute (ICSI) meetings totaling 1,145 episodes, structuring reveals a task- and budget-dependent trade-off. For broad evidence gathering, unstructured summaries achieved the highest criterion recall under dense retrieval at the largest retrieval budget we tested, whereas BM25 and hybrid search showed no such advantage. In an exploratory precedent-retrieval study, combining episode text with concept tags from STAR's $S$ and $T$ fields achieved the highest Recall@1 in our main comparison. STAR $S,T$ tags also substantially beat untyped summary tags, and swapping $S,T$ alignments reduced Recall@1. These results suggest typed schemas best serve queries targeting specific episode parts, while unstructured text remains a strong default for broad dense evidence gathering. Finally, we share an enterprise use case and preliminary expert evaluation on real organizational decision-support data.",
+    "authors": [
+      "Takumi Yamaguchi",
+      "Kazuki Takasan",
+      "Daisuke Hashimoto"
+    ],
+    "categories": [
+      "cs.IR",
+      "cs.AI"
+    ],
+    "id": "2612.38552v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `benchmark, context, episodic, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Advances in large language models (LLMs) and retrieval-augmented generation (RAG) have made grounded question answering widely practical.\n\n进一步看，论文的核心做法或实验重点可以概括为：In enterprise settings, a natural application is supporting decision-making over meeting archives.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "episodic memory"
+    ],
+    "one_liner": "Advances in large language models (LLMs) and retrieval-augmented generation (RAG) have made grounded question answering widely practical.",
+    "published": "2026-12-23",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：benchmark, context, episodic, retrieval\n- 检索关键词命中：episodic memory\n- 来源分类信息：cs.IR, cs.AI",
+    "slug": "when-does-symbolic-structure-help-retrieval-from-meeting-archives-comparing-evid",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.38552v1",
+    "tags": [
+      "benchmark",
+      "context",
+      "episodic",
+      "retrieval"
+    ],
+    "title": "When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search",
+    "updated": "2026-12-23",
+    "url": "http://arxiv.org/abs/2612.38552v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Understanding how biological and artificial networks use information requires knowing which changes in neural activity affect behaviour. During working memory, activity can change while the remembered item remains the same. What must that activity preserve for recall? We combined observations of recurrent neural networks with targeted perturbations. Before training, networks reported the cue at chance. Yet decoders identified the cue, and trial-specific fluctuations predicted subsequent activity. After training, recombining state components across trials with the same cue preserved recall. Displacements toward another cue impaired recall more than equally large random displacements. For continuous memory, displacements along the direction encoding the remembered angle shifted reports more than orthogonal displacements of equal length. Leaky and gated networks showed nearly identical sensitivity despite a tenfold difference in estimated transverse relaxation time. These findings suggest comparing responses to matched perturbations to identify which distinctions different networks preserve for recall.",
+    "authors": [
+      "Daison Darlan",
+      "Adeyinka Adedigba",
+      "Rammohan Mallipeddi"
+    ],
+    "categories": [
+      "cs.NE",
+      "cs.LG"
+    ],
+    "id": "2612.10343v3",
+    "intro": "这篇论文被纳入仓库，是因为它和 `working memory` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Understanding how biological and artificial networks use information requires knowing which changes in neural activity affect behaviour.\n\n进一步看，论文的核心做法或实验重点可以概括为：During working memory, activity can change while the remembered item remains the same.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "working memory"
+    ],
+    "one_liner": "Understanding how biological and artificial networks use information requires knowing which changes in neural activity affect behaviour.",
+    "published": "2026-12-07",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：working memory\n- 检索关键词命中：working memory\n- 来源分类信息：cs.NE, cs.LG",
+    "slug": "what-a-recurrent-neural-population-must-preserve-to-remember",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.10343v3",
+    "tags": [
+      "working memory"
+    ],
+    "title": "What a recurrent neural population must preserve to remember",
+    "updated": "2026-12-23",
+    "url": "http://arxiv.org/abs/2612.10343v3",
+    "venue": ""
+  },
+  {
+    "abstract": "Agentic memory is critical for accumulating and reusing experience in LLM agents across long interaction horizons and related tasks. While latent-memory approaches offer a compact representation of such experience without incurring additional context overhead, existing methods are designed to encode transient in-context states or rely on pre-trained modules that remain fixed at test time to inject experiential representations. Consequently, an effective mechanism for continually refining reusable latent memory from execution experience is still missing in current agents.To this end, we propose TIMA, a framework for test-time internalization that enables agents to acquire and update latent memory during interaction. TIMA couples a memory-augmented agent loop with an online-updated Internalizer and an Internalizer Bank for retrieval and continual refinement across episodes. Through self-supervised updates derived from execution trajectories, TIMA progressively encodes task-relevant solving patterns into compact latent memory, enabling both within-episode adaptation and cross-episode transfer. Extensive experiments across eight benchmarks show that TIMA consistently outperforms strong baselines, surpassing A-Mem by up to 50.8% and latent-memory baselines such as MemGen and Titans by up to 4.47%-15.96%. Further analysis indicates that the learned latent memory remains stable under continual updates, generalizes well out of distribution, and exhibits interpretable clustering structure across Internalizers.",
+    "authors": [
+      "Xiaohang Sui",
+      "Yongjian Fu",
+      "Yizhe Zhao",
+      "Sheng Yue",
+      "Ju Ren"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2611.35707v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, context, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Agentic memory is critical for accumulating and reusing experience in LLM agents across long interaction horizons and related tasks.\n\n进一步看，论文的核心做法或实验重点可以概括为：While latent-memory approaches offer a compact representation of such experience without incurring additional context overhead, existing methods are designed to encode transient in-context states or rely on pre-...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory augmented",
+      "memory-augmented"
+    ],
+    "one_liner": "Agentic memory is critical for accumulating and reusing experience in LLM agents across long interaction horizons and related tasks.",
+    "published": "2026-11-26",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, context, retrieval\n- 检索关键词命中：memory augmented, memory-augmented\n- 来源分类信息：cs.AI",
+    "slug": "tima-test-time-internalization-for-agentic-memory",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2611.35707v2",
+    "tags": [
+      "agent",
+      "benchmark",
+      "context",
+      "retrieval"
+    ],
+    "title": "TIMA: Test-Time Internalization for Agentic Memory",
+    "updated": "2026-12-23",
+    "url": "http://arxiv.org/abs/2611.35707v2",
+    "venue": ""
+  },
+  {
     "abstract": "Language-model agents now act for the same user again and again, on services that keep a linked record of every choice. Deleting the agent's memory is the standard way to protect the user. We show that, against a service that links choices, deletion can reveal more than keeping the memory, because it also resets the randomness that kept the agent's choices consistent. We define this price of forgetting, the extra leakage of exact deletion, in bits. We prove that, when sessions repeat the same task, a tool storing only a secret seed independent of the user avoids it, and that a memory that only copies past choices never makes deletion worse than having no memory; Lean checks the main steps. Across nine models, three environments built on published agent benchmarks and memories written with the prompts of two deployed memory systems, deleting the memory halfway through fifteen sessions lets the service see 0.35 (95% interval 0.32-0.38) more of the user's three to five acceptable options than keeping it, when the user asks for a repeat purchase and result lists are reordered between sessions. Memory systems should therefore delete the user's data and keep the seed.",
     "authors": [
       "Igor Santos-Grueiro"
@@ -56,6 +154,38 @@
     "title": "Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents",
     "updated": "2026-12-23",
     "url": "http://arxiv.org/abs/2612.39085v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Existing multimodal memory frameworks often retrieve relevant frames yet still misidentify the target referent, misread endpoint states, or misjudge the temporal predicate when generating or verifying natural-language claims over sparse longitudinal observations---where acquisition shifts, shifted spatial references, and unobserved intervals constrain what a statement can entail. We introduce HASTE, a cross-domain benchmark that disentangles historical retrieval from linguistic and evidential comprehension across multi-domain trajectory reporting, claim-level verification, and minimal-pair contrasts over paraphrases, spatial referents, and temporal predicates. We further propose STEM, which checks acquisition and semantic compatibility, grounds each referent at individual visits, and tests temporal predicates against the observed states. Across seven backbones, STEM improves temporal accuracy and key-event coverage on HASTE-Report, outperforms the compared memory baselines on MemEye token F1 and ChronoBench OCM exact interval accuracy, and reduces spatial-reference and temporal-predicate errors.",
+    "authors": [
+      "Han Wu",
+      "Hongyu Chen",
+      "Hongyan Zhang"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.CV"
+    ],
+    "id": "2612.03803v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `benchmark, episodic, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Existing multimodal memory frameworks often retrieve relevant frames yet still misidentify the target referent, misread endpoint states, or misjudge the temporal predicate when generating or verifying natural-language...\n\n进一步看，论文的核心做法或实验重点可以概括为：We introduce HASTE, a cross-domain benchmark that disentangles historical retrieval from linguistic and evidential comprehension across multi-domain trajectory reporting, claim-level verification, and minimal-pair...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "episodic memory"
+    ],
+    "one_liner": "Existing multimodal memory frameworks often retrieve relevant frames yet still misidentify the target referent, misread endpoint states, or misjudge the temporal predicate when...",
+    "published": "2026-12-02",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：benchmark, episodic, retrieval\n- 检索关键词命中：episodic memory\n- 来源分类信息：cs.AI, cs.CV",
+    "slug": "stem-active-abductive-reasoning-for-long-horizon-sparse-state-evolution-via-spat",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.03803v2",
+    "tags": [
+      "benchmark",
+      "episodic",
+      "retrieval"
+    ],
+    "title": "STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory",
+    "updated": "2026-12-23",
+    "url": "http://arxiv.org/abs/2612.03803v2",
     "venue": ""
   },
   {
@@ -90,6 +220,96 @@
     "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
     "updated": "2026-12-23",
     "url": "http://arxiv.org/abs/2612.38570v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Long-horizon agents accumulate experience, yet competition among stored memories can make useful evidence difficult to retrieve. We formulate Memory Index Evolution, the problem of adapting future access to retained experience from retrieval history. Our method, Adaptive Memory Index Evolution (AMIE), learns which retrieved memories interfere with the current query and accumulates selective suppression actions into bounded per-memory weights. The resulting state changes future rankings while preserving stored content and host parameters. Across five retrieval systems and three benchmarks, trained AMIE improves downstream F1 or accuracy in all 15 comparisons by 0.70-3.37 percentage points (up to 25% relative) and improves retrieval in all 10 evaluated comparisons. Analyses of retrieval competition show that an agent can recover evidence it has never retrieved before by demoting familiar competitors. Counting retrievals already provides a useful update signal; semantic selection helps retain access to frequently needed evidence.",
+    "authors": [
+      "Yuntong Hu",
+      "Tongli Su",
+      "Yuanfu Sun",
+      "Shuo Ma",
+      "Qiaoyu Tan",
+      "Liang Zhao"
+    ],
+    "categories": [
+      "cs.LG"
+    ],
+    "id": "2610.34977v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Long-horizon agents accumulate experience, yet competition among stored memories can make useful evidence difficult to retrieve.\n\n进一步看，论文的核心做法或实验重点可以概括为：We formulate Memory Index Evolution, the problem of adapting future access to retained experience from retrieval history.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "retrieval memory"
+    ],
+    "one_liner": "Long-horizon agents accumulate experience, yet competition among stored memories can make useful evidence difficult to retrieve.",
+    "published": "2026-10-26",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, retrieval\n- 检索关键词命中：retrieval memory\n- 来源分类信息：cs.LG",
+    "slug": "adaptive-memory-index-evolution-for-agents",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2610.34977v2",
+    "tags": [
+      "agent",
+      "benchmark",
+      "retrieval"
+    ],
+    "title": "Adaptive Memory Index Evolution for Agents",
+    "updated": "2026-12-23",
+    "url": "http://arxiv.org/abs/2610.34977v2",
+    "venue": ""
+  },
+  {
+    "abstract": "Independently trained language models share compatible geometry for static factual knowledge, yet dynamic working memory (binding entities to mutable contextual roles) relies on low-rank representations whose underlying circuits vary across architectures. We ask whether independent models still converge on a shared causal interface for updating contextual state. Using role-contrast Procrustes alignment ($Φ_{\\mathrm{bind}}$), a closed-form scaled-orthogonal map fitted to residual differences for the same entity across roles, we test whether a mapped donor edit substitutes for a recipient's native counterfactual intervention. Across five 7B-12B families and 1.7B-30.5B scales spanning 2.5x residual width, $Φ_{\\mathrm{bind}}$ matches recipient-native edits across four core binding tasks (53-75% flip rates), tracks logical roles over surface order, and generalizes zero-shot to updating a seen role with an unseen fourth role. This binding subspace saturates by rank 32, survives erasing the top-128 semantic directions, and exhibits a functional double dissociation from entity-key alignment on factual versus contextual two-hop tasks. Transfer holds without self-attention (Mamba, RWKV-7), across sparse MoE (Qwen3-30B-A3B), across weight-tied looped depth (Ouro-2.6B) and their combination (Inkling-2-Mini), and without rotation across autoregressive post-training lineages. Finally, comparing from-scratch (LLaDA-1.5) and autoregressive-initialized (Dream-7B) masked-diffusion models shows that iterative denoising retains a compatible interface once edits persist across steps instead of being overwritten after a single pass. Representational convergence extends from static knowledge to a shared causal interface for dynamic working memory across modern sequence-modeling paradigms. Code and data are available at https://github.com/XrazyMee/shared-causal-binding-interface.",
+    "authors": [
+      "Xinlong Xu",
+      "Yoshua Y. Li"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "id": "2612.32943v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Independently trained language models share compatible geometry for static factual knowledge, yet dynamic working memory (binding entities to mutable contextual roles) relies on low-rank representations whose...\n\n进一步看，论文的核心做法或实验重点可以概括为：We ask whether independent models still converge on a shared causal interface for updating contextual state.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "working memory"
+    ],
+    "one_liner": "Independently trained language models share compatible geometry for static factual knowledge, yet dynamic working memory (binding entities to mutable contextual roles) relies on...",
+    "published": "2026-12-20",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：context\n- 检索关键词命中：working memory\n- 来源分类信息：cs.CL, cs.AI",
+    "slug": "a-shared-causal-interface-for-variable-binding-across-language-model-architectur",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.32943v2",
+    "tags": [
+      "context"
+    ],
+    "title": "A Shared Causal Interface for Variable Binding Across Language Model Architectures",
+    "updated": "2026-12-23",
+    "url": "http://arxiv.org/abs/2612.32943v2",
+    "venue": ""
+  },
+  {
+    "abstract": "Most 4-bit AdamW optimizers compress optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0 baseline, updated through v0.2.7; pure Python/Triton, zero C++ extensions, Apache-2.0), which eliminates the FP32 master copy on dense 2D blocks while keeping full elementwise second moments across CUDA (SM75/SM80/SM120) and ROCm 6.4. Emb32/LN32 retains sparse embeddings and 1D norms in FP32 with unbiased BF16 stochastic rounding (SR) on 2D weights, yielding 3.10-3.70 B/p persistent storage (1.06 B/p block-128 NF4/Dyn4 state; 3.1071 B/p at 6.74B), zero-division Dyn4 SR (0 mismatches over 16.78M elements, 0 spills, Philox-7), and 2D-only Cautious masking protecting untied lm_head layers. On RTX PRO 6000 SM120, opt.step() beats fused FP32 AdamW across 124M-3.48B (1.65x-2.68x) and torchao 4-bit by 4.73x-14.3x up to 6.74B (fused AdamW OOMs 96 GB); 6.74B fits on 24 GB via CPUOffloadZipSR + step-in-backward (17.79 GiB reserved). A 2x2 SM120 ablation isolates Cautious-2D gains of -0.0732 nat (124M) and -0.1259 nat (774M). Version 2 adds v0.1.1-v0.2.7 updates: RX 7800 XT ROCm 6.4 improves from 0.779x/0.825x (v0.1.0 Wave64 spill) to 2.52x/2.41x with 0 spills; 0 B GPU HostPolyakEMA lowers 124M LAMBADA PPL 120.53->115.15 (1204/5153 vs FP32 1205/5153); 3-seed A100 vs torchao AdamW4bit (BF16 SR) at 3.6991 B/p shows 2.24x in-loop speedup, D1 +0.032 nats (tracks FP32 5.1772 vs 5.1758), D2 -0.062 nats, plus v0.2.7 _mt_cache fix (-2.18 GiB at 1.5B on ROCm). Three-domain results: Gemma-4-E2B RLVR 2-seed tie (85.5% vs 85.5%), Qwen3.5-4B full-FT 73.5->34.7 GiB (497 vs 533 ms LoRA r=16, 58 MB LoRA export), FLUX.1-schnell 11.89B in 81.9 GiB (96 GB GPU, 357 MB export), and PushT 76M (580.3->153.9 MiB opt state, ~1.95x slower BF16 Conv1d caveat). Code: https://github.com/a2o-labs/zipsr-adamw",
+    "authors": [
+      "Lngel Kyo"
+    ],
+    "categories": [
+      "cs.LG"
+    ],
+    "id": "2612.32866v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `persistent memory` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Most 4-bit AdamW optimizers compress optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p.\n\n进一步看，论文的核心做法或实验重点可以概括为：We present ZipSRAdamW (v0.1.0 baseline, updated through v0.2.7; pure Python/Triton, zero C++ extensions, Apache-2.0), which eliminates the FP32 master copy on dense 2D blocks while keeping full elementwise second...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "persistent memory"
+    ],
+    "one_liner": "Most 4-bit AdamW optimizers compress optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p.",
+    "published": "2026-12-20",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：persistent memory\n- 检索关键词命中：persistent memory\n- 来源分类信息：cs.LG",
+    "slug": "zipsradamw-masterless-4-bit-adamw-via-emb32-ln32-protection-zero-division-precon",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.32866v2",
+    "tags": [
+      "persistent memory"
+    ],
+    "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
+    "updated": "2026-12-22",
+    "url": "http://arxiv.org/abs/2612.32866v2",
     "venue": ""
   },
   {
@@ -269,6 +489,39 @@
     "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
     "updated": "2026-12-22",
     "url": "http://arxiv.org/abs/2612.37536v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Existing context compaction methods for agents remove or reorganize interaction histories to reduce computational cost while preserving task success as far as possible. However, these methods are primarily evaluated by context length and task success rates, without explicitly describing information retention, removal, and merging. This limits our ability to explain compaction outcomes and control information selection. We represent histories as graphs to control compaction and trace what different methods retain, remove, merge, or rewrite. A risk model trained on teacher-selected edits chooses which nodes to delete or merge at each step. Varying the stopping point lets us compare cost and task success across memory-retention ratios. In our pilot, summarization produced shorter working memories than observation masking. On 38 matched BFCL test questions, learned graph-editing policies used 33\\%--39\\% fewer cumulative executor tokens than the full-history baseline (Identity). The object-centric policy matched Identity's 25 successes, and the state-centric policy achieved 27.",
+    "authors": [
+      "Bofeng Cao",
+      "Ruqi Yang",
+      "Jiatong Yan",
+      "Li Lucy",
+      "Shixiao Liang",
+      "Haotian Ma"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.37982v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Existing context compaction methods for agents remove or reorganize interaction histories to reduce computational cost while preserving task success as far as possible.\n\n进一步看，论文的核心做法或实验重点可以概括为：However, these methods are primarily evaluated by context length and task success rates, without explicitly describing information retention, removal, and merging.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "working memory"
+    ],
+    "one_liner": "Existing context compaction methods for agents remove or reorganize interaction histories to reduce computational cost while preserving task success as far as possible.",
+    "published": "2026-12-22",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, context\n- 检索关键词命中：working memory\n- 来源分类信息：cs.AI",
+    "slug": "glass-box-your-compaction-explaining-and-controlling-agentworking-memory-with-gr",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.37982v1",
+    "tags": [
+      "agent",
+      "context"
+    ],
+    "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+    "updated": "2026-12-22",
+    "url": "http://arxiv.org/abs/2612.37982v1",
     "venue": ""
   },
   {
