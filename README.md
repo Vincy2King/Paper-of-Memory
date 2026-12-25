@@ -39,19 +39,26 @@ python3 scripts/update_papers.py --build-only
 
 ## Repository Snapshot
 
-- Total tracked papers: **1987**
-- Last generated: **2026-12-24**
+- Total tracked papers: **1995**
+- Last generated: **2026-12-25**
 
 ## Papers by Source
 
 - ACL Anthology: **24**
-- arXiv: **1817**
+- arXiv: **1825**
 - OpenReview: **146**
 
 ## Latest Papers
 
 | Date | Source | Paper | Tags |
 | --- | --- | --- | --- |
+| 2026-12-24 | arXiv | [What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval](content/papers/what-matters-under-a-token-budget-an-empirical-study-of-conversational-memory-re.md) | benchmark, context, conversation |
+| 2026-12-24 | arXiv | [Surface, Pairwise, or Joint: When to Escalate Context Selection under Reducible Uncertainty](content/papers/surface-pairwise-or-joint-when-to-escalate-context-selection-under-reducible-unc.md) | agent, benchmark, compression |
+| 2026-12-24 | arXiv | [SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents](content/papers/sqcad-lifecycle-aware-authorization-for-scope-qualified-persistent-memory-in-lon.md) | agent, long-term |
+| 2026-12-24 | arXiv | [MemoFlow: Memory-Anchored Flow Matching for Coupled Trajectory Imputation and Forecasting](content/papers/memoflow-memory-anchored-flow-matching-for-coupled-trajectory-imputation-and-for.md) | agent, context, retrieval |
+| 2026-12-24 | arXiv | [MemAnchor: Memory-Anchored Denoising for Video World Models](content/papers/memanchor-memory-anchored-denoising-for-video-world-models.md) | context |
+| 2026-12-24 | arXiv | [How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory](content/papers/how-hybrid-language-models-use-attention-and-recurrent-state-for-in-context-memo.md) | context, retrieval |
+| 2026-12-24 | arXiv | [Godwit: Burning Model Weights for KV Cache During a Single Generation](content/papers/godwit-burning-model-weights-for-kv-cache-during-a-single-generation.md) | context |
 | 2026-12-23 | arXiv | [When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments](content/papers/when-useful-experience-fails-silently-applicability-boundaries-and-selective-ada.md) | agent |
 | 2026-12-23 | arXiv | [When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search](content/papers/when-does-symbolic-structure-help-retrieval-from-meeting-archives-comparing-evid.md) | benchmark, context, episodic |
 | 2026-12-23 | arXiv | [What a recurrent neural population must preserve to remember](content/papers/what-a-recurrent-neural-population-must-preserve-to-remember.md) | working memory |
@@ -59,19 +66,12 @@ python3 scripts/update_papers.py --build-only
 | 2026-12-23 | arXiv | [Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents](content/papers/some-things-are-best-left-remembered-the-privacy-cost-of-forgetting-in-ai-agents.md) | agent, benchmark |
 | 2026-12-23 | arXiv | [STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory](content/papers/stem-active-abductive-reasoning-for-long-horizon-sparse-state-evolution-via-spat.md) | benchmark, episodic, retrieval |
 | 2026-12-23 | arXiv | [Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](content/papers/memory-as-program-should-agents-run-their-experience-instead-of-rereading-it.md) | agent, context, retrieval |
+| 2026-12-23 | arXiv | [HandyMem: A Live Conversational Memory System for Edge Devices](content/papers/handymem-a-live-conversational-memory-system-for-edge-devices.md) | benchmark, conversation |
 | 2026-12-23 | arXiv | [Adaptive Memory Index Evolution for Agents](content/papers/adaptive-memory-index-evolution-for-agents.md) | agent, benchmark, retrieval |
 | 2026-12-23 | arXiv | [A Shared Causal Interface for Variable Binding Across Language Model Architectures](content/papers/a-shared-causal-interface-for-variable-binding-across-language-model-architectur.md) | context |
 | 2026-12-22 | arXiv | [ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels](content/papers/zipsradamw-masterless-4-bit-adamw-via-emb32-ln32-protection-zero-division-precon.md) | persistent memory |
 | 2026-12-22 | arXiv | [The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps](content/papers/the-intimacy-recognition-gap-tracing-policy-user-control-and-accountability-in-r.md) | conversation |
 | 2026-12-22 | arXiv | [TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval](content/papers/taggraph-v2-hierarchical-5w-filtering-for-auditable-agent-memory-retrieval.md) | agent, context, retrieval |
-| 2026-12-22 | arXiv | [ReCon: Toward Balanced Learning under Inter-Context and Context-Memory Conflicts](content/papers/recon-toward-balanced-learning-under-inter-context-and-context-memory-conflicts.md) | benchmark, context, retrieval |
-| 2026-12-22 | arXiv | [Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers](content/papers/long-term-memory-as-a-database-workload-foundations-systems-and-research-frontie.md) | agent, compression, long-term |
-| 2026-12-22 | arXiv | [Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents](content/papers/learning-what-to-remember-dedicated-memory-writers-for-long-term-ai-agents.md) | agent, benchmark, long-term |
-| 2026-12-22 | arXiv | [Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits](content/papers/glass-box-your-compaction-explaining-and-controlling-agentworking-memory-with-gr.md) | agent, context |
-| 2026-12-22 | arXiv | [ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation](content/papers/execdroid-a-state-aware-compilation-and-execution-framework-for-efficient-mobile.md) | agent, retrieval |
-| 2026-12-22 | arXiv | [BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory](content/papers/beliefgraph-query-independent-conflict-detection-and-resolution-for-long-term-ag.md) | agent, benchmark, conversation |
-| 2026-12-22 | arXiv | [BBM: Brain-Body Models for Real-Time Embodied Intelligence](content/papers/bbm-brain-body-models-for-real-time-embodied-intelligence.md) | memory |
-| 2026-12-22 | arXiv | [Ask Once, Answer Many: Rethinking Shared Memory for Multi-User Agents Across Organizational Silos](content/papers/ask-once-answer-many-rethinking-shared-memory-for-multi-user-agents-across-organ.md) | agent |
 
 ## Suggested GitHub Setup
 

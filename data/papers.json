@@ -1,5 +1,233 @@
 [
   {
+    "abstract": "Conversational assistants must select useful evidence from growing interaction histories without unnecessarily increasing inference cost. We study candidate availability, reranking, and memory representation under history-content budgets of 512--8192 tokens on LongMemEval and LoCoMo. In internally prespecified evaluations at 512 tokens, cross-encoder reranking of a hybrid top-50 candidate pool improves answer accuracy over selection from the full hybrid ranking by 22.6 percentage points (pp) on LongMemEval ($n=84$) and 11.0 pp on LoCoMo ($n=200$), without establishing an additional advantage from supervised fine-tuning over zero-shot reranking. On LoCoMo at 2048 tokens, the top-50 pool underfills its budget; post hoc expansion to top-100 improves accuracy from 60.0\\% to 66.0\\% and budget utilization from 76.7\\% to 99.8\\%. A post-review exploratory extension compares hybrid selection, zero-shot reranking, and fine-tuned reranking within shared candidate pools at 4096 and 8192 tokens. Zero-shot reranking improves annotated-evidence coverage in all four dataset--budget conditions and has positive answer-accuracy contrasts with confidence intervals excluding zero in two. The fine-tuned system has no observed accuracy advantage over zero-shot in any of the four conditions. Exploratory full-context and Mem0 OSS comparisons reveal benchmark-dependent accuracy--cost trade-offs. These findings distinguish candidate availability, delivered evidence, realized token usage, and downstream correctness.",
+    "authors": [
+      "Keerthi Koneru",
+      "Sheethal Kumar",
+      "Ramesh Radhakrishnan"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "id": "2612.40094v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `benchmark, context, conversation, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Conversational assistants must select useful evidence from growing interaction histories without unnecessarily increasing inference cost.\n\n进一步看，论文的核心做法或实验重点可以概括为：We study candidate availability, reranking, and memory representation under history-content budgets of 512--8192 tokens on LongMemEval and LoCoMo.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "conversational memory",
+      "memory retrieval"
+    ],
+    "one_liner": "Conversational assistants must select useful evidence from growing interaction histories without unnecessarily increasing inference cost.",
+    "published": "2026-12-24",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：benchmark, context, conversation, retrieval\n- 检索关键词命中：conversational memory, memory retrieval\n- 来源分类信息：cs.CL, cs.AI",
+    "slug": "what-matters-under-a-token-budget-an-empirical-study-of-conversational-memory-re",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.40094v1",
+    "tags": [
+      "benchmark",
+      "context",
+      "conversation",
+      "retrieval"
+    ],
+    "title": "What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval",
+    "updated": "2026-12-24",
+    "url": "http://arxiv.org/abs/2612.40094v1",
+    "venue": ""
+  },
+  {
+    "abstract": "When a language agent's history exceeds its context budget, selecting what to retain is challenging because message-level scores can favor repeated information, while pairwise values can miss redundancy that emerges only across larger sets. Existing methods retrieve memories using recency, importance, and relevance, page information between active context and external memory, and link memory notes. However, they remain limited in certifying whether a fixed-size selection preserves task information carried jointly across messages. We introduce Certified Escalation (CE), which uses a certificate to establish when a fixed-size selection maximizes retained task information. We first characterize a hierarchy of surface, pairwise, and joint queries that guides CE to detect redundancy through pairwise comparisons, check representatives with a joint certificate, and trigger a targeted audit upon rejection. Under exact queries, acceptance guarantees optimality for monotone submodular objectives, while auditing recovers an optimum on the analyzed recap and disjoint copy-plus-recap families. With prompted judges, the same check provides a practical stopping test for language agents. We further separate selection omission from compression loss under a shared word budget, showing why compression alone cannot recover information lost during selection. Across controlled tasks and agent benchmarks, CE improves answer accuracy and evidence retention over query-agnostic compression.",
+    "authors": [
+      "Guoquan Qi",
+      "Zhilin He",
+      "Hongming Zhang",
+      "Bo Xu"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.41020v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, compression, context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：When a language agent's history exceeds its context budget, selecting what to retain is challenging because message-level scores can favor repeated information, while pairwise values can miss redundancy that emerges...\n\n进一步看，论文的核心做法或实验重点可以概括为：Existing methods retrieve memories using recency, importance, and relevance, page information between active context and external memory, and link memory notes.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "retrieval memory"
+    ],
+    "one_liner": "When a language agent's history exceeds its context budget, selecting what to retain is challenging because message-level scores can favor repeated information, while pairwise...",
+    "published": "2026-12-24",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, compression, context\n- 检索关键词命中：retrieval memory\n- 来源分类信息：cs.AI",
+    "slug": "surface-pairwise-or-joint-when-to-escalate-context-selection-under-reducible-unc",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.41020v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "compression",
+      "context"
+    ],
+    "title": "Surface, Pairwise, or Joint: When to Escalate Context Selection under Reducible Uncertainty",
+    "updated": "2026-12-24",
+    "url": "http://arxiv.org/abs/2612.41020v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Agent-memory systems typically rank records by their usefulness to the current query, but persistent authorization asks whether a record may continue influencing future decisions. We formalize persistent authorization as a sequential decision problem and prove that any binary rule reading a scalar score incurs unavoidable worst-case regret when it conflates states whose optimal keep/archive decisions differ. We derive an exact fixed-continuation decomposition separating representation loss from execution error. Guided by these results, we propose SQCAD (Scope-Qualified Competitive Access Decay), a lifecycle controller whose qualification, authorization, competitive access, and bounded recovery share a scope- and lineage-qualified evidence state. Separating persistent permission from temporary access allows archived records to answer queries without reauthorization. We introduce LifecycleBench to evaluate both branches of each keep/archive action under a common continuation. On LifecycleBench, scope and correction reduce execution error from 8.05 to 7.50 without changing the information floor, while lineage reduces that floor from 1.72 to 0.063 where applicable. On LoCoMo, the structured-prior guard achieves the highest frozen F1 among the evaluated methods under a common contract while authorizing 97.6% fewer decision-memory tokens than the ActMem adapter's full-store authorization. LongMemEval-S comparisons are descriptive and primarily involve matched-contract adapters. Fixed-view authorization-removal ablations change full-run F1 by at most 0.039 in point estimate. At a matched item budget, full-data controls differ by approximately 0.019 F1 and do not consistently favor either arm. These results distinguish the effects of qualification and lineage on long-horizon memory decisions.",
+    "authors": [
+      "Shenshen Gao",
+      "Junrui Wei",
+      "Zhao Zhang",
+      "Ju Zhang"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.40302v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Agent-memory systems typically rank records by their usefulness to the current query, but persistent authorization asks whether a record may continue influencing future decisions.\n\n进一步看，论文的核心做法或实验重点可以概括为：We formalize persistent authorization as a sequential decision problem and prove that any binary rule reading a scalar score incurs unavoidable worst-case regret when it conflates states whose optimal keep/archive...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "persistent memory"
+    ],
+    "one_liner": "Agent-memory systems typically rank records by their usefulness to the current query, but persistent authorization asks whether a record may continue influencing future decisions.",
+    "published": "2026-12-24",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, long-term\n- 检索关键词命中：persistent memory\n- 来源分类信息：cs.AI",
+    "slug": "sqcad-lifecycle-aware-authorization-for-scope-qualified-persistent-memory-in-lon",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.40302v1",
+    "tags": [
+      "agent",
+      "long-term"
+    ],
+    "title": "SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents",
+    "updated": "2026-12-24",
+    "url": "http://arxiv.org/abs/2612.40302v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Real-world trajectory forecasting rarely receives pristine observations: occlusions, detector dropouts, tracking switches, and packet loss interrupt historical motion sequences, hiding changes in velocity, heading, and intention. Crucially, missing-history and future-motion uncertainties are structurally coupled: distinct plausible past completions imply different kinematic states and future distributions. Existing paradigms break this coupling. Two-stage impute-then-forecast pipelines and mask-conditioned predictors collapse historical ambiguity into a single recovered trajectory or latent context, while standard generative flows transport unstructured Gaussian noise across ambiguous gaps and memory-based predictors suffer from boundary mismatches or neighbor blurring. We propose MemoFlow, a memory-anchored conditional flow matching framework unifying historical imputation and future forecasting in one mode-preserving transport process. MemoFlow replaces Gaussian priors with a structured multimodal source distribution via two coupled stages: Trajectory Memory Retrieval (TMR) retrieves distinct, smoothly observation-aligned motion modes using mask-aware kinematic keys and relevance-aware endpoint coverage, while Conditional Flow Adaptation (CFA) performs within-mode variational residual refinement and observation-preserving flow transport to produce matched completion-forecast pairs. Across Argoverse 2 and all five ETH/UCY scenes, MemoFlow achieves consistent state-of-the-art accuracy over general, incomplete-history, and generative baselines across missing patterns, ratios, and agent types. Under 50% mixed missingness on Argoverse 2, it lowers future minADE by 30.1%, minFDE by 28.4%, and history reconstruction error by 32.1% over MoFlow, at 1.13 ms per query (885 Hz) with 35.2% fewer parameters than Trajectron++.",
+    "authors": [
+      "Jiayang Wu",
+      "Yonghao Wu",
+      "Jiahao Zhang",
+      "Haitao Yuan",
+      "Wensheng Gan",
+      "Philip S. Yu"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.CV",
+      "cs.RO"
+    ],
+    "id": "2612.20403v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, context, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Real-world trajectory forecasting rarely receives pristine observations: occlusions, detector dropouts, tracking switches, and packet loss interrupt historical motion sequences, hiding changes in velocity, heading,...\n\n进一步看，论文的核心做法或实验重点可以概括为：Crucially, missing-history and future-motion uncertainties are structurally coupled: distinct plausible past completions imply different kinematic states and future distributions.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory retrieval"
+    ],
+    "one_liner": "Real-world trajectory forecasting rarely receives pristine observations: occlusions, detector dropouts, tracking switches, and packet loss interrupt historical motion sequences,...",
+    "published": "2026-12-13",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, context, retrieval\n- 检索关键词命中：memory retrieval\n- 来源分类信息：cs.LG, cs.CV, cs.RO",
+    "slug": "memoflow-memory-anchored-flow-matching-for-coupled-trajectory-imputation-and-for",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.20403v2",
+    "tags": [
+      "agent",
+      "context",
+      "retrieval"
+    ],
+    "title": "MemoFlow: Memory-Anchored Flow Matching for Coupled Trajectory Imputation and Forecasting",
+    "updated": "2026-12-24",
+    "url": "http://arxiv.org/abs/2612.20403v2",
+    "venue": ""
+  },
+  {
+    "abstract": "Interactive video world models generate scenes in response to user actions. To maintain a consistent world, previously observed regions should retain their appearance when revisited, even after long rollouts. Existing memory-augmented models condition the generator on retrieved history, yet revisited regions still exhibit visual drift. We propose MemAnchor, a memory-anchored denoising framework that treats reprojected history as a partial observation of the target view. Alongside historical context frames, MemAnchor builds a target-aligned latent memory canvas by reprojecting a source frame using depth and camera pose, then filling missing regions with patch-level memory from a 3D point bank. On covered patches, the canvas is noised to match the current denoising level and blended directly into the latent being denoised. An annealed schedule progressively reduces anchoring strength to zero during early denoising, using memory to stabilize scene layout while leaving later steps to refine visual details without further canvas injection. We fine-tune MemAnchor with self-generated memory, without changing the architecture or adding context tokens. On both first- and third-person MIND, MemAnchor achieves the best memory consistency, improving PSNR over the strongest published baseline by 3.69 dB and 1.05 dB, respectively.",
+    "authors": [
+      "Yunyi Chen",
+      "Yiyan Xu",
+      "Xingrui Wang",
+      "Jiahao Wang",
+      "Hansheng Zeng",
+      "Alan Yuille",
+      "Yu-Cheng Chou"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "id": "2612.40151v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Interactive video world models generate scenes in response to user actions.\n\n进一步看，论文的核心做法或实验重点可以概括为：To maintain a consistent world, previously observed regions should retain their appearance when revisited, even after long rollouts.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory augmented"
+    ],
+    "one_liner": "Interactive video world models generate scenes in response to user actions.",
+    "published": "2026-12-24",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：context\n- 检索关键词命中：memory augmented\n- 来源分类信息：cs.CV, cs.AI",
+    "slug": "memanchor-memory-anchored-denoising-for-video-world-models",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.40151v1",
+    "tags": [
+      "context"
+    ],
+    "title": "MemAnchor: Memory-Anchored Denoising for Video World Models",
+    "updated": "2026-12-24",
+    "url": "http://arxiv.org/abs/2612.40151v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Hybrid language models combine a few softmax-attention layers, which store the context token by token in a KV cache, with many linear-attention layers, which compress it into a fixed-size recurrent state. Prior work suggests that attention supports exact retrieval while the recurrent state carries global properties such as output language, but most studies intervene on the state and a short buffer of recent inputs as a single unit. We intervene on attention and on the recurrent state in 1.3B model series that differ in the number of softmax layers and in open-weight models with 4B to 35B parameters, and separate the state from the buffer in five of them. We find that the division depends on both the model and the content. Adding softmax layers sharply reduces how much a model relies on its recurrent state for specific facts: when a third of the layers use softmax attention but cannot attend to the facts, replacing the state has only 5-15% of its effect in a pure linear-attention model. Where we probe, the facts are still decodable from the linear-attention outputs, but their signal is too weak to have much influence on the answer. In open-weight models, copied facts depend on attention. Instructed output language follows the recurrent state in the instruction-tuned 4B-9B models, and the state and buffer together in a 35B mixture-of-experts model. In 27B models, attention can also carry the instruction, and the influence of the state and buffer fades as the context grows. These results matter for both cache reuse and interpretability. A model whose recurrent state is only partly rebuilt can still retrieve facts while no longer following an earlier instruction about the answer language. Two simple interventions, zeroing the state and buffer together and adding random noise, can misrepresent what each memory system holds, so we recommend replacing states with ones from real contexts.",
+    "authors": [
+      "Kirill Dubovikov",
+      "Martin Takáč",
+      "Salem Lahlou"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "id": "2612.28608v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `context, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Hybrid language models combine a few softmax-attention layers, which store the context token by token in a KV cache, with many linear-attention layers, which compress it into a fixed-size recurrent state.\n\n进一步看，论文的核心做法或实验重点可以概括为：Prior work suggests that attention supports exact retrieval while the recurrent state carries global properties such as output language, but most studies intervene on the state and a short buffer of recent inputs as a...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "context memory"
+    ],
+    "one_liner": "Hybrid language models combine a few softmax-attention layers, which store the context token by token in a KV cache, with many linear-attention layers, which compress it into a...",
+    "published": "2026-12-17",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：context, retrieval\n- 检索关键词命中：context memory\n- 来源分类信息：cs.CL, cs.LG",
+    "slug": "how-hybrid-language-models-use-attention-and-recurrent-state-for-in-context-memo",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.28608v2",
+    "tags": [
+      "context",
+      "retrieval"
+    ],
+    "title": "How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory",
+    "updated": "2026-12-24",
+    "url": "http://arxiv.org/abs/2612.28608v2",
+    "venue": ""
+  },
+  {
+    "abstract": "A language model that holds its weights fixed has a hard horizon: once the weights $W$ and the growing key-value (KV) cache fill the device memory $M$, generation stops. We study Godwit Endurance Inference (GEI), in which a model with nested sub-configurations burns its own weights during a single generation, downward only, and hands the freed memory to the KV cache. We formulate the problem as finite-horizon control under the constraint $W(c_t)+K_t \\le M$ with irreversible burning, solved by a dynamic-programming burn schedule, and measure the three conditions the method depends on. When burning can help: the context memory a task accumulates must be comparable to the burnable weight budget; on current trained-nesting checkpoints this holds under batched serving rather than for a single sequence. What a framework must provide: each burn level must be one allocation shared with no kept weight, and the cache must grow without recopying. Whether the cache survives a switch: on Gemma 3n E4B, a small configuration reading a cache written by its large parent shows a measurable distribution shift but no detected accuracy cost, from a 184-token to a 16k-token foreign cache, mid-answer and, in a pre-registered worst case, from the first token. Burning extends the horizon as its arithmetic says: by exactly the predicted 36,864 tokens on Qwen3-8B at batch 1, and, on the trained-nesting Gemma 3n E4B at batch 16 in a pre-registered run, by 19,455 tokens per sequence, within one token of the registered prediction. Four analyses were pre-specified before their data existed. At equal memory, burning outperforms KV-cache eviction once the prompt is several times the eviction budget: on 4k-token prompts GEI solves 62% of problems against 36% for SnapKV and 0% for StreamingLLM, and on 16k-token prompts 40% against 6% and 0%.",
+    "authors": [
+      "Hossein Jamali",
+      "Frederick C. Harris"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "id": "2612.40182v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：A language model that holds its weights fixed has a hard horizon: once the weights $W$ and the growing key-value (KV) cache fill the device memory $M$, generation stops.\n\n进一步看，论文的核心做法或实验重点可以概括为：We study Godwit Endurance Inference (GEI), in which a model with nested sub-configurations burns its own weights during a single generation, downward only, and hands the freed memory to the KV cache.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "context memory"
+    ],
+    "one_liner": "A language model that holds its weights fixed has a hard horizon: once the weights $W$ and the growing key-value (KV) cache fill the device memory $M$, generation stops.",
+    "published": "2026-12-24",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：context\n- 检索关键词命中：context memory\n- 来源分类信息：cs.LG, cs.CL",
+    "slug": "godwit-burning-model-weights-for-kv-cache-during-a-single-generation",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.40182v1",
+    "tags": [
+      "context"
+    ],
+    "title": "Godwit: Burning Model Weights for KV Cache During a Single Generation",
+    "updated": "2026-12-24",
+    "url": "http://arxiv.org/abs/2612.40182v1",
+    "venue": ""
+  },
+  {
     "abstract": "External memory cards help language model agents reuse verified domain rules and tool conventions without repeatedly inspecting large environments. Evolving deployments rarely stay stationary or reset completely; instead, they undergo local drift, where a specific policy clause, column coverage rule, or API argument contract shifts while neighboring rules stay valid. Across five controlled local drift panels spanning policy manuals (RuleArena-Tax, RuleArena-Airline-v2), SQL exploration (CLBench), and stateful enterprise APIs ($Δτ$-Bench) alongside four model families, we trace how a calibrated memory card becomes a silent liability. Reusing an unmodified card drops accuracy on changed targets to 0/48 on both RuleArena panels while suppressing manual checks, and yields plausible responses that corrupt persisted backend state in $Δτ$-Bench; unscoped edits swing to the opposite extreme, collapsing unaffected sibling and multi-clause slices to 0/36. Probing boundary discovery and automated updates exposes two core failure modes: coarse warnings either go ignored or waste hundreds of reads under unbroken memory compliance, while automated revisions from single episodes collapse into delta patches that drop stable clauses. Clause-bound triggers, coverage evidence, attributed feedback, complete scoped updates, and cards pairing explicit preconditions with concrete call signatures isolate drift cleanly across substrates and model scales.",
     "authors": [
       "Yunhao Liang",
@@ -220,6 +448,35 @@
     "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
     "updated": "2026-12-23",
     "url": "http://arxiv.org/abs/2612.38570v1",
+    "venue": ""
+  },
+  {
+    "abstract": "AI assistants on phones should keep their memory of past conversations on the device, for privacy and offline use. Most memory systems write that memory with a language model as the conversation unfolds, and on a phone that writer shares one chip and one battery with the model that answers. We present HandyMem, an on-device memory with no LLM calls on its write path: it stores raw turns, resolves relative dates with rules, reranks retrieved turns with a cross-encoder, and answers with one call of a 1.7B reader. It runs end to end on an Android phone, an iPhone and a Raspberry Pi 5. It is far cheaper than memory written by a local LLM and, at a small reader with full evidence, not shown to be less accurate. A new turn is searchable moments after it arrives, even while the phone is answering, and storing a session costs a few joules, a fraction of what three published LLM writers cost on the same phone. On LoCoMo and a held-out benchmark, HandyMem outperforms at least nine of eleven local configurations of published systems, and still most even when they get its date resolver, a key component.",
+    "authors": [
+      "Jiayi Chen",
+      "Guiling Wang"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "id": "2612.39825v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `benchmark, conversation` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：AI assistants on phones should keep their memory of past conversations on the device, for privacy and offline use.\n\n进一步看，论文的核心做法或实验重点可以概括为：Most memory systems write that memory with a language model as the conversation unfolds, and on a phone that writer shares one chip and one battery with the model that answers.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "conversational memory"
+    ],
+    "one_liner": "AI assistants on phones should keep their memory of past conversations on the device, for privacy and offline use.",
+    "published": "2026-12-23",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：benchmark, conversation\n- 检索关键词命中：conversational memory\n- 来源分类信息：cs.CL",
+    "slug": "handymem-a-live-conversational-memory-system-for-edge-devices",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.39825v1",
+    "tags": [
+      "benchmark",
+      "conversation"
+    ],
+    "title": "HandyMem: A Live Conversational Memory System for Edge Devices",
+    "updated": "2026-12-23",
+    "url": "http://arxiv.org/abs/2612.39825v1",
     "venue": ""
   },
   {
