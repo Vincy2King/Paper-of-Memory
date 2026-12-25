@@ -27,7 +27,7 @@ Agent-memory systems typically rank records by their usefulness to the current q
 ## Why It Was Included
 - 来源：arXiv
 - 高亮主题命中：agent, long-term
-- 检索关键词命中：persistent memory
+- 检索关键词命中：agent memory, persistent memory
 - 来源分类信息：cs.AI
 
 ## Abstract Snapshot

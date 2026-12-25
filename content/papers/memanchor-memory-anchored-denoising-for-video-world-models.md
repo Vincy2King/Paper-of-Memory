@@ -27,7 +27,7 @@ Interactive video world models generate scenes in response to user actions.
 ## Why It Was Included
 - 来源：arXiv
 - 高亮主题命中：context
-- 检索关键词命中：memory augmented
+- 检索关键词命中：memory augmented, memory-augmented
 - 来源分类信息：cs.CV, cs.AI
 
 ## Abstract Snapshot
