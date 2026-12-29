@@ -39,19 +39,23 @@ python3 scripts/update_papers.py --build-only
 
 ## Repository Snapshot
 
-- Total tracked papers: **2002**
-- Last generated: **2026-12-28**
+- Total tracked papers: **2006**
+- Last generated: **2026-12-29**
 
 ## Papers by Source
 
 - ACL Anthology: **24**
-- arXiv: **1832**
+- arXiv: **1836**
 - OpenReview: **146**
 
 ## Latest Papers
 
 | Date | Source | Paper | Tags |
 | --- | --- | --- | --- |
+| 2026-12-26 | arXiv | [SMARTool: Structured Memory-Augmented Retrieval for Realistic Multi-Turn Tool Selection](content/papers/smartool-structured-memory-augmented-retrieval-for-realistic-multi-turn-tool-sel.md) | benchmark, context, retrieval |
+| 2026-12-26 | arXiv | [Memory and Sample Complexity of Learning Parities and Boolean Polynomials](content/papers/memory-and-sample-complexity-of-learning-parities-and-boolean-polynomials.md) | working memory |
+| 2026-12-25 | arXiv | [SpillKV: Recoverable Forgetting with Bounded Working Memory](content/papers/spillkv-recoverable-forgetting-with-bounded-working-memory.md) | agent, benchmark, context |
+| 2026-12-25 | arXiv | [Engram: Verified Shared Memory and Cost-Accounted Reuse for AI Agents](content/papers/engram-verified-shared-memory-and-cost-accounted-reuse-for-ai-agents.md) | agent, context, retrieval |
 | 2026-12-24 | arXiv | [WorldShop: Training-Free Scene Editing for Interactive World Models](content/papers/worldshop-training-free-scene-editing-for-interactive-world-models.md) | context, retrieval |
 | 2026-12-24 | arXiv | [What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval](content/papers/what-matters-under-a-token-budget-an-empirical-study-of-conversational-memory-re.md) | benchmark, context, conversation |
 | 2026-12-24 | arXiv | [Surface, Pairwise, or Joint: When to Escalate Context Selection under Reducible Uncertainty](content/papers/surface-pairwise-or-joint-when-to-escalate-context-selection-under-reducible-unc.md) | agent, benchmark, compression |
@@ -68,10 +72,6 @@ python3 scripts/update_papers.py --build-only
 | 2026-12-23 | arXiv | [When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments](content/papers/when-useful-experience-fails-silently-applicability-boundaries-and-selective-ada.md) | agent |
 | 2026-12-23 | arXiv | [When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search](content/papers/when-does-symbolic-structure-help-retrieval-from-meeting-archives-comparing-evid.md) | benchmark, context, episodic |
 | 2026-12-23 | arXiv | [What a recurrent neural population must preserve to remember](content/papers/what-a-recurrent-neural-population-must-preserve-to-remember.md) | working memory |
-| 2026-12-23 | arXiv | [TIMA: Test-Time Internalization for Agentic Memory](content/papers/tima-test-time-internalization-for-agentic-memory.md) | agent, benchmark, context |
-| 2026-12-23 | arXiv | [Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents](content/papers/some-things-are-best-left-remembered-the-privacy-cost-of-forgetting-in-ai-agents.md) | agent, benchmark |
-| 2026-12-23 | arXiv | [STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory](content/papers/stem-active-abductive-reasoning-for-long-horizon-sparse-state-evolution-via-spat.md) | benchmark, episodic, retrieval |
-| 2026-12-23 | arXiv | [Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](content/papers/memory-as-program-should-agents-run-their-experience-instead-of-rereading-it.md) | agent, context, retrieval |
 
 ## Suggested GitHub Setup
 

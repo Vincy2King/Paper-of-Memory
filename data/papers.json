@@ -1,5 +1,128 @@
 [
   {
+    "abstract": "Large tool libraries require information retrieval (IR) models to narrow tool candidates before LLM processing. In realistic multi-turn tool-use interactions, the current user request may omit evidence needed for the tool call, making accurate tool retrieval depend on whole context. Existing context-retrieval methods are not tailored to multi-turn tool use, while current benchmarks, featuring short histories and easily distinguishable gold tools, make this limitation difficult to detect. We present SMARTool, a context retrieval framework that organizes interaction history into typed, independently selectable records and ranks them by retrieval utility. To make this utility observable, we construct a stress setting that combines long histories with confusable, non-substitutable tools. Our Counterfactual Utility Learning (CUL) uses a frozen teacher to measure each record's effect on target-tool recall and distills this signal into a lightweight selector. SMARTool raises in-domain Recall@10 from 44.46 to 49.58 over query-only retrieval. More notably, under a one-record budget on T1, it achieves 40.74 Recall@10, outperforming the strongest evaluated relevance scorer by 20.56 points averaged across BGE and E5, while also improving two downstream pipelines without retraining.",
+    "authors": [
+      "Guancen Li",
+      "Kailong Wang",
+      "Ling Shi",
+      "Yongxin Zhao"
+    ],
+    "categories": [
+      "cs.IR"
+    ],
+    "id": "2612.42692v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `benchmark, context, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Large tool libraries require information retrieval (IR) models to narrow tool candidates before LLM processing.\n\n进一步看，论文的核心做法或实验重点可以概括为：In realistic multi-turn tool-use interactions, the current user request may omit evidence needed for the tool call, making accurate tool retrieval depend on whole context.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory augmented",
+      "memory-augmented"
+    ],
+    "one_liner": "Large tool libraries require information retrieval (IR) models to narrow tool candidates before LLM processing.",
+    "published": "2026-12-26",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：benchmark, context, retrieval\n- 检索关键词命中：memory augmented, memory-augmented\n- 来源分类信息：cs.IR",
+    "slug": "smartool-structured-memory-augmented-retrieval-for-realistic-multi-turn-tool-sel",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.42692v1",
+    "tags": [
+      "benchmark",
+      "context",
+      "retrieval"
+    ],
+    "title": "SMARTool: Structured Memory-Augmented Retrieval for Realistic Multi-Turn Tool Selection",
+    "updated": "2026-12-26",
+    "url": "http://arxiv.org/abs/2612.42692v1",
+    "venue": ""
+  },
+  {
+    "abstract": "How many examples does a learner need with just enough memory to store the answer? We consider parities and multilinear polynomials modulo two on $n$ bits. The target and inputs are drawn independently and uniformly. Each label is flipped independently with probability $p<1/2$. The learner makes one pass, knows the sample index and computes freely, retaining only $b$ bits between examples. A parity sums an unknown subset of the input bits modulo two. Earlier work showed that learning parity with subquadratic memory requires exponentially many examples. We determine the leading exponent for $n\\le b=o(n^2)$. For each fixed $0<κ<1$, we give an explicit $c(κ)>0$ such that recovery from $2^{κn}$ examples is exponentially unlikely whenever $b\\le cn^2$ for fixed $0\\le c<c(κ)$. Yet with $n$ bits and $2^n$ examples, a learner that does not know $p$ succeeds with probability tending to one for each fixed $p$. For polynomials, the $D$ unknown coefficients correspond to all monomials of fixed degree $r\\ge2$ and any prescribed lower-degree terms. For $D\\le b=o(nD)$ and a known fixed bound $p\\le p_0<1/2$, the minimum sample count for recovery with probability at least $2/3$ has base-two logarithm $n-Θ_{r,p_0}(b^{1/(r+1)})$. To achieve this saving with just $D$ bits, the learner uses unfilled coefficient positions as working memory. With error-free labels, we ask how many times a learner can halve a candidate list while maintaining a fixed probability of including the target. In both problems we identify regimes where storing selected equations achieves the optimal number of halvings to leading order.",
+    "authors": [
+      "Saman Farhat",
+      "Farzad Didehvar"
+    ],
+    "categories": [
+      "cs.CC",
+      "cs.LG"
+    ],
+    "id": "2612.42478v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `working memory` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：How many examples does a learner need with just enough memory to store the answer?\n\n进一步看，论文的核心做法或实验重点可以概括为：We consider parities and multilinear polynomials modulo two on $n$ bits.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "working memory"
+    ],
+    "one_liner": "How many examples does a learner need with just enough memory to store the answer?",
+    "published": "2026-12-26",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：working memory\n- 检索关键词命中：working memory\n- 来源分类信息：cs.CC, cs.LG",
+    "slug": "memory-and-sample-complexity-of-learning-parities-and-boolean-polynomials",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.42478v1",
+    "tags": [
+      "working memory"
+    ],
+    "title": "Memory and Sample Complexity of Learning Parities and Boolean Polynomials",
+    "updated": "2026-12-26",
+    "url": "http://arxiv.org/abs/2612.42478v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Modern agents already keep long build logs, repositories, and desktop transcripts in plain text, yet full key-value (KV) caches grow linearly with history. Sliding windows bound GPU memory, but drop earlier instructions that still apply, and a complete archive helps little when a later request gives no reminder to search it. What an agent should remember depends on what it can recover, and when it knows what to look for. Given a plain-text archive, we study SpillKV, a bounded-working-memory paradigm organized by when the question is known and built around the division of labor in hybrid recurrent-attention backbones (GDN + GQA). When the next request is unknown, a lightweight write-time router learns recoverable forgetting: keeping implicit constraints that would otherwise go unsearched while letting easily locatable passages spill to the archive, outperforming forced retention even when allowed to leave slots empty. When the question is known, query-first streaming pins the question in front and reads arbitrarily long inputs in one pass under constant GPU memory: GDN recurrent state tracks what to look for across chunks, while a bounded GQA pool preserves what was said via online rescoring. On frozen 9B and 35B models up to 1M tokens, SpillKV approaches full-context KV caching on long-document benchmarks, and matches or surpasses it on implicit-constraint and selective-retention tasks, at a fixed memory footprint. The same task-guided principle transfers to continuous desktop and video streams (SpillKV-Vision), bounding active visual KV while preserving accuracy; across both text and vision, recognizing autonomously when evidence is missing remains the central open challenge.",
+    "authors": [
+      "Yingming Mao",
+      "Siyuan Feng"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "id": "2612.24831v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Modern agents already keep long build logs, repositories, and desktop transcripts in plain text, yet full key-value (KV) caches grow linearly with history.\n\n进一步看，论文的核心做法或实验重点可以概括为：Sliding windows bound GPU memory, but drop earlier instructions that still apply, and a complete archive helps little when a later request gives no reminder to search it.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "working memory"
+    ],
+    "one_liner": "Modern agents already keep long build logs, repositories, and desktop transcripts in plain text, yet full key-value (KV) caches grow linearly with history.",
+    "published": "2026-12-15",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, context\n- 检索关键词命中：working memory\n- 来源分类信息：cs.LG, cs.CL",
+    "slug": "spillkv-recoverable-forgetting-with-bounded-working-memory",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.24831v2",
+    "tags": [
+      "agent",
+      "benchmark",
+      "context"
+    ],
+    "title": "SpillKV: Recoverable Forgetting with Bounded Working Memory",
+    "updated": "2026-12-25",
+    "url": "http://arxiv.org/abs/2612.24831v2",
+    "venue": ""
+  },
+  {
+    "abstract": "Engram is a shared memory, finding-matching, and verification layer for tool-using AI agents. It stores bounded topic memories, verified query lessons, cause-indexed plans and findings, commit and test coverage, and provenance. For a candidate finding, Engram returns existing, new, or needs review, while current evidence, native duplicate search, and human review remain authoritative. Every reuse and prevented decision is recorded together with Engram's own retrieval, reread, and context-carry cost. We evaluate a deployment used by SQL Server engineering agents. The frozen store contains 21,150 active memory items and 467 plan templates. A golden replay answered three historical investigations correctly while blocking all seven misleading draft actions. On 73 historical duplicates and 377 distinct findings, a validated learned matcher flagged 41 duplicates with the correct item listed, merged none, and sent 138 distinct findings to review. A separate plan replay found a cause-compatible template for 212 of 365 eligible bugs (58.1%). Across 33 cost-complete live runs, Engram recorded 18,916.4 estimated credits of avoided work and cost 6,223.8 measured credits, yielding 12,692.6 net credits, or 2.2% of the counterfactual cost. Only nine runs were individually net-positive. A controlled first-time two-agent run reached 11.5% net savings. These results show that shared agent memory helps when reuse is specific, verifiable, and valuable enough to repay retrieval and review cost.",
+    "authors": [
+      "Jyoti Leeka"
+    ],
+    "categories": [
+      "cs.DB",
+      "cs.AI"
+    ],
+    "id": "2612.41935v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, context, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Engram is a shared memory, finding-matching, and verification layer for tool-using AI agents.\n\n进一步看，论文的核心做法或实验重点可以概括为：It stores bounded topic memories, verified query lessons, cause-indexed plans and findings, commit and test coverage, and provenance.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory"
+    ],
+    "one_liner": "Engram is a shared memory, finding-matching, and verification layer for tool-using AI agents.",
+    "published": "2026-12-25",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, context, retrieval\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.DB, cs.AI",
+    "slug": "engram-verified-shared-memory-and-cost-accounted-reuse-for-ai-agents",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.41935v1",
+    "tags": [
+      "agent",
+      "context",
+      "retrieval"
+    ],
+    "title": "Engram: Verified Shared Memory and Cost-Accounted Reuse for AI Agents",
+    "updated": "2026-12-25",
+    "url": "http://arxiv.org/abs/2612.41935v1",
+    "venue": ""
+  },
+  {
     "abstract": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world editing, enabling persistent modifications to previously generated content during ongoing exploration. Our key insight is to treat the model's context memory as the editing interface. WorldShop projects overlapping memory observations into a unified panorama, applies the requested edit, and synchronizes the changes across the stored latent history. The updated memory then guides subsequent generations through the model's existing autoregressive retrieval mechanism, allowing edits to persist across camera motion and revisits. Without requiring additional training or architectural modifications, WorldShop supports object replacement, insertion, removal, and restyling guided by text or reference images. Experiments demonstrate substantial improvements over existing baselines, achieving 97.0% local and 99.0% global edit success, compared with 80.0% and 38.0% for the strongest baseline, respectively.",
     "authors": [
       "Kiymet Akdemir",
