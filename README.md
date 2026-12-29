@@ -39,39 +39,39 @@ python3 scripts/update_papers.py --build-only
 
 ## Repository Snapshot
 
-- Total tracked papers: **2006**
+- Total tracked papers: **2024**
 - Last generated: **2026-12-29**
 
 ## Papers by Source
 
 - ACL Anthology: **24**
-- arXiv: **1836**
+- arXiv: **1854**
 - OpenReview: **146**
 
 ## Latest Papers
 
 | Date | Source | Paper | Tags |
 | --- | --- | --- | --- |
+| 2026-12-28 | arXiv | [TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory](content/papers/timingattack-repair-resilient-targeted-poisoning-of-dynamic-graph-based-agent-me.md) | agent |
+| 2026-12-28 | arXiv | [The Company You Keep: Modeling Product Context for Search Advertising Image Generation](content/papers/the-company-you-keep-modeling-product-context-for-search-advertising-image-gener.md) | context |
+| 2026-12-28 | arXiv | [SPECTRA: Structured Pointer Evidence Compilation over Trajectories for Long-Horizon Agentic Memory](content/papers/spectra-structured-pointer-evidence-compilation-over-trajectories-for-long-horiz.md) | agent, benchmark, retrieval |
+| 2026-12-28 | arXiv | [QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement](content/papers/qcover-coverage-guaranteed-query-synthesis-for-knowledge-self-improvement.md) | agent, benchmark, retrieval |
+| 2026-12-28 | arXiv | [NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?](content/papers/normgenesis-evo-does-multi-agent-social-simulation-teach-scope-sensitive-dialogu.md) | agent, episodic |
+| 2026-12-28 | arXiv | [Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs](content/papers/memory-is-not-enough-multi-axis-utilization-of-long-term-memory-in-llms.md) | benchmark, context, conversation |
+| 2026-12-28 | arXiv | [MemDist: Memory-Guided Self-Distillation for Recursive Agentic Post-Training](content/papers/memdist-memory-guided-self-distillation-for-recursive-agentic-post-training.md) | agent, benchmark |
+| 2026-12-28 | arXiv | [InfiniSense: Delivering the Visual Evidence a Question Names in Long-Term Multimodal Memory](content/papers/infinisense-delivering-the-visual-evidence-a-question-names-in-long-term-multimo.md) | agent, long-term, retrieval |
+| 2026-12-28 | arXiv | [How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory](content/papers/how-hybrid-language-models-use-attention-and-recurrent-state-for-in-context-memo.md) | context, retrieval |
+| 2026-12-28 | arXiv | [Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting](content/papers/can-personalized-agents-really-forget-a-multi-scenario-benchmark-for-selective-f.md) | agent, benchmark, context |
+| 2026-12-28 | arXiv | [Auto-Chroma: Automating the Design of Test-Time Time-Series Model Portfolios](content/papers/auto-chroma-automating-the-design-of-test-time-time-series-model-portfolios.md) | agent |
+| 2026-12-27 | arXiv | [ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels](content/papers/zipsradamw-masterless-4-bit-adamw-via-emb32-ln32-protection-zero-division-precon.md) | persistent memory |
+| 2026-12-27 | arXiv | [Which Memories Should a Dialogue Agent Use? Utility-Based Access to Long-Term Memory](content/papers/which-memories-should-a-dialogue-agent-use-utility-based-access-to-long-term-mem.md) | agent, long-term |
+| 2026-12-27 | arXiv | [Auditing RAG and Agent-Memory Evaluations with Measured Error Rates](content/papers/auditing-rag-and-agent-memory-evaluations-with-measured-error-rates.md) | agent, retrieval |
+| 2026-12-27 | arXiv | [A Landscape Theory of Association: Paths and Choices in Representation Space](content/papers/a-landscape-theory-of-association-paths-and-choices-in-representation-space.md) | benchmark, retrieval |
 | 2026-12-26 | arXiv | [SMARTool: Structured Memory-Augmented Retrieval for Realistic Multi-Turn Tool Selection](content/papers/smartool-structured-memory-augmented-retrieval-for-realistic-multi-turn-tool-sel.md) | benchmark, context, retrieval |
 | 2026-12-26 | arXiv | [Memory and Sample Complexity of Learning Parities and Boolean Polynomials](content/papers/memory-and-sample-complexity-of-learning-parities-and-boolean-polynomials.md) | working memory |
+| 2026-12-26 | arXiv | [HAPC: History-Aware Probe Correction for Query-Agnostic KV Cache Compression](content/papers/hapc-history-aware-probe-correction-for-query-agnostic-kv-cache-compression.md) | benchmark, compression |
+| 2026-12-26 | arXiv | [DriveMem: Graph Memory for Experience-Guided Trajectory Selection in Autonomous Driving](content/papers/drivemem-graph-memory-for-experience-guided-trajectory-selection-in-autonomous-d.md) | memory |
 | 2026-12-25 | arXiv | [SpillKV: Recoverable Forgetting with Bounded Working Memory](content/papers/spillkv-recoverable-forgetting-with-bounded-working-memory.md) | agent, benchmark, context |
-| 2026-12-25 | arXiv | [Engram: Verified Shared Memory and Cost-Accounted Reuse for AI Agents](content/papers/engram-verified-shared-memory-and-cost-accounted-reuse-for-ai-agents.md) | agent, context, retrieval |
-| 2026-12-24 | arXiv | [WorldShop: Training-Free Scene Editing for Interactive World Models](content/papers/worldshop-training-free-scene-editing-for-interactive-world-models.md) | context, retrieval |
-| 2026-12-24 | arXiv | [What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval](content/papers/what-matters-under-a-token-budget-an-empirical-study-of-conversational-memory-re.md) | benchmark, context, conversation |
-| 2026-12-24 | arXiv | [Surface, Pairwise, or Joint: When to Escalate Context Selection under Reducible Uncertainty](content/papers/surface-pairwise-or-joint-when-to-escalate-context-selection-under-reducible-unc.md) | agent, benchmark, compression |
-| 2026-12-24 | arXiv | [SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents](content/papers/sqcad-lifecycle-aware-authorization-for-scope-qualified-persistent-memory-in-lon.md) | agent, long-term |
-| 2026-12-24 | arXiv | [Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory](content/papers/memory-is-not-permission-guarding-tool-calls-driven-by-agent-long-term-memory.md) | agent, benchmark, long-term |
-| 2026-12-24 | arXiv | [MemoFlow: Memory-Anchored Flow Matching for Coupled Trajectory Imputation and Forecasting](content/papers/memoflow-memory-anchored-flow-matching-for-coupled-trajectory-imputation-and-for.md) | agent, context, retrieval |
-| 2026-12-24 | arXiv | [MemAnchor: Memory-Anchored Denoising for Video World Models](content/papers/memanchor-memory-anchored-denoising-for-video-world-models.md) | context |
-| 2026-12-24 | arXiv | [Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems](content/papers/losing-track-of-sources-measuring-and-preventing-revocation-errors-in-agent-memo.md) | agent, retrieval |
-| 2026-12-24 | arXiv | [Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory](content/papers/lambda-meta-genesis-a-self-programming-agent-framework-with-scoped-procedural-me.md) | agent, benchmark, context |
-| 2026-12-24 | arXiv | [How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory](content/papers/how-hybrid-language-models-use-attention-and-recurrent-state-for-in-context-memo.md) | context, retrieval |
-| 2026-12-24 | arXiv | [Godwit: Burning Model Weights for KV Cache During a Single Generation](content/papers/godwit-burning-model-weights-for-kv-cache-during-a-single-generation.md) | context |
-| 2026-12-24 | arXiv | [Decomposing the Residue of Deletion Requests in Agent Memory](content/papers/decomposing-the-residue-of-deletion-requests-in-agent-memory.md) | agent, long-term |
-| 2026-12-24 | arXiv | [Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory](content/papers/auth2state-benchmarking-personalized-privacy-in-llm-agent-memory.md) | agent, benchmark |
-| 2026-12-23 | arXiv | [When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments](content/papers/when-useful-experience-fails-silently-applicability-boundaries-and-selective-ada.md) | agent |
-| 2026-12-23 | arXiv | [When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search](content/papers/when-does-symbolic-structure-help-retrieval-from-meeting-archives-comparing-evid.md) | benchmark, context, episodic |
-| 2026-12-23 | arXiv | [What a recurrent neural population must preserve to remember](content/papers/what-a-recurrent-neural-population-must-preserve-to-remember.md) | working memory |
 
 ## Suggested GitHub Setup
 

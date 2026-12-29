@@ -1,5 +1,511 @@
 [
   {
+    "abstract": "Dynamic graph memory can organize changing user interactions into retrievable, time-aware entity relations, enabling agents to handle different tasks in a long-running session. However, incomplete handling of information updates creates a new attack surface. We propose TimingAttack, a novel attack that can remain effective after memory updates and defenses. TimingAttack combines three key strategies: (i) using implicit relationship reasoning chains to propagate false information; (ii) rewriting key supporting graph nodes to weaken the support for correct information; and (iii) using text support triple units (TTSUs) to reinforce injected content. Ordinary user injection is sufficient to carry out the attack. In experiments on Graphiti, a widely used memory framework, TimingAttack achieved the highest post-defense attack success rate for each of the six dataset-defense combinations, outperforming three comparable methods by up to 68.7% in relative terms. We also explore its use in evaluating the completeness of memory update mechanisms.",
+    "authors": [
+      "Yanli Jiang",
+      "Changsheng Lu",
+      "Siyu Xia"
+    ],
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ],
+    "id": "2612.45072v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Dynamic graph memory can organize changing user interactions into retrievable, time-aware entity relations, enabling agents to handle different tasks in a long-running session.\n\n进一步看，论文的核心做法或实验重点可以概括为：However, incomplete handling of information updates creates a new attack surface.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory"
+    ],
+    "one_liner": "Dynamic graph memory can organize changing user interactions into retrievable, time-aware entity relations, enabling agents to handle different tasks in a long-running session.",
+    "published": "2026-12-28",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.CR, cs.AI",
+    "slug": "timingattack-repair-resilient-targeted-poisoning-of-dynamic-graph-based-agent-me",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.45072v1",
+    "tags": [
+      "agent"
+    ],
+    "title": "TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory",
+    "updated": "2026-12-28",
+    "url": "http://arxiv.org/abs/2612.45072v1",
+    "venue": ""
+  },
+  {
+    "abstract": "In e-commerce search systems, an advertising image is displayed alongside competing products-the company it keeps, yet existing methods generate ad images from the target product alone, ignoring contextual impact. We formulate a context-aware advertising image generation paradigm for e-commerce search, where historically co-displayed products are aggregated to represent the target product's potential competitive environment and guide image generation. Our framework first introduces a Context Modeling Module that models multimodal context information, predicts target-dependent relevance scores to reweight and denoise multimodal context features, encodes interactions into a context memory, and queries the memory with the target product to extract target-specific competitive features. These features are then processed by a Context Comparative Strategist, specialized through supervised fine-tuning to make two context-conditioned decisions: (i) determining a semantic plan for image generation, and (ii) predicting the click-through rate ranking of generated rollouts. The semantic plan is decoded into an advertising image by a diffusion decoder, while the predicted ranking is converted into relative rewards for Group Relative Policy Optimization to generate images with higher expected click-through rates. We further construct ContextAd, the first large-scale search-context advertising dataset, containing more than 7 million target-context associations and 22 million click records. Extensive offline and online evaluations demonstrate the effectiveness of the proposed paradigm for reward learning and ad image generation for e-commerce search.",
+    "authors": [
+      "Wenhong Huang",
+      "Weizhen Wang",
+      "Wei Feng",
+      "Ke Cao",
+      "Shen Zhang",
+      "Lu Wang",
+      "Haohan Wang",
+      "Jiahao Fan",
+      "Yexing Xu",
+      "Ao Ma",
+      "Zheng Zhang",
+      "Jingjing Lv",
+      "Changping Peng",
+      "Fangjun Huang"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.IR"
+    ],
+    "id": "2612.44931v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `context` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：In e-commerce search systems, an advertising image is displayed alongside competing products-the company it keeps, yet existing methods generate ad images from the target product alone, ignoring contextual impact.\n\n进一步看，论文的核心做法或实验重点可以概括为：We formulate a context-aware advertising image generation paradigm for e-commerce search, where historically co-displayed products are aggregated to represent the target product's potential competitive environment and...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "context memory"
+    ],
+    "one_liner": "In e-commerce search systems, an advertising image is displayed alongside competing products-the company it keeps, yet existing methods generate ad images from the target...",
+    "published": "2026-12-28",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：context\n- 检索关键词命中：context memory\n- 来源分类信息：cs.CV, cs.IR",
+    "slug": "the-company-you-keep-modeling-product-context-for-search-advertising-image-gener",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.44931v1",
+    "tags": [
+      "context"
+    ],
+    "title": "The Company You Keep: Modeling Product Context for Search Advertising Image Generation",
+    "updated": "2026-12-28",
+    "url": "http://arxiv.org/abs/2612.44931v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Long-horizon agents accumulate massive state-action trajectories, yet flat retrieval severs state structure and transition causality while coding agents incur high latency. Meanwhile, rewriting logs into prose via a compact controller introduces structural omission and false premise refutation. We therefore propose SPECTRA, a long-horizon agentic memory framework that reformulates memory retrieval from lossy prose summarization into structured pointer evidence compilation. SPECTRA pairs an offline three-layer structural and state-diff store with a budget-conditioned navigator aligned via leakage-free multi-teacher consensus and prefix-aligned step preference optimization, compiling verbatim trajectory spans online under a completeness-constrained premise gate. Experiments across three long-horizon agentic memory benchmarks demonstrate that SPECTRA consistently surpasses retrieval, abstractive, graph, and summary-controller memories while cutting matched-stack query latency by over 5 times.",
+    "authors": [
+      "Zhengjun Huang",
+      "Zhoujin Tian",
+      "Junle Chen",
+      "Yongqi Li",
+      "Yao Tian",
+      "Hao Zhang",
+      "Yue Pang",
+      "Qintian Guo",
+      "Zhaoquan Gu",
+      "Xiaofang Zhou"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "id": "2612.44151v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Long-horizon agents accumulate massive state-action trajectories, yet flat retrieval severs state structure and transition causality while coding agents incur high latency.\n\n进一步看，论文的核心做法或实验重点可以概括为：Meanwhile, rewriting logs into prose via a compact controller introduces structural omission and false premise refutation.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory",
+      "memory benchmark",
+      "memory benchmarks",
+      "memory retrieval"
+    ],
+    "one_liner": "Long-horizon agents accumulate massive state-action trajectories, yet flat retrieval severs state structure and transition causality while coding agents incur high latency.",
+    "published": "2026-12-28",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, retrieval\n- 检索关键词命中：agent memory, memory benchmark, memory benchmarks, memory retrieval\n- 来源分类信息：cs.CL",
+    "slug": "spectra-structured-pointer-evidence-compilation-over-trajectories-for-long-horiz",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.44151v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "retrieval"
+    ],
+    "title": "SPECTRA: Structured Pointer Evidence Compilation over Trajectories for Long-Horizon Agentic Memory",
+    "updated": "2026-12-28",
+    "url": "http://arxiv.org/abs/2612.44151v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Knowledge bases (KBs), such as knowledge graphs, ground large language models (LLMs) in knowledge beyond their parameters for retrieval-augmented generation and agent memory. Yet LLM-constructed KBs contain defects such as missing and incorrect facts, which persist and degrade downstream performance. Source-checking refiners do little for downstream use, while those that target downstream use depend on external queries, which are scarce, cover only part of the KB, and are seldom written to expose its defects. We study knowledge self-improvement, where a deployed KB improves using only itself and its corpus, and present QCover, which refines a KB with synthesized queries. QCover has three components: (1) a coverage-guaranteed partition that exploits the near-tree structure of LLM-extracted KBs to divide a KB into regions that fit one LLM call, with a two-sided bound on their coverage, (2) defect-oriented query synthesis that targets possibly missing or incorrect facts in each region, and (3) region-batched refinement that processes all queries of a region in one call, so refinement takes one batch per region. Experiments on four benchmarks with four retrievers show that QCover consistently improves downstream performance and outperforms strong baselines on questions unseen during refinement, while using no benchmark questions for refinement.",
+    "authors": [
+      "Yang Wei",
+      "Haoyu Huang",
+      "Yisen Gao",
+      "Jiaxin Bai",
+      "Yangqiu Song"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "id": "2612.44536v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Knowledge bases (KBs), such as knowledge graphs, ground large language models (LLMs) in knowledge beyond their parameters for retrieval-augmented generation and agent memory.\n\n进一步看，论文的核心做法或实验重点可以概括为：Yet LLM-constructed KBs contain defects such as missing and incorrect facts, which persist and degrade downstream performance.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory"
+    ],
+    "one_liner": "Knowledge bases (KBs), such as knowledge graphs, ground large language models (LLMs) in knowledge beyond their parameters for retrieval-augmented generation and agent memory.",
+    "published": "2026-12-28",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, retrieval\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.CL, cs.AI",
+    "slug": "qcover-coverage-guaranteed-query-synthesis-for-knowledge-self-improvement",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.44536v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "retrieval"
+    ],
+    "title": "QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement",
+    "updated": "2026-12-28",
+    "url": "http://arxiv.org/abs/2612.44536v1",
+    "venue": ""
+  },
+  {
+    "abstract": "A socially competent dialogue system must remember negotiated expectations without overgeneralizing them across people or settings. We test a falsifiable proposition: numeric state convergence during multi-agent simulation is neither a sufficient proxy for interpersonal adaptation nor a guarantee that exported public transcripts improve a downstream learner over episodic memory alone. We introduce NormGenesis-Evo, an auditable longitudinal generation framework pairing an evidence-linked API engine with a 126-world multilingual GPU experiment (English, Chinese, Korean; Qwen3.5-4B and OLMo 3 7B) across five paired controls (full, memory-only, static, shuffled other-agent history, and no interaction). Auditing state trajectories, behavioral probes, 16 LoRA adapters, 28 order-swapped LLM-judge contrasts (1,152 predictions), and blinded 2x2 evaluation establishes four findings. First, internal acceptance rises from 0.375 to 0.698 (Qwen) and 0.901 (OLMo) in full worlds, yet rises comparably under shuffled histories (0.702, 0.840), with only 35.7% inter-judge stance agreement. Second, full and memory-only adapters produce verbatim identical responses in 51.4% (74/144) of pairs, all eight judge intervals include 0.5, and order flips remove 35.9% and 58.2% of judgments. Third, isolating the relevant history segment at inference repairs cross-domain overtransfer. Fourth, blinded evaluation centers full-versus-memory preference near parity (0.556, 0.444), while history-use and overgeneralization ratings separate scope adherence from boundary violations. Our code and datasets will be released publicly.",
+    "authors": [
+      "Minki Hong"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "id": "2612.44300v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, episodic` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：A socially competent dialogue system must remember negotiated expectations without overgeneralizing them across people or settings.\n\n进一步看，论文的核心做法或实验重点可以概括为：We test a falsifiable proposition: numeric state convergence during multi-agent simulation is neither a sufficient proxy for interpersonal adaptation nor a guarantee that exported public transcripts improve a...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "episodic memory"
+    ],
+    "one_liner": "A socially competent dialogue system must remember negotiated expectations without overgeneralizing them across people or settings.",
+    "published": "2026-12-28",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, episodic\n- 检索关键词命中：episodic memory\n- 来源分类信息：cs.CL",
+    "slug": "normgenesis-evo-does-multi-agent-social-simulation-teach-scope-sensitive-dialogu",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.44300v1",
+    "tags": [
+      "agent",
+      "episodic"
+    ],
+    "title": "NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?",
+    "updated": "2026-12-28",
+    "url": "http://arxiv.org/abs/2612.44300v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Conversational assistants built on large language models (LLMs) store memories from past interactions to personalize their responses. Managing this memory involves four stages: addition, update, retrieval, and utilization. Most prior work focuses on the first three stages. The fourth stage, utilization, where the model uses the retrieved memories to respond, has received far less attention. We show that having the right memory in context does not mean the model uses it appropriately. In this paper, we propose an umbrella for appropriate memory utilization defined along four axes: under-personalization, over-personalization, safety, and core quality. Under this umbrella, we introduce MemOrch, a training-free framework that steers memory use across all four axes. First, MemOrch plans which memories to use or suppress before generating a response. Second, it critiques and revises the draft response to resolve the remaining conflicts. Across three benchmarks, we observe consistent gains across both proprietary and open-weight models. Overall, MemOrch reduces over-personalization and safety failures by $\\sim$ 18\\% points on average, while also reducing under-personalization failures and maintaining core response quality.",
+    "authors": [
+      "Ivaxi Sheth",
+      "Padmanabh Pande",
+      "Diana Maria Avram",
+      "Hugo D Lopes",
+      "Mugurel-Ionut Andreica"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "id": "2612.45291v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `benchmark, context, conversation, long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Conversational assistants built on large language models (LLMs) store memories from past interactions to personalize their responses.\n\n进一步看，论文的核心做法或实验重点可以概括为：Managing this memory involves four stages: addition, update, retrieval, and utilization.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "long-term memory",
+      "retrieval memory"
+    ],
+    "one_liner": "Conversational assistants built on large language models (LLMs) store memories from past interactions to personalize their responses.",
+    "published": "2026-12-28",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：benchmark, context, conversation, long-term, retrieval\n- 检索关键词命中：long-term memory, retrieval memory\n- 来源分类信息：cs.CL",
+    "slug": "memory-is-not-enough-multi-axis-utilization-of-long-term-memory-in-llms",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.45291v1",
+    "tags": [
+      "benchmark",
+      "context",
+      "conversation",
+      "long-term",
+      "retrieval"
+    ],
+    "title": "Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs",
+    "updated": "2026-12-28",
+    "url": "http://arxiv.org/abs/2612.45291v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Training-free recursive self-improvement methods reuse external memory to improve performance, but remain bounded by the capabilities of the frozen model. Instead, agentic post-training updates model weights, typically through rejection-sampling fine-tuning or online reinforcement learning, yet its exploration remains unguided, and online updates are costly and often unstable. At the intersection of these two paradigms, recursive agentic post-training combines experience-guided exploration with iterative weight updates, but existing methods often rely on external experts, distill trajectories indiscriminately, and incur heavy training costs. To address these limitations, we propose MemDist, a Memory-guided Self-Distillation framework that internalizes the agent's own experience into its weights autonomously, selectively, and efficiently. In Discovery, the frozen parent model accumulates a memory bank and then serves as a memory-assisted teacher with retrieved memories. In Selection, we only retain advantage trajectories, i.e., teacher trajectories on tasks where the teacher outperforms the parent. In Distillation, retrieved memories are removed from these trajectories, and a memory-free student is trained on them via offline supervised fine-tuning and replaces the parent only if it passes validation. Theoretically, we show that the selection step favors higher returns among valid teacher trajectories and clarify when a memory-free student can surpass its memory-assisted teacher in the distillation step. MemDist consistently outperforms the strongest baseline by 7.9-9.9 percentage points in average test success rate on ALFWorld, WebShop, ScienceWorld, and AutomationBench with three Qwen3.5 models (9B, 27B, and 35B-A3B). Across the four benchmarks, it uses 50-74% fewer total GPU-hours than GRPO and 61-76% fewer than SEED, with larger aggregate savings at 27B than at 9B.",
+    "authors": [
+      "Shengtao Zhang",
+      "Jiaqian Wang",
+      "Ruiwen Zhou",
+      "Haokai Zhang",
+      "Zimeng Chen",
+      "Junwei Liao",
+      "Wenjun Xiong",
+      "Haoting Shi",
+      "Albert Meng",
+      "Bingning Wang",
+      "Weinan Zhang",
+      "Jun Wang",
+      "Ying Wen",
+      "Muning Wen"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "id": "2612.44208v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Training-free recursive self-improvement methods reuse external memory to improve performance, but remain bounded by the capabilities of the frozen model.\n\n进一步看，论文的核心做法或实验重点可以概括为：Instead, agentic post-training updates model weights, typically through rejection-sampling fine-tuning or online reinforcement learning, yet its exploration remains unguided, and online updates are costly and often...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "retrieval memory"
+    ],
+    "one_liner": "Training-free recursive self-improvement methods reuse external memory to improve performance, but remain bounded by the capabilities of the frozen model.",
+    "published": "2026-12-28",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark\n- 检索关键词命中：retrieval memory\n- 来源分类信息：cs.LG, cs.AI",
+    "slug": "memdist-memory-guided-self-distillation-for-recursive-agentic-post-training",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.44208v1",
+    "tags": [
+      "agent",
+      "benchmark"
+    ],
+    "title": "MemDist: Memory-Guided Self-Distillation for Recursive Agentic Post-Training",
+    "updated": "2026-12-28",
+    "url": "http://arxiv.org/abs/2612.44208v1",
+    "venue": ""
+  },
+  {
+    "abstract": "LLM agents increasingly work with screenshots, photos and documents, so long-term memory must carry visual evidence: images seen once, weeks earlier, that a later question depends on. Delivering the right evidence is the bottleneck. A fixed evidence budget can fill with near-duplicate frames of the right session before the image a question names is reached, and a delivered image may be too small for the asked detail to be read. We present InfiniSense, a long-term multimodal memory that treats stored images as addressable evidence. Its delivery is calibrated: retrieval keys index images without being delivered, each image is charged 1,024 tokens, and two of the twelve image slots are reserved for reranked session images. During evidence assembly, two subagents act as pointers: a Locator resolves each item a question names to at most one stored image and appends the ones not yet delivered, and a Zoomer boxes the region that holds the needed detail, to which the system appends an enlarged crop of the original pixels. Both return only identifiers from a candidate set they were shown or boxes on delivered images, so every addition is checkable against the stored pixels. With one answering model and judge for every system, InfiniSense reaches 89.0 exact match and 79.8 judged accuracy on MemEye, 7.5 and 7.2 points above the best of eight baselines, holds first place under a second model backbone (91.3 and 78.6), and reaches 89.7 on Mem-Gallery.",
+    "authors": [
+      "Suozhao Ji",
+      "Baodong Wu",
+      "Yuxuan Wu",
+      "Zehao Wang",
+      "Lei Xia",
+      "Zhenhua Zhu",
+      "Boxun Li",
+      "Guohao Dai",
+      "Yu Wang"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.CV"
+    ],
+    "id": "2612.44183v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, long-term, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：LLM agents increasingly work with screenshots, photos and documents, so long-term memory must carry visual evidence: images seen once, weeks earlier, that a later question depends on.\n\n进一步看，论文的核心做法或实验重点可以概括为：Delivering the right evidence is the bottleneck.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "long-term memory"
+    ],
+    "one_liner": "LLM agents increasingly work with screenshots, photos and documents, so long-term memory must carry visual evidence: images seen once, weeks earlier, that a later question...",
+    "published": "2026-12-28",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, long-term, retrieval\n- 检索关键词命中：long-term memory\n- 来源分类信息：cs.AI, cs.CL, cs.CV",
+    "slug": "infinisense-delivering-the-visual-evidence-a-question-names-in-long-term-multimo",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.44183v1",
+    "tags": [
+      "agent",
+      "long-term",
+      "retrieval"
+    ],
+    "title": "InfiniSense: Delivering the Visual Evidence a Question Names in Long-Term Multimodal Memory",
+    "updated": "2026-12-28",
+    "url": "http://arxiv.org/abs/2612.44183v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Hybrid language models combine a few softmax-attention layers, which store the context token by token in a KV cache, with many linear-attention layers, which compress it into a fixed-size recurrent state. Prior work suggests that attention supports exact retrieval while the recurrent state carries global properties such as output language, but most studies intervene on the state and a short buffer of recent inputs as a single unit. We intervene on attention and on the recurrent state in 1.3B model series that differ in the number of softmax layers and in open-weight models with 4B to 35B parameters, and separate the state from the buffer in five of them. We find that the division depends on both the model and the content. Adding softmax layers sharply reduces how much a model relies on its recurrent state for specific facts: when a third of the layers use softmax attention but cannot attend to the facts, replacing the state has only 5-15% of its effect in a pure linear-attention model. Where we probe, the facts are still decodable from the linear-attention outputs, but their signal is too weak to have much influence on the answer. In open-weight models, copied facts depend on attention. Instructed output language follows the recurrent state in the instruction-tuned 4B-9B models, and the state and buffer together in a 35B mixture-of-experts model. In 27B models, attention can also carry the instruction, and the influence of the state and buffer fades as the context grows. These results matter for both cache reuse and interpretability. A model whose recurrent state is only partly rebuilt can still retrieve facts while no longer following an earlier instruction about the answer language. Two simple interventions, zeroing the state and buffer together and adding random noise, can misrepresent what each memory system holds, so we recommend replacing states with ones from real contexts.",
+    "authors": [
+      "Kirill Dubovikov",
+      "Martin Takáč",
+      "Salem Lahlou"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "id": "2612.28608v3",
+    "intro": "这篇论文被纳入仓库，是因为它和 `context, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Hybrid language models combine a few softmax-attention layers, which store the context token by token in a KV cache, with many linear-attention layers, which compress it into a fixed-size recurrent state.\n\n进一步看，论文的核心做法或实验重点可以概括为：Prior work suggests that attention supports exact retrieval while the recurrent state carries global properties such as output language, but most studies intervene on the state and a short buffer of recent inputs as a...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "context memory"
+    ],
+    "one_liner": "Hybrid language models combine a few softmax-attention layers, which store the context token by token in a KV cache, with many linear-attention layers, which compress it into a...",
+    "published": "2026-12-17",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：context, retrieval\n- 检索关键词命中：context memory\n- 来源分类信息：cs.CL, cs.LG",
+    "slug": "how-hybrid-language-models-use-attention-and-recurrent-state-for-in-context-memo",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.28608v3",
+    "tags": [
+      "context",
+      "retrieval"
+    ],
+    "title": "How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory",
+    "updated": "2026-12-28",
+    "url": "http://arxiv.org/abs/2612.28608v3",
+    "venue": ""
+  },
+  {
+    "abstract": "Long-term memory enables personalized language agents to accumulate user knowledge through ongoing interactions. Reliable memory management also requires selective forgetting: suppressing information and its subsequent influence according to user intent, temporal validity, and long-term value, while preserving valid memories. Existing evaluations emphasize recall and temporal updating, leaving retrieval exposure, indirect leakage, residual behavioral influence, and non-target retention insufficiently assessed. We introduce MEMFORGET, a benchmark covering temporal updating, revoked preference decoupling, user-driven privacy erasure, value-aware discrimination, and localized targeted forgetting. It evaluates both memory retrieval and generated behavior, with data quality supported by rule-based checks, LLM-assisted screening, and human review. Evaluating six long-term memory agents and five full-context LLMs, we find that no system satisfies all forgetting constraints. External memory architectures sometimes underperform a full-context baseline using the same backbone. Revoked preferences can still influence decisions; direct and indirect privacy-erasure accuracy differs by up to 52 percentage points; and agents achieve only 2% to 15% target forgetting. Further analysis shows that adjusting retrieval budgets changes the balance between recall and leakage but cannot provide a safeguard for selective forgetting. These findings indicate that reliable forgetting requires coordinated memory management, retrieval, and generation control. MEMFORGET provides fine-grained diagnostics for developing such systems.",
+    "authors": [
+      "Wenjing Tan",
+      "Xiaowen Huang",
+      "Jitao Sang"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.44150v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, context, long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Long-term memory enables personalized language agents to accumulate user knowledge through ongoing interactions.\n\n进一步看，论文的核心做法或实验重点可以概括为：Reliable memory management also requires selective forgetting: suppressing information and its subsequent influence according to user intent, temporal validity, and long-term value, while preserving valid memories.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "long-term memory",
+      "memory retrieval"
+    ],
+    "one_liner": "Long-term memory enables personalized language agents to accumulate user knowledge through ongoing interactions.",
+    "published": "2026-12-28",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, context, long-term, retrieval\n- 检索关键词命中：long-term memory, memory retrieval\n- 来源分类信息：cs.AI",
+    "slug": "can-personalized-agents-really-forget-a-multi-scenario-benchmark-for-selective-f",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.44150v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "context",
+      "long-term",
+      "retrieval"
+    ],
+    "title": "Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting",
+    "updated": "2026-12-28",
+    "url": "http://arxiv.org/abs/2612.44150v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Time series foundation models (TSFMs) deliver strong zero-shot forecasts, but their size makes inference costly at scale. Chroma instead builds a portfolio of small specialists post-trained on data subsets, matching models orders of magnitude larger with only a few active at inference. However, the portfolio is designed heuristically by partitioning the data once by sampling frequency or domain. We present Auto-Chroma, an agentic framework that casts portfolio design as search over specialist configurations, with memory-augmented large language model (LLM) agents diagnosing evaluated portfolios and proposing new ones from search history. Under the same budget, Auto-Chroma outperforms both heuristics on validation, leads greedy and evolutionary search, and surpasses random search in a fraction of the rounds while post-training far fewer specialists. On CB-II and fev-bench-mini across three univariate and multivariate generalists (4M--28M), its portfolios achieve modest test gains over the frequency heuristic in five of six settings and remain competitive with large TSFMs. Evaluating all search candidates further shows that validation gains carry over reliably on tasks with many forecasts. On smaller tasks, this analysis clarifies how fitting ensemble weights and searching on the same validation split inflates scores and offers practical guidance for model selection.",
+    "authors": [
+      "Quang Truong",
+      "Jiliang Tang",
+      "Liang Wu"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.44281v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Time series foundation models (TSFMs) deliver strong zero-shot forecasts, but their size makes inference costly at scale.\n\n进一步看，论文的核心做法或实验重点可以概括为：Chroma instead builds a portfolio of small specialists post-trained on data subsets, matching models orders of magnitude larger with only a few active at inference.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory augmented",
+      "memory-augmented"
+    ],
+    "one_liner": "Time series foundation models (TSFMs) deliver strong zero-shot forecasts, but their size makes inference costly at scale.",
+    "published": "2026-12-28",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent\n- 检索关键词命中：memory augmented, memory-augmented\n- 来源分类信息：cs.AI",
+    "slug": "auto-chroma-automating-the-design-of-test-time-time-series-model-portfolios",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.44281v1",
+    "tags": [
+      "agent"
+    ],
+    "title": "Auto-Chroma: Automating the Design of Test-Time Time-Series Model Portfolios",
+    "updated": "2026-12-28",
+    "url": "http://arxiv.org/abs/2612.44281v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Most 4-bit AdamW optimizers compress optimizer states to 0.51-1.00 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0 baseline, updated through v0.2.9; pure Python/Triton, zero C++ extensions, Apache-2.0), which removes the FP32 master copy on dense 2D blocks while keeping full elementwise second moments on CUDA (SM75/SM80/SM120) and ROCm 6.4. Emb32/LN32 retains sparse embeddings and 1D norms in FP32 with unbiased BF16 stochastic rounding (SR) on 2D weights, yielding 3.10-3.70 B/p persistent storage (1.06 B/p block-128 NF4/Dyn4 state; 3.10 B/p at 6.74B), zero-division Dyn4 SR (0 spills, Philox-7), and 2D-only Cautious masking. On RTX PRO 6000 SM120, opt.step() beats fused FP32 AdamW across 124M-3.48B (1.65x-2.68x) and torchao 4-bit by 4.73x-14.3x up to 6.74B; 6.74B fits on 24 GB via CPUOffloadZipSR + step-in-backward (17.791 GiB reserved). On RX 7800 XT ROCm 6.4 (gfx1101, Wave32), zero-spill kernels reach 2.52x/2.41x; on A100, 3-seed ZipSR runs 2.24x faster in-loop than torchao AdamW4bit (BF16 SR) at matched 3.6991 B/p, alongside Gemma-4-E2B RLVR, Qwen3.5-4B, FLUX.1-schnell 11.89B, and PushT results. Version 3 expands this work into three Apache-2.0 PyPI packages: zipsr-adamw v0.2.9, zipsr-mlx v0.1.3 (Apple Silicon Metal v3.1), and zipsr-silicon v0.1.0 (0-DSP near-SRAM RTL: 2,973 LUT, 1,262 FF, 0 DSP; 33.369%-71.942% LPDDR5X/RLVR share, up to 3.4475x speedup). On Qwen3.5-0.8B WSD (A100), 10/10 endpoints match or beat FP32 on LAMBADA (12.5715 vs 12.9684 PPL) and WT-103; on MI300X (gfx942, Wave64), 14B fits in 68.297 GiB (SR) and 32B Kahan in 126.508 GiB; dual-T4 Kahan removes 92.89% excess SR stable rank; on 16.0 GiB Apple M4, zipsr-mlx v0.1.3 runs Qwen2.5-1.5B at 10.2620 GiB peak / 1055.1-1094.2 ms/step, beating stock BF16 RTN (11.921 GiB, 1404.4 ms). Code: https://github.com/a2o-labs",
+    "authors": [
+      "Lngel Kyo"
+    ],
+    "categories": [
+      "cs.LG"
+    ],
+    "id": "2612.32866v3",
+    "intro": "这篇论文被纳入仓库，是因为它和 `persistent memory` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Most 4-bit AdamW optimizers compress optimizer states to 0.51-1.00 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p.\n\n进一步看，论文的核心做法或实验重点可以概括为：We present ZipSRAdamW (v0.1.0 baseline, updated through v0.2.9; pure Python/Triton, zero C++ extensions, Apache-2.0), which removes the FP32 master copy on dense 2D blocks while keeping full elementwise second moments...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "persistent memory"
+    ],
+    "one_liner": "Most 4-bit AdamW optimizers compress optimizer states to 0.51-1.00 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p.",
+    "published": "2026-12-20",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：persistent memory\n- 检索关键词命中：persistent memory\n- 来源分类信息：cs.LG",
+    "slug": "zipsradamw-masterless-4-bit-adamw-via-emb32-ln32-protection-zero-division-precon",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.32866v3",
+    "tags": [
+      "persistent memory"
+    ],
+    "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
+    "updated": "2026-12-27",
+    "url": "http://arxiv.org/abs/2612.32866v3",
+    "venue": ""
+  },
+  {
+    "abstract": "Stateful dialogue agents can store the information needed for a request yet answer from stale or distracting memories. Memory access must therefore determine which stored information reaches the generator. Existing systems largely rely on embedding similarity, which captures topical relatedness but not whether a memory remains valid, matters to the user, or may harm the answer. We formulate access as a utility decision and introduce GATE, a training-free inference-time policy that scores candidate memories along three dimensions. Persistence estimates temporal validity, Benefit captures long-term user value, Cost penalizes situational mismatch as a proxy for potential inclusion harm. GATE ranks candidates by this utility and operates on candidate pools from existing memory stores. Across LoCoMo and LongMemEval, GATE improves a human-validated large language model judge score by 10.95 and 2.6 points over a same-store similarity baseline, particularly on questions that require temporal resolution or combining several memories. Applied to A-Mem's candidate pool, it improves the judge score by 16.4 points without retraining. Ablations show that the three terms address distinct failure modes and that Cost is necessary across the evaluated question types. These results establish memory access as a separate dimension of long-term memory quality, while its reliability remains dependent on the language model-based utility estimates.",
+    "authors": [
+      "Anne Dedert",
+      "Frederic Kirstein",
+      "Terry Ruas",
+      "Bela Gipp"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "id": "2612.43628v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Stateful dialogue agents can store the information needed for a request yet answer from stale or distracting memories.\n\n进一步看，论文的核心做法或实验重点可以概括为：Memory access must therefore determine which stored information reaches the generator.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "long-term memory"
+    ],
+    "one_liner": "Stateful dialogue agents can store the information needed for a request yet answer from stale or distracting memories.",
+    "published": "2026-12-27",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, long-term\n- 检索关键词命中：long-term memory\n- 来源分类信息：cs.CL, cs.AI",
+    "slug": "which-memories-should-a-dialogue-agent-use-utility-based-access-to-long-term-mem",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.43628v1",
+    "tags": [
+      "agent",
+      "long-term"
+    ],
+    "title": "Which Memories Should a Dialogue Agent Use? Utility-Based Access to Long-Term Memory",
+    "updated": "2026-12-27",
+    "url": "http://arxiv.org/abs/2612.43628v1",
+    "venue": ""
+  },
+  {
+    "abstract": "The accuracy reported for a retrieval-augmented generation or agent-memory system can mislead when its questions are answerable without retrieval, when its judge or answer key grades incorrectly, or when the comparison gives competing systems different token budgets. ProvGauge is an open-source audit that tests for each of these on a team's own questions, corpus, and logs: Regime measures accuracy without documents, Grader Audit compares a panel of judges and checks the answer key, and Lift compares the system with flat retrieval at equal tokens. We measured each diagnostic's error rates on cases with known answers. For planted differences from -10 to +15 points, when Lift declared one system more accurate, it was the correct one; with 200 questions it detected a 10-point gain in 97% to 100% of replicates, and falsely found equivalence in 0.5%. The answer-key auditor flagged all 30 keys with planted errors, but half or more of its flags on real keys were false, so a person must review them. An audit of Mem0 on 400 LoCoMo questions shows how much these choices matter. At equal evidence tokens, Mem0's memories were 14 to 16 points more accurate than flat retrieval; once the baselines also received the tokens that Mem0 spent building its memory, flat retrieval was 6 to 7 points more accurate. With every question removed whose key our review or an independent audit of LoCoMo found wrong, flat retrieval still led by 5.2 points, short of significance under the majority grades. A strict judge, applied to every system alike, cut Mem0's lead by about half, and on the first 120 questions it left the comparison unresolved. Who grades can change the size of a reported difference, and which tokens count can reverse its direction. ProvGauge reports these effects with measured error rates, so a team can judge whether the added complexity of a retrieval or memory architecture improves accuracy.",
+    "authors": [
+      "Jason McInerney"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.IR",
+      "cs.LG"
+    ],
+    "id": "2612.43880v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：The accuracy reported for a retrieval-augmented generation or agent-memory system can mislead when its questions are answerable without retrieval, when its judge or answer key grades incorrectly, or when the...\n\n进一步看，论文的核心做法或实验重点可以概括为：ProvGauge is an open-source audit that tests for each of these on a team's own questions, corpus, and logs: Regime measures accuracy without documents, Grader Audit compares a panel of judges and checks the answer...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory"
+    ],
+    "one_liner": "The accuracy reported for a retrieval-augmented generation or agent-memory system can mislead when its questions are answerable without retrieval, when its judge or answer key...",
+    "published": "2026-12-27",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, retrieval\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.CL, cs.IR, cs.LG",
+    "slug": "auditing-rag-and-agent-memory-evaluations-with-measured-error-rates",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.43880v1",
+    "tags": [
+      "agent",
+      "retrieval"
+    ],
+    "title": "Auditing RAG and Agent-Memory Evaluations with Measured Error Rates",
+    "updated": "2026-12-27",
+    "url": "http://arxiv.org/abs/2612.43880v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Association lets a cue activate related representations, supporting memory retrieval and flexible reasoning. Explaining this requires accounting for both how an association unfolds and why one destination is chosen over alternatives; similarity- or barrier-only accounts do not jointly explain both. We introduce a landscape model in which modes of a representation density define associative states and calibrated gradient diffusion connects their basins. The model separates three quantities: fixed-duration reference-tube probabilities governed by the full Onsager-Machlup action, the weak-noise scale of direct escape set by exit barriers, and next-state choice obtained by normalizing competing exit rates. This links landscape geometry to associative paths and destination choices: local curvature shapes reference-tube preference, while competition among accessible destinations governs selection. Across controlled benchmarks and natural-language representations, simulations confirm barrier-governed escape and competing-exit scaling, a moving-tube PDE recovers full Onsager-Machlup path ordering where quadratic truncation fails, and a fixed-center weight intervention reverses the dominant destination. In anisotropic landscapes learned from natural text, 24D simulations confirm curvature-driven choice reversal beyond barrier-only predictions, and a 300D co-occurrence score reduces conditional perplexity by 11.3%-15.6% on held-out human free association over matched baselines.",
+    "authors": [
+      "Yancheng Li",
+      "Tieliang Gong",
+      "Yifei Zheng",
+      "Yong-Jin Liu"
+    ],
+    "categories": [
+      "cs.LG"
+    ],
+    "id": "2612.43353v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `benchmark, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Association lets a cue activate related representations, supporting memory retrieval and flexible reasoning.\n\n进一步看，论文的核心做法或实验重点可以概括为：Explaining this requires accounting for both how an association unfolds and why one destination is chosen over alternatives; similarity- or barrier-only accounts do not jointly explain both.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory retrieval"
+    ],
+    "one_liner": "Association lets a cue activate related representations, supporting memory retrieval and flexible reasoning.",
+    "published": "2026-12-27",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：benchmark, retrieval\n- 检索关键词命中：memory retrieval\n- 来源分类信息：cs.LG",
+    "slug": "a-landscape-theory-of-association-paths-and-choices-in-representation-space",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.43353v1",
+    "tags": [
+      "benchmark",
+      "retrieval"
+    ],
+    "title": "A Landscape Theory of Association: Paths and Choices in Representation Space",
+    "updated": "2026-12-27",
+    "url": "http://arxiv.org/abs/2612.43353v1",
+    "venue": ""
+  },
+  {
     "abstract": "Large tool libraries require information retrieval (IR) models to narrow tool candidates before LLM processing. In realistic multi-turn tool-use interactions, the current user request may omit evidence needed for the tool call, making accurate tool retrieval depend on whole context. Existing context-retrieval methods are not tailored to multi-turn tool use, while current benchmarks, featuring short histories and easily distinguishable gold tools, make this limitation difficult to detect. We present SMARTool, a context retrieval framework that organizes interaction history into typed, independently selectable records and ranks them by retrieval utility. To make this utility observable, we construct a stress setting that combines long histories with confusable, non-substitutable tools. Our Counterfactual Utility Learning (CUL) uses a frozen teacher to measure each record's effect on target-tool recall and distills this signal into a lightweight selector. SMARTool raises in-domain Recall@10 from 44.46 to 49.58 over query-only retrieval. More notably, under a one-record budget on T1, it achieves 40.74 Recall@10, outperforming the strongest evaluated relevance scorer by 20.56 points averaged across BGE and E5, while also improving two downstream pipelines without retraining.",
     "authors": [
       "Guancen Li",
@@ -62,6 +568,72 @@
     "venue": ""
   },
   {
+    "abstract": "Large language models increasingly answer many questions about the same long document, such as a report, a codebase or a chat history. To do so, they keep an internal memory of the document, the key-value (KV) cache, which grows with the document and can take gigabytes of GPU memory. Compressing this cache once and reusing it for every question saves memory, but it forces a hard choice: what to keep, before any question is known. Current methods make this choice with stand-in objectives, such as how well the model can reconstruct the document, rather than how well it can answer questions about it. We show that this choice is often miscalibrated: KVzip, the strongest such method in our tests, concentrates its memory on a few attention heads that copy text and leaves many others almost empty. We propose HAPC (History-Aware Probe Correction), a simple, training-free fix. Before compressing, the model reads the document with five generic questions, such as \"What is this document mainly about?\", whose attention shows where the model looks when it answers questions. HAPC uses this signal to correct an existing compression method at exactly the same memory. Across five open models (3B-12B parameters) and four benchmarks, HAPC raises KVzip's average accuracy at 20% of the original memory from 80.4% to 89.2%, for about 10% extra one-time compute per document. It raises average accuracy for every model we test, with the largest gains on long documents, where compression is hardest. Our analysis also yields a simple lesson: giving every head a small minimum share fixes much of the budget problem, and the probe questions add most by choosing which parts of the document each head keeps.",
+    "authors": [
+      "Shesadree Priyadarshani",
+      "Jessica Sena",
+      "Parisa Rashidi",
+      "Andrea Ramirez Salgado"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "id": "2612.42997v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `benchmark, compression` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Large language models increasingly answer many questions about the same long document, such as a report, a codebase or a chat history.\n\n进一步看，论文的核心做法或实验重点可以概括为：To do so, they keep an internal memory of the document, the key-value (KV) cache, which grows with the document and can take gigabytes of GPU memory.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory compression"
+    ],
+    "one_liner": "Large language models increasingly answer many questions about the same long document, such as a report, a codebase or a chat history.",
+    "published": "2026-12-26",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：benchmark, compression\n- 检索关键词命中：memory compression\n- 来源分类信息：cs.LG, cs.CL",
+    "slug": "hapc-history-aware-probe-correction-for-query-agnostic-kv-cache-compression",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.42997v1",
+    "tags": [
+      "benchmark",
+      "compression"
+    ],
+    "title": "HAPC: History-Aware Probe Correction for Query-Agnostic KV Cache Compression",
+    "updated": "2026-12-26",
+    "url": "http://arxiv.org/abs/2612.42997v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Autonomous driving planners often generate multiple plausible trajectory proposals for the same scene. The challenge is to select the safest and most effective proposal when these candidates lead to different driving outcomes. We introduce DriveMem, a graph-memory framework for experience-guided selection from multimodal trajectory proposals. During offline candidate evaluation, DriveMem evaluates the selected trajectory and its alternatives. Successful selections and improved alternatives are organized into prototypes indexed by observable driving conditions and linked to their trajectory records. At inference time, a bounded, rarity-aware memory retrieves related prototypes, while a residual critic combines retrieved trajectory features with planner and scene features to predict each candidate's score change relative to the original choice. A risk gate switches candidates only when the predicted aggregate gain exceeds a calibrated threshold, and the predicted safety-score decreases remain within a specified tolerance. DriveMem achieves 91.6 PDMS on NAVSIM v1, 88.1 EPDMS on NAVSIM v2, and 24.67 combined EPDMS on NAVHARD. It also achieves the lowest reported displacement error at both 3s and 5s on the validation and test splits of WOD-E2E. These results show that offline-evaluated experience can improve selection among multimodal trajectory proposals without retraining the base planner or generating trajectories outside its candidate set.",
+    "authors": [
+      "Haipeng Liu",
+      "Ben Lu",
+      "Huimin Wang",
+      "Yiming Shu",
+      "Pei Liu",
+      "Bihao Cui",
+      "Teng Zhang",
+      "Kun Zhan",
+      "Jun Ma"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.IR"
+    ],
+    "id": "2612.42869v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `memory research` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Autonomous driving planners often generate multiple plausible trajectory proposals for the same scene.\n\n进一步看，论文的核心做法或实验重点可以概括为：The challenge is to select the safest and most effective proposal when these candidates lead to different driving outcomes.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory retrieval"
+    ],
+    "one_liner": "Autonomous driving planners often generate multiple plausible trajectory proposals for the same scene.",
+    "published": "2026-12-26",
+    "relevance": "- 来源：arXiv\n- 检索关键词命中：memory retrieval\n- 来源分类信息：cs.RO, cs.IR",
+    "slug": "drivemem-graph-memory-for-experience-guided-trajectory-selection-in-autonomous-d",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.42869v1",
+    "tags": [],
+    "title": "DriveMem: Graph Memory for Experience-Guided Trajectory Selection in Autonomous Driving",
+    "updated": "2026-12-26",
+    "url": "http://arxiv.org/abs/2612.42869v1",
+    "venue": ""
+  },
+  {
     "abstract": "Modern agents already keep long build logs, repositories, and desktop transcripts in plain text, yet full key-value (KV) caches grow linearly with history. Sliding windows bound GPU memory, but drop earlier instructions that still apply, and a complete archive helps little when a later request gives no reminder to search it. What an agent should remember depends on what it can recover, and when it knows what to look for. Given a plain-text archive, we study SpillKV, a bounded-working-memory paradigm organized by when the question is known and built around the division of labor in hybrid recurrent-attention backbones (GDN + GQA). When the next request is unknown, a lightweight write-time router learns recoverable forgetting: keeping implicit constraints that would otherwise go unsearched while letting easily locatable passages spill to the archive, outperforming forced retention even when allowed to leave slots empty. When the question is known, query-first streaming pins the question in front and reads arbitrarily long inputs in one pass under constant GPU memory: GDN recurrent state tracks what to look for across chunks, while a bounded GQA pool preserves what was said via online rescoring. On frozen 9B and 35B models up to 1M tokens, SpillKV approaches full-context KV caching on long-document benchmarks, and matches or surpasses it on implicit-constraint and selective-retention tasks, at a fixed memory footprint. The same task-guided principle transfers to continuous desktop and video streams (SpillKV-Vision), bounding active visual KV while preserving accuracy; across both text and vision, recognizing autonomously when evidence is missing remains the central open challenge.",
     "authors": [
       "Yingming Mao",
@@ -90,6 +662,35 @@
     "title": "SpillKV: Recoverable Forgetting with Bounded Working Memory",
     "updated": "2026-12-25",
     "url": "http://arxiv.org/abs/2612.24831v2",
+    "venue": ""
+  },
+  {
+    "abstract": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
+    "authors": [
+      "MemoraX AI Team"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.37536v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control...\n\n进一步看，论文的核心做法或实验重点可以概括为：We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "long-term memory"
+    ],
+    "one_liner": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone...",
+    "published": "2026-12-22",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, long-term\n- 检索关键词命中：long-term memory\n- 来源分类信息：cs.AI",
+    "slug": "learning-what-to-remember-dedicated-memory-writers-for-long-term-ai-agents",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.37536v2",
+    "tags": [
+      "agent",
+      "benchmark",
+      "long-term"
+    ],
+    "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+    "updated": "2026-12-25",
+    "url": "http://arxiv.org/abs/2612.37536v2",
     "venue": ""
   },
   {
