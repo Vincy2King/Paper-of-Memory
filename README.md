@@ -39,19 +39,21 @@ python3 scripts/update_papers.py --build-only
 
 ## Repository Snapshot
 
-- Total tracked papers: **2024**
-- Last generated: **2026-12-29**
+- Total tracked papers: **2026**
+- Last generated: **2026-12-30**
 
 ## Papers by Source
 
 - ACL Anthology: **24**
-- arXiv: **1854**
+- arXiv: **1856**
 - OpenReview: **146**
 
 ## Latest Papers
 
 | Date | Source | Paper | Tags |
 | --- | --- | --- | --- |
+| 2026-12-29 | arXiv | [TandemMem: Sparse-Write, Tandem-Read Memory for Multi-Party Conversations](content/papers/tandemmem-sparse-write-tandem-read-memory-for-multi-party-conversations.md) | context, conversation, long-term |
+| 2026-12-29 | arXiv | [MemGist: Towards Autonomous Hybrid Memory for Large Language Models](content/papers/memgist-towards-autonomous-hybrid-memory-for-large-language-models.md) | agent, benchmark, compression |
 | 2026-12-28 | arXiv | [TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory](content/papers/timingattack-repair-resilient-targeted-poisoning-of-dynamic-graph-based-agent-me.md) | agent |
 | 2026-12-28 | arXiv | [The Company You Keep: Modeling Product Context for Search Advertising Image Generation](content/papers/the-company-you-keep-modeling-product-context-for-search-advertising-image-gener.md) | context |
 | 2026-12-28 | arXiv | [SPECTRA: Structured Pointer Evidence Compilation over Trajectories for Long-Horizon Agentic Memory](content/papers/spectra-structured-pointer-evidence-compilation-over-trajectories-for-long-horiz.md) | agent, benchmark, retrieval |
@@ -70,8 +72,6 @@ python3 scripts/update_papers.py --build-only
 | 2026-12-26 | arXiv | [SMARTool: Structured Memory-Augmented Retrieval for Realistic Multi-Turn Tool Selection](content/papers/smartool-structured-memory-augmented-retrieval-for-realistic-multi-turn-tool-sel.md) | benchmark, context, retrieval |
 | 2026-12-26 | arXiv | [Memory and Sample Complexity of Learning Parities and Boolean Polynomials](content/papers/memory-and-sample-complexity-of-learning-parities-and-boolean-polynomials.md) | working memory |
 | 2026-12-26 | arXiv | [HAPC: History-Aware Probe Correction for Query-Agnostic KV Cache Compression](content/papers/hapc-history-aware-probe-correction-for-query-agnostic-kv-cache-compression.md) | benchmark, compression |
-| 2026-12-26 | arXiv | [DriveMem: Graph Memory for Experience-Guided Trajectory Selection in Autonomous Driving](content/papers/drivemem-graph-memory-for-experience-guided-trajectory-selection-in-autonomous-d.md) | memory |
-| 2026-12-25 | arXiv | [SpillKV: Recoverable Forgetting with Bounded Working Memory](content/papers/spillkv-recoverable-forgetting-with-bounded-working-memory.md) | agent, benchmark, context |
 
 ## Suggested GitHub Setup
 
