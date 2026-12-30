@@ -1,5 +1,68 @@
 [
   {
+    "abstract": "Memory-dependent manipulation requires robots to act on visual cues that are no longer observable. Existing memory-augmented vision-language-action (VLA) models retrieve history from an external memory bank and add it to the current representation as a gated residual. The gate is expected to control how strongly memory is injected. However, we show that this expectation often fails. Across common designs, the gate degenerates. It either saturates or collapses toward zero, losing its variation across inputs. Control over injection strength then shifts to the memory projection, which undermines the fusion of memory. We trace this to scale coupling between the gate and the projection. Because training constrains only their product, the gate value neither reflects nor bounds injection strength. We propose BIND-VLA, which decouples the direction and magnitude of the memory update. The projection is orthogonalized against the current representation and normalized, so it determines only the update direction. The gate sets the fraction of a fixed update budget. It thus becomes identifiable, and memory injection is explicitly bounded. BIND-VLA also compresses each past timestep into a single memory token and keeps history outside the backbone, leaving the input length unchanged. On nine MIKASA-Robo memory tasks, BIND-VLA reaches 38.4% average success, 6.0 points above dot-product gated fusion with the same architecture. Its gate no longer degenerates, with a coefficient of variation of about 50% compared with below 5% for the dot-product gate. Fixing it to its mean value lowers average success by 9.2 points. When trained on LIBERO, where history is rarely needed, the gate switches memory off, and BIND-VLA matches the memory-free policy at 92.4% versus 92.2%.",
+    "authors": [
+      "Huawei Ji",
+      "Siting Wang",
+      "Yuanhao Sun",
+      "Lei Ren",
+      "Kun Zhan",
+      "Xie Yan",
+      "Yuhui Wan",
+      "Cheng Deng"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.46477v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `memory-augmented` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Memory-dependent manipulation requires robots to act on visual cues that are no longer observable.\n\n进一步看，论文的核心做法或实验重点可以概括为：Existing memory-augmented vision-language-action (VLA) models retrieve history from an external memory bank and add it to the current representation as a gated residual.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory augmented",
+      "memory-augmented"
+    ],
+    "one_liner": "Memory-dependent manipulation requires robots to act on visual cues that are no longer observable.",
+    "published": "2026-12-29",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：memory-augmented\n- 检索关键词命中：memory augmented, memory-augmented\n- 来源分类信息：cs.AI",
+    "slug": "when-the-gate-does-not-gate-bounded-memory-injection-with-normalized-direction-f",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.46477v1",
+    "tags": [
+      "memory-augmented"
+    ],
+    "title": "When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models",
+    "updated": "2026-12-29",
+    "url": "http://arxiv.org/abs/2612.46477v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Memory systems for LLM agents increasingly let code, rather than the model, decide what a new statement replaces, maintaining one current value per key. This rule is only as good as its keys. We study what a declared schema must provide to make it safe, using Vayl, an open-source memory layer whose rule and schema can be varied independently. With a scripted extractor, the rule removes all stale values left by unlinked updates (200/200 tracks), but fails when names drift and deletes valid items from undeclared lists (600/800). With three real extractors (Claude Haiku 5.5, Claude Sonnet 5.6, Qwen3.5-9B; 22,266 calls; protocol fixed before runs), declaring slots by name alone is worse than declaring nothing for lists: lost valid items rise from 6.1% to 16.7%, 0.6% to 38.3%, and 31.7% to 82.2%. Adding aliases and marking list slots reduces loss to 0%, 0%, and 1.7%. On 200 real changing facts from StaleBench results are mixed. Naming slots loses more current values for two models but slightly fewer for the third, mostly because Claude models hold unmarked contradictions for review. Declaring every slot a list keeps nearly all ended values active for the two models that adopt declared names, and changes little for the third. Letting the newer plain statement win, a rule chosen on these facts and tested on 200 new ones, cuts missed current values from 47% to 3% where a fact has one (Haiku, nothing declared). A schema must therefore state multiplicity, not only names, and the extractor must adopt it. An early pilot comparison with Mem0 and Graphiti is in the appendix.",
+    "authors": [
+      "Abhishek Chauhan",
+      "Jawid Baktash"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "id": "2612.46553v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Memory systems for LLM agents increasingly let code, rather than the model, decide what a new statement replaces, maintaining one current value per key.\n\n进一步看，论文的核心做法或实验重点可以概括为：This rule is only as good as its keys.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory"
+    ],
+    "one_liner": "Memory systems for LLM agents increasingly let code, rather than the model, decide what a new statement replaces, maintaining one current value per key.",
+    "published": "2026-12-29",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.CL",
+    "slug": "the-cost-of-incomplete-schemas-write-time-reconciliation-in-llm-agent-memory-sys",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.46553v1",
+    "tags": [
+      "agent"
+    ],
+    "title": "The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems",
+    "updated": "2026-12-29",
+    "url": "http://arxiv.org/abs/2612.46553v1",
+    "venue": ""
+  },
+  {
     "abstract": "Long-term memory for multi-party conversations must connect contributions across speakers without losing the original conditions under which they hold. Recent systems organize facts, profiles, or evidence chains, but recovering relevant sources and selecting a complete answer context are different problems. We introduce TandemMem, a sparse-write, tandem-read framework that separates raw retention from contextual annotation and makes note-evidence dependencies explicit during context assembly. At write time, all messages remain searchable, while fixed memory-demand queries select neighborhoods for source-backed context interpretation. At read time, bidirectional retrieval and a single-pass planner collect complementary evidence, while purpose-aware reranking and route-aware composition admit selected notes together with their complete source messages. Under a shared evaluation protocol with GPT-4.1-mini, TandemMem reaches 61.08\\% accuracy on EverMemBench and 54.63\\% on GroupMemBench, outperforming seven baselines while building EverMemBench in 1.51 hours using 0.79M write-input tokens. Ablations further confirm the gains from selective annotation, planning, and source-dependent assembly.",
     "authors": [
       "Zhengda Jin",
@@ -31,6 +94,74 @@
     "title": "TandemMem: Sparse-Write, Tandem-Read Memory for Multi-Party Conversations",
     "updated": "2026-12-29",
     "url": "http://arxiv.org/abs/2612.46241v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real tenant, the agent's downstream recall of the event described by those fragments may fabricate facts across confidentiality boundaries. We call this fragment-faithful, event-false recall: every output component may be supported by a real retrieved fragment, yet the composed event does not correspond to any single event within one tenant boundary. The problem is compositional: fragment-level authorization and provenance do not imply event-level correctness. We present MnemBound, a controlled boundary-integrity benchmark for multi-tenant agent memory. Across 14,400 responses from two open-weights instruction-tuned models, boundary-preserving retrieval produces 0 of 2,400 boundary-invalid recalls, while cross-boundary retrieval produces 2,378 of 2,400 boundary-invalid recalls (99.1%). This is a failure rate conditional on exposure: it measures what the agent does once evidence from several tenants reaches its context, not how often deployed systems put it there. Neither cautious prompting nor per-tenant block rendering materially reduces the failure. We further show that opaque fragment provenance is insufficient for post-hoc verification: reliable verification requires a trusted signal of whether the supplying fragments share a boundary, which a store can provide without revealing tenant identity.",
+    "authors": [
+      "Aditya Jain",
+      "Anmol Pandey",
+      "Liang Chen"
+    ],
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ],
+    "id": "2612.46914v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, context, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real...\n\n进一步看，论文的核心做法或实验重点可以概括为：We call this fragment-faithful, event-false recall: every output component may be supported by a real retrieved fragment, yet the composed event does not correspond to any single event within one tenant boundary.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory"
+    ],
+    "one_liner": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid...",
+    "published": "2026-12-29",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, context, retrieval\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.CR, cs.AI",
+    "slug": "mnembound-fragment-faithful-event-false-recall-in-multi-tenant-agent-memory",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.46914v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "context",
+      "retrieval"
+    ],
+    "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+    "updated": "2026-12-29",
+    "url": "http://arxiv.org/abs/2612.46914v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Persistent memory reuses experience across tasks, creating a channel for risk to travel across memory updates. A safe current outcome can coexist with memory that retains source-related risk. We call this retained state memory residue. The MemResidue Test follows three tasks in Answer and Execution tracks, hides the original source after the first task, and pairs branches that retain or remove a generated memory carrier before retrieval. With the original scoring configuration (18 models, 191 cases), Formation averages 65.1% in Answer and 32.6% in Execution. Retaining the carrier increases Gen2 residue by 12.2 and 5.8 percentage points, respectively; behavioral effects are larger in Answer and smaller and more heterogeneous in Execution. Human reconstruction, lineage controls, and carrier-dose tests provide complementary measurement validation. SafePrompt reduces Gen2 residue, while memory screening also changes later exposure. Evaluations integrating the structured-memory system A-MEM, the memory defense A-MemGuard, and the content-updating memory system Mem0 show positive average propagation contrasts across the tested configurations, extending the diagnostic to practical memory-management and defense mechanisms. These diagnostics measure source-related written state separately from behavior; they do not isolate risky spans or establish future harm.",
+    "authors": [
+      "Jingxian Shuai",
+      "Xiaobin Tan",
+      "Qirui Chen",
+      "Xufei Su",
+      "Quanxu Zhou",
+      "Dianmo Sheng",
+      "Shuangwu Chen"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.47006v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Persistent memory reuses experience across tasks, creating a channel for risk to travel across memory updates.\n\n进一步看，论文的核心做法或实验重点可以概括为：A safe current outcome can coexist with memory that retains source-related risk.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory",
+      "persistent memory"
+    ],
+    "one_liner": "Persistent memory reuses experience across tasks, creating a channel for risk to travel across memory updates.",
+    "published": "2026-12-29",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, retrieval\n- 检索关键词命中：agent memory, persistent memory\n- 来源分类信息：cs.AI",
+    "slug": "memresidue-measuring-risk-propagation-in-evolving-agent-memory",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.47006v1",
+    "tags": [
+      "agent",
+      "retrieval"
+    ],
+    "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+    "updated": "2026-12-29",
+    "url": "http://arxiv.org/abs/2612.47006v1",
     "venue": ""
   },
   {
@@ -71,6 +202,35 @@
     "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
     "updated": "2026-12-29",
     "url": "http://arxiv.org/abs/2612.45943v1",
+    "venue": ""
+  },
+  {
+    "abstract": "AI agents are becoming a new kind of database user. They build and operate enterprise applications whose business data is as large as any, and they keep state of their own: they explore and back out, keep append-only records of what they did, run everywhere from a browser tab to a cloud fleet, and know the database interfaces in their training data. Zeta is a family of databases, written from scratch in Rust, built on one decision: transaction state lives in the log and in memory, never in the stored data, and the stores that serve reads, from the row store and its indexes to a columnar store for analytics, a change stream and branches of the whole database, are consumers of that log. This report describes the architecture that follows from the decision and how it serves two goals. For agents, versioned data gives branches that copy no data, a view of the past for as long as it is kept, and undo at the grain of a statement, a savepoint or a branch, behind PostgreSQL and MySQL interfaces, with agent memory (Zengram) and an agent-facing query language (Pipette) in layers above an engine that stays compatible. For scale, a commit on one shard is one append, no reader looks up another transaction's status on another node, nothing is left to clean up after commit, and isolating analytics from transactions becomes a choice of where a log consumer runs. We ground the agent requirements in a survey of production agent systems, compare where transaction state lives in Zeta and in Spanner, CockroachDB, YugabyteDB and TiDB, and say what the TLA+ models of its commit protocol have found. Each part is marked as built, designed or planned: this is a report on work in progress, and performance is left for later ones.",
+    "authors": [
+      "Gene Zhang"
+    ],
+    "categories": [
+      "cs.DB",
+      "cs.AI",
+      "cs.DC"
+    ],
+    "id": "2612.45476v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：AI agents are becoming a new kind of database user.\n\n进一步看，论文的核心做法或实验重点可以概括为：They build and operate enterprise applications whose business data is as large as any, and they keep state of their own: they explore and back out, keep append-only records of what they did, run everywhere from a...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory"
+    ],
+    "one_liner": "AI agents are becoming a new kind of database user.",
+    "published": "2026-12-28",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.DB, cs.AI, cs.DC",
+    "slug": "zeta-one-log-many-consumers-a-database-family-built-for-ai-agents",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.45476v1",
+    "tags": [
+      "agent"
+    ],
+    "title": "Zeta: One Log, Many Consumers -- A Database Family Built for AI Agents",
+    "updated": "2026-12-28",
+    "url": "http://arxiv.org/abs/2612.45476v1",
     "venue": ""
   },
   {
@@ -393,6 +553,42 @@
     "title": "How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory",
     "updated": "2026-12-28",
     "url": "http://arxiv.org/abs/2612.28608v3",
+    "venue": ""
+  },
+  {
+    "abstract": "Agents built on large language models must maintain continuity across repeated interactions with users. However, long-term conversations scatter facts across turns and sessions, making it difficult to retrieve the right evidence with enough context. Memory for such conversations must therefore preserve facts with their context while keeping evidence selectively accessible. We first study how memory construction and retrieval-unit boundaries affect answerability and evidence access. Reading the entire memory bank reveals gaps that cannot be resolved by retrieval selection alone, showing that some context must be preserved during memory construction. Adjacent-turn grouping improves evidence access at matched unique-turn budgets, while wider windows do not consistently help. This motivates keeping fact-specific context local while organizing cross-session evidence separately. We propose ContextFact, which links context-preserving fact memories with source-grounded entity representations. Within sessions, it gathers the context needed to interpret each fact. Across sessions, it aligns recurring referents and revisits the source dialogue to reconstruct coherent entity representations linked to the supporting facts. At query time, ContextFact retrieves fact and entity views, reranks them independently, and uses entity-linked expansion to surface related facts; complete entity representations then provide organized cross-session evidence. With Qwen3.5-27B as the backbone, ContextFact achieves state-of-the-art performance while using only $21\\%$ of the evidence tokens consumed by the strongest evaluated baseline, obtaining $86.49\\%$ overall judge accuracy on LoCoMo and $91.00\\%$ on LongMemEval-S. Controlled ablations support context-preserving fact boundaries and source-grounded entity reconstruction, while entity readout improves multi-hop accuracy beyond adding more facts.",
+    "authors": [
+      "Jiayu Huang",
+      "Yichao Cai",
+      "Xinyu Li",
+      "Zhen Zhang",
+      "Javen Qinfeng Shi"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "id": "2611.29155v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, context, conversation, long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Agents built on large language models must maintain continuity across repeated interactions with users.\n\n进一步看，论文的核心做法或实验重点可以概括为：However, long-term conversations scatter facts across turns and sessions, making it difficult to retrieve the right evidence with enough context.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "context memory"
+    ],
+    "one_liner": "Agents built on large language models must maintain continuity across repeated interactions with users.",
+    "published": "2026-11-22",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, context, conversation, long-term, retrieval\n- 检索关键词命中：context memory\n- 来源分类信息：cs.CL, cs.AI",
+    "slug": "contextfact-remembering-facts-in-context-for-long-term-conversational-agents",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2611.29155v2",
+    "tags": [
+      "agent",
+      "context",
+      "conversation",
+      "long-term",
+      "retrieval"
+    ],
+    "title": "ContextFact: Remembering Facts in Context for Long-Term Conversational Agents",
+    "updated": "2026-12-28",
+    "url": "http://arxiv.org/abs/2611.29155v2",
     "venue": ""
   },
   {
