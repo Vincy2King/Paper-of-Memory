@@ -65,6 +65,38 @@
     "venue": ""
   },
   {
+    "abstract": "Existing multimodal memory frameworks often retrieve relevant frames yet still misidentify the target referent, misread endpoint states, or misjudge the temporal predicate when generating or verifying natural-language claims over sparse longitudinal observations---where acquisition shifts, shifted spatial references, and unobserved intervals constrain what a statement can entail. We introduce HASTE, a cross-domain benchmark that disentangles historical retrieval from linguistic and evidential comprehension across multi-domain trajectory reporting, claim-level verification, and minimal-pair contrasts over paraphrases, spatial referents, and temporal predicates. We further propose STEM, which checks acquisition and semantic compatibility, grounds each referent at individual visits, and tests temporal predicates against the observed states. Across seven backbones, STEM improves temporal accuracy and key-event coverage on HASTE-Report, outperforms the compared memory baselines on MemEye token F1 and ChronoBench OCM exact interval accuracy, and reduces spatial-reference and temporal-predicate errors. Code is available at https://github.com/wuhan66/STEM.",
+    "authors": [
+      "Han Wu",
+      "Hongyu Chen",
+      "Hongyan Zhang"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.CV"
+    ],
+    "id": "2612.03803v3",
+    "intro": "这篇论文被纳入仓库，是因为它和 `benchmark, episodic, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Existing multimodal memory frameworks often retrieve relevant frames yet still misidentify the target referent, misread endpoint states, or misjudge the temporal predicate when generating or verifying natural-language...\n\n进一步看，论文的核心做法或实验重点可以概括为：We introduce HASTE, a cross-domain benchmark that disentangles historical retrieval from linguistic and evidential comprehension across multi-domain trajectory reporting, claim-level verification, and minimal-pair...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "episodic memory"
+    ],
+    "one_liner": "Existing multimodal memory frameworks often retrieve relevant frames yet still misidentify the target referent, misread endpoint states, or misjudge the temporal predicate when...",
+    "published": "2026-12-02",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：benchmark, episodic, retrieval\n- 检索关键词命中：episodic memory\n- 来源分类信息：cs.AI, cs.CV",
+    "slug": "stem-active-abductive-reasoning-for-long-horizon-sparse-state-evolution-via-spat",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.03803v3",
+    "tags": [
+      "benchmark",
+      "episodic",
+      "retrieval"
+    ],
+    "title": "STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory",
+    "updated": "2026-12-30",
+    "url": "http://arxiv.org/abs/2612.03803v3",
+    "venue": ""
+  },
+  {
     "abstract": "Multi-agent AI systems are usually hardened against adversarial content such as prompt injection, misinformation, or corrupted tool output by monitoring aggregate statistics such as how many agents are compromised or by treating the spread of their resistance levels as a risk signal. We show, both theoretically and on a deployed MAS, that this is the wrong axis. We model a MAS as a weighted contact graph where each agent's resistance to adopting false information induces a susceptibility-weighted transmission matrix and cast propagation risk as an epidemic threshold on that graph. First-order spectral perturbation theory shows that the location of a highly susceptible agent relative to the graph's Perron eigenvector, rather than the variance of the resistance distribution, determines the direction and magnitude of the threshold shift. We verify this theoretically by exhaustively enumerating all potential resistance level placements. At a fixed mean resistance, changing the placement impacts the epidemic threshold by up to 4x more than changing the variance does. We then show that this is not merely an artifact of modeling the system. A chain-propagation diagnostic on a real deployed MAS confirms that a false fact injected at one agent measurably crosses agent boundaries, and aggregate measurements on the same live system match the model's central prediction. In the regime the theory identifies as the \"live cell,\" local agent memory and high resistance heterogeneity, variance alone is a near-null predictor of cascade size (R2 = 0.01), while placement-aware spectral exposure predicts it well (pseudo-R2 = 0.93). Lastly, we connect these results to guarding and monitoring to show that importance-weighted, placement-aware guard selection is not degree centrality in disguise, and under a fixed evaluation budget, placement-aware monitoring lowers cascade-miss rate at every budget tested.",
     "authors": [
       "Zakaria Elghazzali",
@@ -91,6 +123,34 @@
     "title": "Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems",
     "updated": "2026-12-30",
     "url": "http://arxiv.org/abs/2612.47747v1",
+    "venue": ""
+  },
+  {
+    "abstract": "A socially competent dialogue system must remember negotiated expectations without overgeneralizing them across people or settings. We test a falsifiable proposition: numeric state convergence during multi-agent simulation is neither a sufficient proxy for interpersonal adaptation nor a guarantee that exported public transcripts improve a downstream learner over episodic memory alone. We introduce NormGenesis-Evo, an auditable longitudinal generation framework pairing an evidence-linked API engine with a 126-world multilingual GPU experiment (English, Chinese, Korean; Qwen3.5-4B and OLMo 3 7B) across five paired controls (full, memory-only, static, shuffled other-agent history, and no interaction). Auditing state trajectories, behavioral probes, 16 LoRA adapters, 28 order-swapped LLM-judge contrasts (1,152 predictions), and blinded 2x2 evaluation establishes four findings. First, internal acceptance rises from 0.375 to 0.698 (Qwen) and 0.901 (OLMo) in full worlds, yet rises comparably under shuffled histories (0.702, 0.840), with only 35.7% inter-judge stance agreement. Second, full and memory-only adapters produce verbatim identical responses in 51.4% (74/144) of pairs, all eight judge intervals include 0.5, and order flips remove 35.9% and 58.2% of judgments. Third, isolating the relevant history segment at inference repairs cross-domain overtransfer. Fourth, blinded evaluation centers full-versus-memory preference near parity (0.556, 0.444), while history-use and overgeneralization ratings separate scope adherence from boundary violations. Our code and datasets will be released publicly.",
+    "authors": [
+      "Minki Hong"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "id": "2612.44300v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, episodic` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：A socially competent dialogue system must remember negotiated expectations without overgeneralizing them across people or settings.\n\n进一步看，论文的核心做法或实验重点可以概括为：We test a falsifiable proposition: numeric state convergence during multi-agent simulation is neither a sufficient proxy for interpersonal adaptation nor a guarantee that exported public transcripts improve a...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "episodic memory"
+    ],
+    "one_liner": "A socially competent dialogue system must remember negotiated expectations without overgeneralizing them across people or settings.",
+    "published": "2026-12-28",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, episodic\n- 检索关键词命中：episodic memory\n- 来源分类信息：cs.CL",
+    "slug": "normgenesis-evo-does-multi-agent-social-simulation-teach-scope-sensitive-dialogu",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.44300v2",
+    "tags": [
+      "agent",
+      "episodic"
+    ],
+    "title": "NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?",
+    "updated": "2026-12-30",
+    "url": "http://arxiv.org/abs/2612.44300v2",
     "venue": ""
   },
   {

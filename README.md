@@ -39,13 +39,13 @@ python3 scripts/update_papers.py --build-only
 
 ## Repository Snapshot
 
-- Total tracked papers: **2039**
+- Total tracked papers: **2041**
 - Last generated: **2026-12-31**
 
 ## Papers by Source
 
 - ACL Anthology: **24**
-- arXiv: **1869**
+- arXiv: **1871**
 - OpenReview: **146**
 
 ## Latest Papers
@@ -54,7 +54,9 @@ python3 scripts/update_papers.py --build-only
 | --- | --- | --- | --- |
 | 2026-12-30 | arXiv | [SparseMem: LLM-Free Sparse Retrieval for Long-Term Conversational Agent Memory](content/papers/sparsemem-llm-free-sparse-retrieval-for-long-term-conversational-agent-memory.md) | agent, context, conversation |
 | 2026-12-30 | arXiv | [SoulStage: Interactive AI Companions in a Simulated Society](content/papers/soulstage-interactive-ai-companions-in-a-simulated-society.md) | agent, conversation |
+| 2026-12-30 | arXiv | [STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory](content/papers/stem-active-abductive-reasoning-for-long-horizon-sparse-state-evolution-via-spat.md) | benchmark, episodic, retrieval |
 | 2026-12-30 | arXiv | [Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems](content/papers/placement-not-variance-redefining-the-axis-of-security-for-multi-agent-ai-system.md) | agent |
+| 2026-12-30 | arXiv | [NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?](content/papers/normgenesis-evo-does-multi-agent-social-simulation-teach-scope-sensitive-dialogu.md) | agent, episodic |
 | 2026-12-30 | arXiv | [MemResidue: Measuring Risk Propagation in Evolving Agent Memory](content/papers/memresidue-measuring-risk-propagation-in-evolving-agent-memory.md) | agent, retrieval |
 | 2026-12-30 | arXiv | [MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark](content/papers/micar-bench-multi-scenario-intelligent-cockpit-agent-reasoning-benchmark.md) | agent, benchmark, long-term |
 | 2026-12-30 | arXiv | [CMR: Content-Anchored Selective Memory Retrieval for Long-Sequence Recommendation](content/papers/cmr-content-anchored-selective-memory-retrieval-for-long-sequence-recommendation.md) | retrieval |
@@ -70,8 +72,6 @@ python3 scripts/update_papers.py --build-only
 | 2026-12-28 | arXiv | [The Company You Keep: Modeling Product Context for Search Advertising Image Generation](content/papers/the-company-you-keep-modeling-product-context-for-search-advertising-image-gener.md) | context |
 | 2026-12-28 | arXiv | [SPECTRA: Structured Pointer Evidence Compilation over Trajectories for Long-Horizon Agentic Memory](content/papers/spectra-structured-pointer-evidence-compilation-over-trajectories-for-long-horiz.md) | agent, benchmark, retrieval |
 | 2026-12-28 | arXiv | [QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement](content/papers/qcover-coverage-guaranteed-query-synthesis-for-knowledge-self-improvement.md) | agent, benchmark, retrieval |
-| 2026-12-28 | arXiv | [NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?](content/papers/normgenesis-evo-does-multi-agent-social-simulation-teach-scope-sensitive-dialogu.md) | agent, episodic |
-| 2026-12-28 | arXiv | [Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs](content/papers/memory-is-not-enough-multi-axis-utilization-of-long-term-memory-in-llms.md) | benchmark, context, conversation |
 
 ## Suggested GitHub Setup
 
