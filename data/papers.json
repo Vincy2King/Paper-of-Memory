@@ -1,5 +1,206 @@
 [
   {
+    "abstract": "Long-term memory for conversational agents can be formulated as retrieval under a budget, which selects evidence for a question from an extensive history. However, evidence is not always semantically similar to the question, so retrieval requires both semantic and structural information, including long-range relations between topically related turns and local relations between neighboring turns. Existing methods generally extract high-quality structural information with large language models (LLMs) at high cost, whereas efficient alternatives based on dense similarity or keywords miss much indirect evidence. To address this problem, we propose SparseMem, which builds semantic and structural memory from shared learned sparse representations without LLM calls. It encodes each turn as sparsely weighted semantic units that support semantic matching and expose structure: shared units capture long-range relations, while complementary units in neighboring turns capture local relations. Associative retrieval and local contextual matching exploit these relations to recover indirect evidence, which is organized within the budget. Experiments demonstrate that SparseMem outperforms state-of-the-art memory methods on LoCoMo and BEAM 100K, with average relative gains of 9.4\\% in evidence recall and 5.3\\% in answer quality. It also performs comparably to them on LongMemEval. Meanwhile, it builds memory 150 to 3,600 times faster than LLM-based methods.",
+    "authors": [
+      "Zhizhuo Yin",
+      "Yuyang Wang",
+      "Pan Hui"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.IR"
+    ],
+    "id": "2612.47959v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, context, conversation, long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Long-term memory for conversational agents can be formulated as retrieval under a budget, which selects evidence for a question from an extensive history.\n\n进一步看，论文的核心做法或实验重点可以概括为：However, evidence is not always semantically similar to the question, so retrieval requires both semantic and structural information, including long-range relations between topically related turns and local relations...\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory",
+      "long-term memory"
+    ],
+    "one_liner": "Long-term memory for conversational agents can be formulated as retrieval under a budget, which selects evidence for a question from an extensive history.",
+    "published": "2026-12-30",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, context, conversation, long-term, retrieval\n- 检索关键词命中：agent memory, long-term memory\n- 来源分类信息：cs.CL, cs.IR",
+    "slug": "sparsemem-llm-free-sparse-retrieval-for-long-term-conversational-agent-memory",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.47959v1",
+    "tags": [
+      "agent",
+      "context",
+      "conversation",
+      "long-term",
+      "retrieval"
+    ],
+    "title": "SparseMem: LLM-Free Sparse Retrieval for Long-Term Conversational Agent Memory",
+    "updated": "2026-12-30",
+    "url": "http://arxiv.org/abs/2612.47959v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Advances in large language models have made it possible to build AI companions that sustain conversations with users and act autonomously in virtual environments. To simulate human social interaction more closely, we examine how participants influence one another at different time scales. We present SoulStage, a framework for multi-agent social simulation that supports ongoing human participation alongside autonomous AI companions. Its dual message loops allow agents to provide nonverbal feedback before formulating a complete response and to adjust their actions during deliberation as users provide new input and the shared environment changes. A persistent memory hierarchy retrieves relevant experiences through a graph and updates behavioral dispositions and directed social relations through consolidation and reflection. To allow agents' capabilities to evolve through interaction, SoulStage implements bounded recursive self-improvement at the level of individual plug-in modules. Diagnostics from runtime faults guide the generation and validation of program patches. The code is available in our GitHub repository.",
+    "authors": [
+      "Zhaoqi Wang",
+      "Zijian Zhang",
+      "Jiamou Liu"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.47907v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, conversation` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Advances in large language models have made it possible to build AI companions that sustain conversations with users and act autonomously in virtual environments.\n\n进一步看，论文的核心做法或实验重点可以概括为：To simulate human social interaction more closely, we examine how participants influence one another at different time scales.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "persistent memory"
+    ],
+    "one_liner": "Advances in large language models have made it possible to build AI companions that sustain conversations with users and act autonomously in virtual environments.",
+    "published": "2026-12-30",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, conversation\n- 检索关键词命中：persistent memory\n- 来源分类信息：cs.AI",
+    "slug": "soulstage-interactive-ai-companions-in-a-simulated-society",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.47907v1",
+    "tags": [
+      "agent",
+      "conversation"
+    ],
+    "title": "SoulStage: Interactive AI Companions in a Simulated Society",
+    "updated": "2026-12-30",
+    "url": "http://arxiv.org/abs/2612.47907v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Multi-agent AI systems are usually hardened against adversarial content such as prompt injection, misinformation, or corrupted tool output by monitoring aggregate statistics such as how many agents are compromised or by treating the spread of their resistance levels as a risk signal. We show, both theoretically and on a deployed MAS, that this is the wrong axis. We model a MAS as a weighted contact graph where each agent's resistance to adopting false information induces a susceptibility-weighted transmission matrix and cast propagation risk as an epidemic threshold on that graph. First-order spectral perturbation theory shows that the location of a highly susceptible agent relative to the graph's Perron eigenvector, rather than the variance of the resistance distribution, determines the direction and magnitude of the threshold shift. We verify this theoretically by exhaustively enumerating all potential resistance level placements. At a fixed mean resistance, changing the placement impacts the epidemic threshold by up to 4x more than changing the variance does. We then show that this is not merely an artifact of modeling the system. A chain-propagation diagnostic on a real deployed MAS confirms that a false fact injected at one agent measurably crosses agent boundaries, and aggregate measurements on the same live system match the model's central prediction. In the regime the theory identifies as the \"live cell,\" local agent memory and high resistance heterogeneity, variance alone is a near-null predictor of cascade size (R2 = 0.01), while placement-aware spectral exposure predicts it well (pseudo-R2 = 0.93). Lastly, we connect these results to guarding and monitoring to show that importance-weighted, placement-aware guard selection is not degree centrality in disguise, and under a fixed evaluation budget, placement-aware monitoring lowers cascade-miss rate at every budget tested.",
+    "authors": [
+      "Zakaria Elghazzali",
+      "Kenneth Eaton"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.MA"
+    ],
+    "id": "2612.47747v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Multi-agent AI systems are usually hardened against adversarial content such as prompt injection, misinformation, or corrupted tool output by monitoring aggregate statistics such as how many agents are compromised or...\n\n进一步看，论文的核心做法或实验重点可以概括为：We show, both theoretically and on a deployed MAS, that this is the wrong axis.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory"
+    ],
+    "one_liner": "Multi-agent AI systems are usually hardened against adversarial content such as prompt injection, misinformation, or corrupted tool output by monitoring aggregate statistics...",
+    "published": "2026-12-30",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent\n- 检索关键词命中：agent memory\n- 来源分类信息：cs.AI, cs.MA",
+    "slug": "placement-not-variance-redefining-the-axis-of-security-for-multi-agent-ai-system",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.47747v1",
+    "tags": [
+      "agent"
+    ],
+    "title": "Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems",
+    "updated": "2026-12-30",
+    "url": "http://arxiv.org/abs/2612.47747v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Persistent memory reuses experience across tasks, creating a channel for risk to travel across memory updates. A safe current outcome can coexist with memory that retains source-related risk. We call this retained state memory residue. The MemResidue Test follows three tasks in Answer and Execution tracks, hides the original source after the first task, and pairs branches that retain or remove a generated memory carrier before retrieval. With the original scoring configuration (18 models, 191 cases), Formation averages 65.1% in Answer and 32.6% in Execution. Retaining the carrier increases Gen2 residue by 12.2 and 5.8 percentage points, respectively; behavioral effects are larger in Answer and smaller and more heterogeneous in Execution. Human reconstruction, lineage controls, and carrier-dose tests provide complementary measurement validation. SafePrompt reduces Gen2 residue, while memory screening also changes later exposure. Evaluations integrating the structured-memory system A-MEM, the memory defense A-MemGuard, and the content-updating memory system Mem0 show positive average propagation contrasts across the tested configurations, extending the diagnostic to practical memory-management and defense mechanisms. These diagnostics measure source-related written state separately from behavior; they do not isolate risky spans or establish future harm.",
+    "authors": [
+      "Jingxian Shuai",
+      "Xiaobin Tan",
+      "Qirui Chen",
+      "Xufei Su",
+      "Quanxu Zhou",
+      "Dianmo Sheng",
+      "Chenyi Yang",
+      "Shuangwu Chen"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.47006v2",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Persistent memory reuses experience across tasks, creating a channel for risk to travel across memory updates.\n\n进一步看，论文的核心做法或实验重点可以概括为：A safe current outcome can coexist with memory that retains source-related risk.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory",
+      "persistent memory"
+    ],
+    "one_liner": "Persistent memory reuses experience across tasks, creating a channel for risk to travel across memory updates.",
+    "published": "2026-12-29",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, retrieval\n- 检索关键词命中：agent memory, persistent memory\n- 来源分类信息：cs.AI",
+    "slug": "memresidue-measuring-risk-propagation-in-evolving-agent-memory",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.47006v2",
+    "tags": [
+      "agent",
+      "retrieval"
+    ],
+    "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+    "updated": "2026-12-30",
+    "url": "http://arxiv.org/abs/2612.47006v2",
+    "venue": ""
+  },
+  {
+    "abstract": "In-car agents use large language models (LLMs) to interpret user requests and call services such as vehicle control and navigation. They must choose among tools with similar functions, respect safety constraints as vehicle conditions change, and use dialogue and long-term memory to fill in missing details. We introduce MICAR-bench (Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark), a benchmark of 1,000 Chinese-language tasks grounded in five fictional user profiles, life-event timelines, and 300 simulated trips. Its simulator provides a searchable catalog of 500 logical vehicle tools, dynamic vehicle states, persistent memory, and connected services. A unified protocol supports repeated evaluation and trace analysis across agent architectures. We evaluate eight language models and two agent architectures in 45,000 task runs. Reliable execution across repeated runs remains challenging. The best-performing configuration succeeds in all five runs on 75.2% of tasks. With NaiveAgent, Qwen3.8-27B completes 87.8% of tasks at least once in five runs, compared with 11.4% for Qwen3.5-4B (Pass@5). In a controlled test of simple vehicle-control tasks, Qwen3.5-4B echoed earlier replies when dialogue was retained, claiming completion without acting in no-fault histories and reporting the available target tool as busy after earlier failure reports. MICAR-bench provides a testbed for measuring execution reliability and diagnosing failures in in-car agents. We plan to release the task dataset and simulator source code.",
+    "authors": [
+      "Xingqun Li",
+      "Can Gao",
+      "Yongqing Wang",
+      "Gang Wang",
+      "Li Liu",
+      "Ze Yan",
+      "Biqing Huang"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "id": "2612.48363v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent, benchmark, long-term` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：In-car agents use large language models (LLMs) to interpret user requests and call services such as vehicle control and navigation.\n\n进一步看，论文的核心做法或实验重点可以概括为：They must choose among tools with similar functions, respect safety constraints as vehicle conditions change, and use dialogue and long-term memory to fill in missing details.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "long-term memory",
+      "persistent memory"
+    ],
+    "one_liner": "In-car agents use large language models (LLMs) to interpret user requests and call services such as vehicle control and navigation.",
+    "published": "2026-12-30",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent, benchmark, long-term\n- 检索关键词命中：long-term memory, persistent memory\n- 来源分类信息：cs.AI",
+    "slug": "micar-bench-multi-scenario-intelligent-cockpit-agent-reasoning-benchmark",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.48363v1",
+    "tags": [
+      "agent",
+      "benchmark",
+      "long-term"
+    ],
+    "title": "MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark",
+    "updated": "2026-12-30",
+    "url": "http://arxiv.org/abs/2612.48363v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Long interaction histories are cheap to store and expensive to read. A user's record may hold thousands of entries, most of which bear on none of the next clicks, and every identifier in it is tied to the catalog that issued it. We study next-item prediction under a limited readout budget. The reader must read cheaply, keeping only B earlier entries in memory, and the rule it learns for reading them must carry over to a new catalog, where only the offline keys are rebuilt. No current recommender meets both demands, so gains from longer histories stay unattributable and retrieval does not survive a catalog change. We propose Content-Anchored Selective Memory Retrieval (CMR), a method for sequential recommendation that organizes the readout over a fixed budget as a controlled comparison and anchors the most selective readout on content keys that are frozen and built offline from interaction data. The controlled comparison makes the gain attributable to reading or to selection, the frozen keys make a catalog change cost only their rebuilding, and the content anchoring keeps the readout stable where learned identifier keys degenerate. On the Amazon Books and Yelp18 check-in datasets, CMR outperforms all baselines, and the code is available at https://github.com/wpb2007/CMR.",
+    "authors": [
+      "Pinbo Wang",
+      "Zhijie Lai",
+      "Yimei Zhang",
+      "Ruiji Xu",
+      "Linan Zhu",
+      "Zhi Liu",
+      "Guojiang Shen",
+      "Xiangjie Kong",
+      "Xiao Han"
+    ],
+    "categories": [
+      "cs.IR"
+    ],
+    "id": "2612.48366v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `retrieval` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Long interaction histories are cheap to store and expensive to read.\n\n进一步看，论文的核心做法或实验重点可以概括为：A user's record may hold thousands of entries, most of which bear on none of the next clicks, and every identifier in it is tied to the catalog that issued it.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "memory retrieval"
+    ],
+    "one_liner": "Long interaction histories are cheap to store and expensive to read.",
+    "published": "2026-12-30",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：retrieval\n- 检索关键词命中：memory retrieval\n- 来源分类信息：cs.IR",
+    "slug": "cmr-content-anchored-selective-memory-retrieval-for-long-sequence-recommendation",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.48366v1",
+    "tags": [
+      "retrieval"
+    ],
+    "title": "CMR: Content-Anchored Selective Memory Retrieval for Long-Sequence Recommendation",
+    "updated": "2026-12-30",
+    "url": "http://arxiv.org/abs/2612.48366v1",
+    "venue": ""
+  },
+  {
     "abstract": "Memory-dependent manipulation requires robots to act on visual cues that are no longer observable. Existing memory-augmented vision-language-action (VLA) models retrieve history from an external memory bank and add it to the current representation as a gated residual. The gate is expected to control how strongly memory is injected. However, we show that this expectation often fails. Across common designs, the gate degenerates. It either saturates or collapses toward zero, losing its variation across inputs. Control over injection strength then shifts to the memory projection, which undermines the fusion of memory. We trace this to scale coupling between the gate and the projection. Because training constrains only their product, the gate value neither reflects nor bounds injection strength. We propose BIND-VLA, which decouples the direction and magnitude of the memory update. The projection is orthogonalized against the current representation and normalized, so it determines only the update direction. The gate sets the fraction of a fixed update budget. It thus becomes identifiable, and memory injection is explicitly bounded. BIND-VLA also compresses each past timestep into a single memory token and keeps history outside the backbone, leaving the input length unchanged. On nine MIKASA-Robo memory tasks, BIND-VLA reaches 38.4% average success, 6.0 points above dot-product gated fusion with the same architecture. Its gate no longer degenerates, with a coefficient of variation of about 50% compared with below 5% for the dot-product gate. Fixing it to its mean value lowers average success by 9.2 points. When trained on LIBERO, where history is rarely needed, the gate switches memory off, and BIND-VLA matches the memory-free policy at 92.4% versus 92.2%.",
     "authors": [
       "Huawei Ji",
@@ -94,6 +295,38 @@
     "title": "TandemMem: Sparse-Write, Tandem-Read Memory for Multi-Party Conversations",
     "updated": "2026-12-29",
     "url": "http://arxiv.org/abs/2612.46241v1",
+    "venue": ""
+  },
+  {
+    "abstract": "Multi-agent systems have achieved remarkable success in solving complex tasks by enabling multiple large language model (LLM) agents to collaborate and go beyond the capabilities of a single agent. To support successful collaboration, agents now rely on persistent memory to retain information across interactions. However, using persistent memory across collaborating agents also introduces new attack surfaces that can lead to unsafe outcomes. To demonstrate this vulnerability, we introduce MemProp, a novel single-shot multi-agent memory propagation attack in which an attacker injects a single optimized prompt containing a malicious instruction (payload) that can propagate across cooperating agents to a target agent's memory, bypassing safeguards such as safety monitors that screen information flowing in and out of the system. The payload remains dormant until an attacker-defined trigger activates it without directly interacting with the target agent. To our knowledge, MemProp is the first attack to combine cross-agent memory propagation with a trigger-based payload activation in a multi-agent setting. The prompt generated by MemProp succeeds across distinct multi-agent scenarios, diverse communication topologies, varying propagation distances, and safety monitors/guardrails. Finally, we show that MemProp successfully transfers zero-shot across different multi-agent systems based on various LLMs, establishing memory propagation with a trigger-based payload activation as a practical risk to multi-agent systems.",
+    "authors": [
+      "Ocean Monjur",
+      "Shahriar Kabir Nahin",
+      "Prasant Mohapatra",
+      "Anshuman Chhabra"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "id": "2612.47304v1",
+    "intro": "这篇论文被纳入仓库，是因为它和 `agent` 这些主题直接相关。\n\n它当前来自 `arXiv`。\n\n从摘要来看，作者主要关注的是：Multi-agent systems have achieved remarkable success in solving complex tasks by enabling multiple large language model (LLM) agents to collaborate and go beyond the capabilities of a single agent.\n\n进一步看，论文的核心做法或实验重点可以概括为：To support successful collaboration, agents now rely on persistent memory to retain information across interactions.\n\n如果你在持续跟踪 LLM、Agent 或 benchmark 中的记忆能力，这篇工作值得优先阅读。",
+    "matched_keywords": [
+      "agent memory",
+      "persistent memory"
+    ],
+    "one_liner": "Multi-agent systems have achieved remarkable success in solving complex tasks by enabling multiple large language model (LLM) agents to collaborate and go beyond the...",
+    "published": "2026-12-29",
+    "relevance": "- 来源：arXiv\n- 高亮主题命中：agent\n- 检索关键词命中：agent memory, persistent memory\n- 来源分类信息：cs.LG, cs.AI",
+    "slug": "multi-hop-memory-propagation-attacks-in-multi-agent-systems",
+    "source": "arXiv",
+    "source_key": "http://arxiv.org/abs/2612.47304v1",
+    "tags": [
+      "agent"
+    ],
+    "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+    "updated": "2026-12-29",
+    "url": "http://arxiv.org/abs/2612.47304v1",
     "venue": ""
   },
   {

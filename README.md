@@ -39,22 +39,29 @@ python3 scripts/update_papers.py --build-only
 
 ## Repository Snapshot
 
-- Total tracked papers: **2032**
-- Last generated: **2026-12-30**
+- Total tracked papers: **2039**
+- Last generated: **2026-12-31**
 
 ## Papers by Source
 
 - ACL Anthology: **24**
-- arXiv: **1862**
+- arXiv: **1869**
 - OpenReview: **146**
 
 ## Latest Papers
 
 | Date | Source | Paper | Tags |
 | --- | --- | --- | --- |
+| 2026-12-30 | arXiv | [SparseMem: LLM-Free Sparse Retrieval for Long-Term Conversational Agent Memory](content/papers/sparsemem-llm-free-sparse-retrieval-for-long-term-conversational-agent-memory.md) | agent, context, conversation |
+| 2026-12-30 | arXiv | [SoulStage: Interactive AI Companions in a Simulated Society](content/papers/soulstage-interactive-ai-companions-in-a-simulated-society.md) | agent, conversation |
+| 2026-12-30 | arXiv | [Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems](content/papers/placement-not-variance-redefining-the-axis-of-security-for-multi-agent-ai-system.md) | agent |
+| 2026-12-30 | arXiv | [MemResidue: Measuring Risk Propagation in Evolving Agent Memory](content/papers/memresidue-measuring-risk-propagation-in-evolving-agent-memory.md) | agent, retrieval |
+| 2026-12-30 | arXiv | [MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark](content/papers/micar-bench-multi-scenario-intelligent-cockpit-agent-reasoning-benchmark.md) | agent, benchmark, long-term |
+| 2026-12-30 | arXiv | [CMR: Content-Anchored Selective Memory Retrieval for Long-Sequence Recommendation](content/papers/cmr-content-anchored-selective-memory-retrieval-for-long-sequence-recommendation.md) | retrieval |
 | 2026-12-29 | arXiv | [When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models](content/papers/when-the-gate-does-not-gate-bounded-memory-injection-with-normalized-direction-f.md) | memory-augmented |
 | 2026-12-29 | arXiv | [The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems](content/papers/the-cost-of-incomplete-schemas-write-time-reconciliation-in-llm-agent-memory-sys.md) | agent |
 | 2026-12-29 | arXiv | [TandemMem: Sparse-Write, Tandem-Read Memory for Multi-Party Conversations](content/papers/tandemmem-sparse-write-tandem-read-memory-for-multi-party-conversations.md) | context, conversation, long-term |
+| 2026-12-29 | arXiv | [Multi-Hop Memory Propagation Attacks in Multi-Agent Systems](content/papers/multi-hop-memory-propagation-attacks-in-multi-agent-systems.md) | agent |
 | 2026-12-29 | arXiv | [MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory](content/papers/mnembound-fragment-faithful-event-false-recall-in-multi-tenant-agent-memory.md) | agent, benchmark, context |
 | 2026-12-29 | arXiv | [MemResidue: Measuring Risk Propagation in Evolving Agent Memory](content/papers/memresidue-measuring-risk-propagation-in-evolving-agent-memory.md) | agent, retrieval |
 | 2026-12-29 | arXiv | [MemGist: Towards Autonomous Hybrid Memory for Large Language Models](content/papers/memgist-towards-autonomous-hybrid-memory-for-large-language-models.md) | agent, benchmark, compression |
@@ -65,13 +72,6 @@ python3 scripts/update_papers.py --build-only
 | 2026-12-28 | arXiv | [QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement](content/papers/qcover-coverage-guaranteed-query-synthesis-for-knowledge-self-improvement.md) | agent, benchmark, retrieval |
 | 2026-12-28 | arXiv | [NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?](content/papers/normgenesis-evo-does-multi-agent-social-simulation-teach-scope-sensitive-dialogu.md) | agent, episodic |
 | 2026-12-28 | arXiv | [Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs](content/papers/memory-is-not-enough-multi-axis-utilization-of-long-term-memory-in-llms.md) | benchmark, context, conversation |
-| 2026-12-28 | arXiv | [MemDist: Memory-Guided Self-Distillation for Recursive Agentic Post-Training](content/papers/memdist-memory-guided-self-distillation-for-recursive-agentic-post-training.md) | agent, benchmark |
-| 2026-12-28 | arXiv | [InfiniSense: Delivering the Visual Evidence a Question Names in Long-Term Multimodal Memory](content/papers/infinisense-delivering-the-visual-evidence-a-question-names-in-long-term-multimo.md) | agent, long-term, retrieval |
-| 2026-12-28 | arXiv | [How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory](content/papers/how-hybrid-language-models-use-attention-and-recurrent-state-for-in-context-memo.md) | context, retrieval |
-| 2026-12-28 | arXiv | [ContextFact: Remembering Facts in Context for Long-Term Conversational Agents](content/papers/contextfact-remembering-facts-in-context-for-long-term-conversational-agents.md) | agent, context, conversation |
-| 2026-12-28 | arXiv | [Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting](content/papers/can-personalized-agents-really-forget-a-multi-scenario-benchmark-for-selective-f.md) | agent, benchmark, context |
-| 2026-12-28 | arXiv | [Auto-Chroma: Automating the Design of Test-Time Time-Series Model Portfolios](content/papers/auto-chroma-automating-the-design-of-test-time-time-series-model-portfolios.md) | agent |
-| 2026-12-27 | arXiv | [ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels](content/papers/zipsradamw-masterless-4-bit-adamw-via-emb32-ln32-protection-zero-division-precon.md) | persistent memory |
 
 ## Suggested GitHub Setup
 
