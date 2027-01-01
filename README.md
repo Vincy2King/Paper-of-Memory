@@ -39,19 +39,28 @@ python3 scripts/update_papers.py --build-only
 
 ## Repository Snapshot
 
-- Total tracked papers: **2041**
+- Total tracked papers: **2051**
 - Last generated: **2027-01-01**
 
 ## Papers by Source
 
 - ACL Anthology: **24**
-- arXiv: **1871**
+- arXiv: **1881**
 - OpenReview: **146**
 
 ## Latest Papers
 
 | Date | Source | Paper | Tags |
 | --- | --- | --- | --- |
+| 2026-12-31 | arXiv | [When Memory Misleads: Learning Task-Conditioned Applicability for Reliable Conversational Memory](content/papers/when-memory-misleads-learning-task-conditioned-applicability-for-reliable-conver.md) | benchmark, conversation, long-term |
+| 2026-12-31 | arXiv | [What Aggregate Accuracy Hides in Multimodal Agent Memory](content/papers/what-aggregate-accuracy-hides-in-multimodal-agent-memory.md) | agent, benchmark, retrieval |
+| 2026-12-31 | arXiv | [SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents](content/papers/supermem-omni-native-super-hypergraph-memory-for-llm-agents.md) | agent, benchmark, context |
+| 2026-12-31 | arXiv | [Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access](content/papers/retrieve-expand-decide-a-modular-design-framework-for-long-term-memory-access.md) | long-term, retrieval |
+| 2026-12-31 | arXiv | [Remember What Matters: On-Demand Memory for Long-Horizon Robotic Manipulation](content/papers/remember-what-matters-on-demand-memory-for-long-horizon-robotic-manipulation.md) | retrieval |
+| 2026-12-31 | arXiv | [EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models](content/papers/easymem-making-long-term-conversational-memory-easier-for-smaller-language-model.md) | conversation, long-term, retrieval |
+| 2026-12-31 | arXiv | [Decision instability beyond retrieval metrics in consolidated agent memory](content/papers/decision-instability-beyond-retrieval-metrics-in-consolidated-agent-memory.md) | agent, retrieval |
+| 2026-12-31 | arXiv | [CytoMemOmics: A Memory-Augmented Virtual Cell Agent for Multi-Omics Cytokine Perturbation Response Prediction](content/papers/cytomemomics-a-memory-augmented-virtual-cell-agent-for-multi-omics-cytokine-pert.md) | agent, context |
+| 2026-12-31 | arXiv | [Auto-Chroma: Automating the Design of Test-Time Time-Series Model Portfolios with Memory-Augmented LLM Agents](content/papers/auto-chroma-automating-the-design-of-test-time-time-series-model-portfolios-with.md) | agent |
 | 2026-12-30 | arXiv | [SparseMem: LLM-Free Sparse Retrieval for Long-Term Conversational Agent Memory](content/papers/sparsemem-llm-free-sparse-retrieval-for-long-term-conversational-agent-memory.md) | agent, context, conversation |
 | 2026-12-30 | arXiv | [SoulStage: Interactive AI Companions in a Simulated Society](content/papers/soulstage-interactive-ai-companions-in-a-simulated-society.md) | agent, conversation |
 | 2026-12-30 | arXiv | [STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory](content/papers/stem-active-abductive-reasoning-for-long-horizon-sparse-state-evolution-via-spat.md) | benchmark, episodic, retrieval |
@@ -59,19 +68,10 @@ python3 scripts/update_papers.py --build-only
 | 2026-12-30 | arXiv | [NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?](content/papers/normgenesis-evo-does-multi-agent-social-simulation-teach-scope-sensitive-dialogu.md) | agent, episodic |
 | 2026-12-30 | arXiv | [MemResidue: Measuring Risk Propagation in Evolving Agent Memory](content/papers/memresidue-measuring-risk-propagation-in-evolving-agent-memory.md) | agent, retrieval |
 | 2026-12-30 | arXiv | [MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark](content/papers/micar-bench-multi-scenario-intelligent-cockpit-agent-reasoning-benchmark.md) | agent, benchmark, long-term |
+| 2026-12-30 | arXiv | [Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA](content/papers/frozen-reflexes-and-episodic-subgoals-zero-shot-hierarchical-control-with-a-comp.md) | agent, episodic |
 | 2026-12-30 | arXiv | [CMR: Content-Anchored Selective Memory Retrieval for Long-Sequence Recommendation](content/papers/cmr-content-anchored-selective-memory-retrieval-for-long-sequence-recommendation.md) | retrieval |
 | 2026-12-29 | arXiv | [When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models](content/papers/when-the-gate-does-not-gate-bounded-memory-injection-with-normalized-direction-f.md) | memory-augmented |
 | 2026-12-29 | arXiv | [The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems](content/papers/the-cost-of-incomplete-schemas-write-time-reconciliation-in-llm-agent-memory-sys.md) | agent |
-| 2026-12-29 | arXiv | [TandemMem: Sparse-Write, Tandem-Read Memory for Multi-Party Conversations](content/papers/tandemmem-sparse-write-tandem-read-memory-for-multi-party-conversations.md) | context, conversation, long-term |
-| 2026-12-29 | arXiv | [Multi-Hop Memory Propagation Attacks in Multi-Agent Systems](content/papers/multi-hop-memory-propagation-attacks-in-multi-agent-systems.md) | agent |
-| 2026-12-29 | arXiv | [MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory](content/papers/mnembound-fragment-faithful-event-false-recall-in-multi-tenant-agent-memory.md) | agent, benchmark, context |
-| 2026-12-29 | arXiv | [MemResidue: Measuring Risk Propagation in Evolving Agent Memory](content/papers/memresidue-measuring-risk-propagation-in-evolving-agent-memory.md) | agent, retrieval |
-| 2026-12-29 | arXiv | [MemGist: Towards Autonomous Hybrid Memory for Large Language Models](content/papers/memgist-towards-autonomous-hybrid-memory-for-large-language-models.md) | agent, benchmark, compression |
-| 2026-12-28 | arXiv | [Zeta: One Log, Many Consumers -- A Database Family Built for AI Agents](content/papers/zeta-one-log-many-consumers-a-database-family-built-for-ai-agents.md) | agent |
-| 2026-12-28 | arXiv | [TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory](content/papers/timingattack-repair-resilient-targeted-poisoning-of-dynamic-graph-based-agent-me.md) | agent |
-| 2026-12-28 | arXiv | [The Company You Keep: Modeling Product Context for Search Advertising Image Generation](content/papers/the-company-you-keep-modeling-product-context-for-search-advertising-image-gener.md) | context |
-| 2026-12-28 | arXiv | [SPECTRA: Structured Pointer Evidence Compilation over Trajectories for Long-Horizon Agentic Memory](content/papers/spectra-structured-pointer-evidence-compilation-over-trajectories-for-long-horiz.md) | agent, benchmark, retrieval |
-| 2026-12-28 | arXiv | [QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement](content/papers/qcover-coverage-guaranteed-query-synthesis-for-knowledge-self-improvement.md) | agent, benchmark, retrieval |
 
 ## Suggested GitHub Setup
 
